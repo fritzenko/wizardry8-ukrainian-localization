@@ -1,0 +1,2069 @@
+[
+  {
+    "id": 9,
+    "code": "FACT_ANTONE_HAS_VENOM_CRAB_SHELL",
+    "active_log": "Gave Antone a Venom Crab Shell",
+    "active_log_max": 99,
+    "active_log_uk": "Віддали Антону панцир отруйного краба"
+  },
+  {
+    "id": 10,
+    "code": "FACT_ANTONE_HAS_SKULL",
+    "active_log": "Gave Antone a Skull",
+    "active_log_max": 99,
+    "active_log_uk": "Віддали Антону череп"
+  },
+  {
+    "id": 11,
+    "code": "FACT_ANTONE_HAS_SPIDER_SILK",
+    "active_log": "Gave Antone Spider Silk",
+    "active_log_max": 99,
+    "active_log_uk": "Віддали Антону павучий шовк"
+  },
+  {
+    "id": 12,
+    "code": "FACT_ANTONE_HAS_STEELHIDE_HIDE",
+    "active_log": "Gave Antone the Hide from a Steelhide Croc",
+    "active_log_max": 99,
+    "active_log_uk": "Віддали Антону шкуру сталешкірого крокодила"
+  },
+  {
+    "id": 13,
+    "code": "FACT_ANTONE_HAS_VENOM_SAC",
+    "active_log": "Gave Antone a Venom Sac",
+    "active_log_max": 99,
+    "active_log_uk": "Віддали Антону отруйний мішечок"
+  },
+  {
+    "id": 14,
+    "code": "FACT_ANTONE_HAS_IRON_WEED_THORN",
+    "active_log": "Gave Antone an Iron Weed Thorn",
+    "active_log_max": 99,
+    "active_log_uk": "Віддали Антону колючку залізного бур'яну"
+  },
+  {
+    "id": 15,
+    "code": "FACT_ANTONE_HAS_TANTO_WASP_WINGS",
+    "active_log": "Gave Antone Tanto Wasp Wings",
+    "active_log_max": 99,
+    "active_log_uk": "Віддали Антону крила оси-танто"
+  },
+  {
+    "id": 16,
+    "code": "FACT_ANTONE_HAS_SNAKE_FEATHER",
+    "active_log": "Gave Antone a Feather from a Plumed Serpent",
+    "active_log_max": 99,
+    "active_log_uk": "Віддали Антону перо пернатого змія"
+  },
+  {
+    "id": 18,
+    "code": "FACT_ANTONE_HAS_CLEAVER",
+    "active_log": "Gave Antone a Cleaver.",
+    "active_log_max": 99,
+    "active_log_uk": "Віддали Антону сікач."
+  },
+  {
+    "id": 20,
+    "code": "FACT_ANTONE_HAS_SPIRIT_STAFF",
+    "active_log": "Gave Antone a Wood Spirit's Staff",
+    "active_log_max": 99,
+    "active_log_uk": "Віддали Антону посох лісового духа"
+  },
+  {
+    "id": 21,
+    "code": "FACT_ANTONE_HAS_EBON_GEM",
+    "active_log": "Gave Antone an Ebon Gem",
+    "active_log_max": 99,
+    "active_log_uk": "Віддали Антону ебеновий самоцвіт"
+  },
+  {
+    "id": 22,
+    "code": "FACT_ANTONE_HAS_MUMMY_DUST",
+    "active_log": "Gave Antone Mummy Dust",
+    "active_log_max": 99,
+    "active_log_uk": "Віддали Антону прах мумії"
+  },
+  {
+    "id": 30,
+    "code": "FACT_RAPAX_MYLES_FREED",
+    "active_log": "Freed Myles from Rapax Jail.",
+    "active_log_max": 99,
+    "active_log_uk": "Звільнили Майлза з в'язниці Рапаксів."
+  },
+  {
+    "id": 51,
+    "code": "FACT_CROCK_KIDNAPPED_PLAYER",
+    "active_log": "A member of our party has been kidnapped!",
+    "active_log_max": 99,
+    "done_log": "Solved the kidnapping!",
+    "done_log_max": 99,
+    "active_log_uk": "Члена нашого загону викрадено!",
+    "done_log_uk": "Викрадення розкрито!"
+  },
+  {
+    "id": 58,
+    "code": "FACT_ALIGNMENT_TRANG",
+    "active_log": "Aligned with the T'Rang. Met Z'Ant.",
+    "active_log_max": 99,
+    "active_log_uk": "Об'єдналися з Т'Рангами. Зустрілися з З'Антом."
+  },
+  {
+    "id": 60,
+    "code": "FACT_ALIGNMENT_UMPANI",
+    "active_log": "We've aligned with the Umpani.",
+    "active_log_max": 99,
+    "active_log_uk": "Ми об'єдналися з Умпані."
+  },
+  {
+    "id": 108,
+    "code": "FACT_UMISSION_IUFPASS_LEVEL5",
+    "active_log": "Received Level 5 IUF Security Pass",
+    "active_log_max": 99,
+    "active_log_uk": "Отримано перепустку безпеки І.У.Ф. 5-го рівня"
+  },
+  {
+    "id": 110,
+    "code": "FACT_UMISSION_IUFPASS_LEVEL1",
+    "active_log": "Received Level 1 IUF Security Pass",
+    "active_log_max": 99,
+    "active_log_uk": "Отримано перепустку безпеки І.У.Ф. 1-го рівня"
+  },
+  {
+    "id": 111,
+    "code": "FACT_UMISSION_IUFPASS_LEVEL3",
+    "active_log": "Received Level 3 IUF Security Pass",
+    "active_log_max": 99,
+    "active_log_uk": "Отримано перепустку безпеки І.У.Ф. 3-го рівня"
+  },
+  {
+    "id": 117,
+    "code": "FACT_IMPORT",
+    "active_log": "As an imported party, you gain 4 levels experience.",
+    "active_log_max": 99,
+    "active_log_uk": "Як імпортований загін, ви отримуєте 4 рівні досвіду."
+  },
+  {
+    "id": 137,
+    "code": "FACT_UMISSION_IUFPASS_LEVEL4",
+    "active_log": "Received Level 4 IUF Security Pass",
+    "active_log_max": 99,
+    "active_log_uk": "Отримано перепустку безпеки І.У.Ф. 4-го рівня"
+  },
+  {
+    "id": 153,
+    "code": "FACT_UMISSION_IUFPASS_LEVEL6",
+    "active_log": "Received Level 6 IUF Security Pass",
+    "active_log_max": 99,
+    "active_log_uk": "Отримано перепустку безпеки І.У.Ф. 6-го рівня"
+  },
+  {
+    "id": 157,
+    "code": "FACT_UMISSION_IUFPASS_TOP",
+    "active_log": "Received Top IUF Security Pass",
+    "active_log_max": 99,
+    "active_log_uk": "Отримано вищу перепустку безпеки І.У.Ф."
+  },
+  {
+    "id": 160,
+    "code": "FACT_UMISSION_IUFPASS_LEVEL2",
+    "active_log": "Received Level 2 IUF Security Pass",
+    "active_log_max": 99,
+    "active_log_uk": "Отримано перепустку безпеки І.У.Ф. 2-го рівня"
+  },
+  {
+    "id": 174,
+    "code": "FACT_ANTONE_HAS_MODAI_CLAW",
+    "active_log": "Gave Antone a Modai Claw",
+    "active_log_max": 99,
+    "active_log_uk": "Віддали Антону кіготь модаї"
+  },
+  {
+    "id": 175,
+    "code": "FACT_ANTONE_HAS_PICUS_EGG",
+    "active_log": "Gave Antone a Picus Egg",
+    "active_log_max": 99,
+    "active_log_uk": "Віддали Антону яйце пікуса"
+  },
+  {
+    "id": 176,
+    "code": "FACT_ZYNARYX_PLATE_COMPLETE",
+    "active_log": "Antone has likely finished the Zynaryx plate.",
+    "active_log_max": 99,
+    "active_log_uk": "Антон, мабуть, уже завершив Зинариксову кірасу."
+  },
+  {
+    "id": 177,
+    "code": "FACT_STEELHIDE_COMPLETE",
+    "active_log": "Antone has likely finished the Steelhide plate.",
+    "active_log_max": 99,
+    "active_log_uk": "Антон, мабуть, уже завершив Сталешкірий нагрудник."
+  },
+  {
+    "id": 178,
+    "code": "FACT_FEATHERWEIGHT_COMPLETE",
+    "active_log": "Antone has likely finished the Featherweight armor.",
+    "active_log_max": 99,
+    "active_log_uk": "Антон, мабуть, уже завершив Невагому броню."
+  },
+  {
+    "id": 179,
+    "code": "FACT_BEASTSLAYER_COMPLETE",
+    "active_log": "Antone has likely finished the Beastslayer.",
+    "active_log_max": 99,
+    "active_log_uk": "Антон, мабуть, уже завершив Сокиру Звіробоя."
+  },
+  {
+    "id": 180,
+    "code": "FACT_EBON_STAFF_COMPLETE",
+    "active_log": "Antone has likely finished the Ebon Staff.",
+    "active_log_max": 99,
+    "active_log_uk": "Антон, мабуть, уже завершив Ебеновий посох."
+  },
+  {
+    "id": 183,
+    "code": "FACT_MOOK_MOOK_PC_REMOVED",
+    "active_log": "Mook removed from party!",
+    "active_log_max": 99,
+    "done_log": "Mook returned to party... investigating what was learned.",
+    "done_log_max": 99,
+    "active_log_uk": "Мука вилучено із загону!",
+    "done_log_uk": "Мук повернувся до загону... з'ясовуємо, що вдалося дізнатися."
+  },
+  {
+    "id": 200,
+    "code": "FACT_ANTONE_HAS_DJINN_EYE",
+    "active_log": "Gave Antone a Djinn Eye",
+    "active_log_max": 99,
+    "active_log_uk": "Віддали Антону око джина"
+  },
+  {
+    "id": 211,
+    "code": "FACT_HELI_MYLES_OWES_MONEY_ACTIVE",
+    "active_log": "There's that matter of Myles drinking debt...",
+    "active_log_max": 99,
+    "done_log": "Paid off Myles debt. We'll work it out of him.",
+    "done_log_max": 99,
+    "active_log_uk": "Є ще справа з пияцьким боргом Майлза...",
+    "done_log_uk": "Сплатили борг Майлза. Він нам це відпрацює."
+  },
+  {
+    "id": 232,
+    "code": "FACT_MURAL_OPEN",
+    "active_log": "Found secret area in Marten's Bluff!",
+    "active_log_max": 99,
+    "active_log_uk": "Знайдено таємну зону в Урвищі Мартена!"
+  },
+  {
+    "id": 262,
+    "code": "FACT_HELI_KNOWS_YOU_ARE_DOUBLES",
+    "active_log": "Double agent status discovered!",
+    "active_log_max": 99,
+    "done_log": "Double agent status? Money buys silence.",
+    "done_log_max": 99,
+    "active_log_uk": "Викрито статус подвійного агента!",
+    "done_log_uk": "Статус подвійного агента? Гроші купують мовчання."
+  },
+  {
+    "id": 300,
+    "code": "FACT_QUEST_TRANG_UMPANI_FLAG",
+    "active_log": "Get Umpani Flag from Umpani Base.",
+    "active_log_max": 99,
+    "done_log": "Got Umpani Flag! Base found!",
+    "done_log_max": 99,
+    "active_log_uk": "Дістаньте прапор Умпані з Бази Умпані.",
+    "done_log_uk": "Отримано прапор Умпані! Базу знайдено!"
+  },
+  {
+    "id": 301,
+    "code": "FACT_QUEST_TRANG_KILL_RAVEN",
+    "active_log": "Kill Rapax assassin stalking T'Rang.",
+    "active_log_max": 99,
+    "done_log": "Rapax assassin killed!",
+    "done_log_max": 99,
+    "active_log_uk": "Знищте вбивцю Рапаксів, що стежить за Т'Рангами.",
+    "done_log_uk": "Вбивцю Рапаксів убито!"
+  },
+  {
+    "id": 302,
+    "code": "FACT_QUEST_TRANG_MOOK",
+    "active_log": "Bring Z'Ant's Letter to Mook. Get device.",
+    "active_log_max": 99,
+    "done_log": "Got Callisto Device for T'Rang Empire!",
+    "done_log_max": 99,
+    "active_log_uk": "Віднесіть лист З'Анта Мукам. Візьміть пристрій.",
+    "done_log_uk": "Отримано пристрій Каллісто для Імперії Т'Ранг!"
+  },
+  {
+    "id": 303,
+    "code": "FACT_QUEST_TRANG_SAVANT_LOCATION",
+    "active_log": "Find Savant's ORBITAL coordinates.",
+    "active_log_max": 99,
+    "done_log": "Savant's orbital coordinates found!",
+    "done_log_max": 99,
+    "active_log_uk": "Знайдіть ОРБІТАЛЬНІ координати Саванта.",
+    "done_log_uk": "Орбітальні координати Саванта знайдено!"
+  },
+  {
+    "id": 304,
+    "code": "FACT_QUEST_TRANG_KILL_UMPANI",
+    "active_log": "Infiltrate and Destroy Umpani.",
+    "active_log_max": 99,
+    "done_log": "Umpani Infiltrated and Destroyed!",
+    "done_log_max": 99,
+    "active_log_uk": "Проникніть до Умпані та знищте їх.",
+    "done_log_uk": "До Умпані проникнуто, їх знищено!"
+  },
+  {
+    "id": 305,
+    "code": "FACT_QUEST_TRANG_GOTO_AP",
+    "active_log": "Collect items. Meet Z'Ant on Ascension Peak.",
+    "active_log_max": 99,
+    "done_log": "Found Z'Ant. He's dead.",
+    "done_log_max": 99,
+    "active_log_uk": "Зберіть предмети. Зустріньте З'Анта на Піку Вознесіння.",
+    "done_log_uk": "Знайшли З'Анта. Він мертвий."
+  },
+  {
+    "id": 306,
+    "code": "FACT_QUEST_PEACE_TRANG_TO_UMPANI",
+    "active_log": "Bring Z'Ant's Alliance to Yamir.",
+    "active_log_max": 99,
+    "done_log": "Peace between T'Rang and Umpani!",
+    "done_log_max": 99,
+    "active_log_uk": "Принесіть союз З'Анта Яміру.",
+    "done_log_uk": "Мир між Т'Рангами та Умпані!"
+  },
+  {
+    "id": 307,
+    "code": "FACT_QUEST_PEACE_GOTO_AP",
+    "active_log": "Meet Z'Ant & Yamir at Ascension Peak.",
+    "active_log_max": 99,
+    "active_log_uk": "Зустріньте З'Анта і Яміра на Піку Вознесіння."
+  },
+  {
+    "id": 308,
+    "code": "FACT_QUEST_PEACE_UMPANI_TO_TRANG",
+    "active_log": "Bring Yamir's alliance to Z'Ant.",
+    "active_log_max": 99,
+    "done_log": "Peace between T'Rang and Umpani!",
+    "done_log_max": 99,
+    "active_log_uk": "Принесіть союз Яміра З'Анту.",
+    "done_log_uk": "Мир між Т'Рангами та Умпані!"
+  },
+  {
+    "id": 309,
+    "code": "FACT_JOURNAL_TRANG_LOOK_FOR_DRAZIC",
+    "active_log": "Z'Ant wants me to keep an eye out for Drazic.",
+    "active_log_max": 99,
+    "active_log_uk": "З'Ант хоче, щоб ми пошукали Дразича."
+  },
+  {
+    "id": 312,
+    "code": "FACT_QUEST_TRANG_UMPANI_FLAG_NORMAL",
+    "active_log": "Umpani camp is at Mt. Gigas.",
+    "active_log_max": 99,
+    "active_log_uk": "Табір Умпані біля Гори Гігас."
+  },
+  {
+    "id": 313,
+    "code": "FACT_QUEST_TRANG_UMPANI_FLAG_EASY",
+    "active_log": "Try to get flag without violence.",
+    "active_log_max": 99,
+    "active_log_uk": "Спробуйте дістати прапор без насильства."
+  },
+  {
+    "id": 314,
+    "code": "FACT_QUEST_TRANG_KILL_RAVEN_NORMAL",
+    "active_log": "Someone in the swamp knows about Rapax.",
+    "active_log_max": 99,
+    "active_log_uk": "Хтось на Болоті знає про Рапаксів."
+  },
+  {
+    "id": 315,
+    "code": "FACT_QUEST_TRANG_KILL_RAVEN_EASY",
+    "active_log": "Rapax figure probably needs some scent...",
+    "active_log_max": 99,
+    "active_log_uk": "Фігурці Рапакса, мабуть, потрібен якийсь запах..."
+  },
+  {
+    "id": 316,
+    "code": "FACT_QUEST_TRANG_MOOK_NORMAL",
+    "active_log": "The Mook are in Arnika.",
+    "active_log_max": 99,
+    "active_log_uk": "Муки перебувають в Арніці."
+  },
+  {
+    "id": 317,
+    "code": "FACT_QUEST_TRANG_MOOK_EASY",
+    "active_log": "The device probably has an alarm on it...",
+    "active_log_max": 99,
+    "active_log_uk": "На пристрої, мабуть, є сигналізація..."
+  },
+  {
+    "id": 319,
+    "code": "FACT_QUEST_TRANG_SAVANT_LOCATION_NORMAL",
+    "active_log": "See if crashed ships have flight recorders...",
+    "active_log_max": 99,
+    "active_log_uk": "Перевірте, чи є на розбитих кораблях самописці..."
+  },
+  {
+    "id": 320,
+    "code": "FACT_QUEST_TRANG_SAVANT_LOCATION_EASY",
+    "active_log": "The crash in Bayjin was probably less damaging...",
+    "active_log_max": 99,
+    "active_log_uk": "Аварія на Байджіні, мабуть, була не такою руйнівною..."
+  },
+  {
+    "id": 321,
+    "code": "FACT_JOURNAL_TRANG_BLACKBOX",
+    "active_log": "Flightfield in Arnika might be able to read blackbox.",
+    "active_log_max": 99,
+    "active_log_uk": "На летовищі в Арніці можуть прочитати чорну скриньку."
+  },
+  {
+    "id": 322,
+    "code": "FACT_QUEST_TRANG_KILL_UMPANI_NORMAL",
+    "active_log": "Informant probably near edge of compound.",
+    "active_log_max": 99,
+    "active_log_uk": "Інформатор, мабуть, біля краю комплексу."
+  },
+  {
+    "id": 323,
+    "code": "FACT_QUEST_TRANG_KILL_UMPANI_EASY",
+    "active_log": "I'll mention the line to all Umpani...",
+    "active_log_max": 99,
+    "active_log_uk": "Я згадаю цю фразу всім Умпані..."
+  },
+  {
+    "id": 324,
+    "code": "FACT_QUEST_TRANG_GOTO_AP_NORMAL",
+    "active_log": "Need A.Dominae, D.Dominus and C.Moliri.",
+    "active_log_max": 99,
+    "active_log_uk": "Потрібні А.Доміне, Д.Домінус і Х.Молірі."
+  },
+  {
+    "id": 328,
+    "code": "FACT_QUEST_PEACE_GOTO_AP_NORMAL",
+    "active_log": "Need A.Dominae, D.Dominus and C.Moliri.",
+    "active_log_max": 99,
+    "active_log_uk": "Потрібні А.Доміне, Д.Домінус і Х.Молірі."
+  },
+  {
+    "id": 357,
+    "code": "FACT_QUEST_GET_AD",
+    "active_log": "Get the Astral Dominae",
+    "active_log_max": 99,
+    "done_log": "Astral Dominae found!",
+    "done_log_max": 99,
+    "active_log_uk": "Здобудьте Астрал Доміне",
+    "done_log_uk": "Астрал Доміне знайдено!"
+  },
+  {
+    "id": 358,
+    "code": "FACT_QUEST_GET_DD",
+    "active_log": "Get Destinae Dominus",
+    "active_log_max": 99,
+    "done_log": "Destinae Dominus Found!",
+    "done_log_max": 99,
+    "active_log_uk": "Здобудьте Дестіне Домінус",
+    "done_log_uk": "Дестіне Домінус знайдено!"
+  },
+  {
+    "id": 359,
+    "code": "FACT_QUEST_GET_CM",
+    "active_log": "Get Chaos Moliri",
+    "active_log_max": 99,
+    "done_log": "Chaos Moliri Found!",
+    "done_log_max": 99,
+    "active_log_uk": "Здобудьте Хаос Молірі",
+    "done_log_uk": "Хаос Молірі знайдено!"
+  },
+  {
+    "id": 360,
+    "code": "FACT_QUEST_SOLVE_TEMPLE_DD",
+    "active_log": "Find the Temple of Knowledge",
+    "active_log_max": 99,
+    "done_log": "Temple of Knowledge Solved!",
+    "done_log_max": 99,
+    "active_log_uk": "Знайдіть Храм Знань",
+    "done_log_uk": "Храм Знань пройдено!"
+  },
+  {
+    "id": 361,
+    "code": "FACT_QUEST_SOLVE_TEMPLE_CM",
+    "active_log": "Find the Temple of Chaos",
+    "active_log_max": 99,
+    "done_log": "Temple of Chaos solved!",
+    "done_log_max": 99,
+    "active_log_uk": "Знайдіть Храм Хаосу",
+    "done_log_uk": "Храм Хаосу пройдено!"
+  },
+  {
+    "id": 362,
+    "code": "FACT_QUEST_SOLVE_TEMPLE_AD",
+    "active_log": "Find the Temple of Life",
+    "active_log_max": 99,
+    "done_log": "Temple of Life solved!",
+    "done_log_max": 99,
+    "active_log_uk": "Знайдіть Храм Життя",
+    "done_log_uk": "Храм Життя пройдено!"
+  },
+  {
+    "id": 363,
+    "code": "FACT_QUEST_BOMB_ACTIVE",
+    "active_log": "Met a messenger of the Dark Savant... ",
+    "active_log_max": 99,
+    "active_log_uk": "Зустріли посланця Темного Саванта... "
+  },
+  {
+    "id": 367,
+    "code": "FACT_BAYJIN_JANETTE_DEAD",
+    "active_log": "Found Jan-ette too late. Savant shot their ship down.",
+    "active_log_max": 99,
+    "active_log_uk": "Знайшли Джан-етт запізно. Савант збив їхній корабель."
+  },
+  {
+    "id": 386,
+    "code": "FACT_ASTRAL_FAKE_POSSESS",
+    "active_log": "Found a fake metallic globe. Looks like those artifacts.",
+    "active_log_max": 99,
+    "active_log_uk": "Знайшли фальшиву металеву сферу. Схожа на ті артефакти."
+  },
+  {
+    "id": 456,
+    "code": "FACT_QUEST_RAPAX_RAFE",
+    "active_log": "Free Rafe and remove Mark of Death.",
+    "active_log_max": 99,
+    "done_log": "Rafe freed! Learned way to Al-Sedexus Altar.",
+    "done_log_max": 99,
+    "active_log_uk": "Звільнити Рейфа і зняти Мітку Смерті.",
+    "done_log_uk": "Рейфа звільнено! Дізналися шлях до Вівтаря Аль-Седексус."
+  },
+  {
+    "id": 458,
+    "code": "FACT_MIRROR_ARMOR_COMPLETE",
+    "active_log": "Ferro should have completed Mirror Armor now...",
+    "active_log_max": 99,
+    "active_log_uk": "Ферро вже мав би завершити Дзеркальну броню..."
+  },
+  {
+    "id": 459,
+    "code": "FACT_IVORY_BLADE_COMPLETE",
+    "active_log": "Ferro should have completed Ivory Blade now...",
+    "active_log_max": 99,
+    "active_log_uk": "Ферро вже мав би завершити Клинок слонової кістки..."
+  },
+  {
+    "id": 460,
+    "code": "FACT_VAMPIRE_CHAIN_COMPLETE",
+    "active_log": "Ferro should have completed Vampire Chain now...",
+    "active_log_max": 99,
+    "active_log_uk": "Ферро вже мав би завершити Вампірський ланцюг..."
+  },
+  {
+    "id": 467,
+    "code": "FACT_FERRO_HAS_SILVER",
+    "active_log": "Gave Ferro Silver Ore",
+    "active_log_max": 99,
+    "active_log_uk": "Віддали Ферро срібну руду"
+  },
+  {
+    "id": 468,
+    "code": "FACT_FERRO_HAS_OBSIDIAN",
+    "active_log": "Gave Ferro Obsidian from the Rift",
+    "active_log_max": 99,
+    "active_log_uk": "Віддали Ферро обсидіан із Розлому"
+  },
+  {
+    "id": 469,
+    "code": "FACT_FERRO_HAS_LOCKET",
+    "active_log": "Gave Ferro a Locket of Reflection",
+    "active_log_max": 99,
+    "active_log_uk": "Віддали Ферро медальйон відбиття"
+  },
+  {
+    "id": 470,
+    "code": "FACT_FERRO_HAS_TUSK",
+    "active_log": "Gave Ferro a Hogar's Tusk",
+    "active_log_max": 99,
+    "active_log_uk": "Віддали Ферро ікло хогара"
+  },
+  {
+    "id": 471,
+    "code": "FACT_FERRO_HAS_CORAL",
+    "active_log": "Gave Ferro Coral from the Sea Caves",
+    "active_log_max": 99,
+    "active_log_uk": "Віддали Ферро корал із Морських печер"
+  },
+  {
+    "id": 472,
+    "code": "FACT_FERRO_HAS_MAGIC_RING",
+    "active_log": "Gave Ferro a Ring of Protection",
+    "active_log_max": 99,
+    "active_log_uk": "Віддали Ферро перстень захисту"
+  },
+  {
+    "id": 473,
+    "code": "FACT_FERRO_HAS_BAT_WING",
+    "active_log": "Gave Ferro the Wing of a Vampire Bat",
+    "active_log_max": 99,
+    "active_log_uk": "Віддали Ферро крило кажана-вампіра"
+  },
+  {
+    "id": 474,
+    "code": "FACT_FERRO_HAS_CHAIN",
+    "active_log": "Gave Ferro a Prisoner's Chain",
+    "active_log_max": 99,
+    "active_log_uk": "Віддали Ферро ланцюг в'язня"
+  },
+  {
+    "id": 475,
+    "code": "FACT_FERRO_HAS_HEART",
+    "active_log": "Gave Ferro the Heart of a Sorceress",
+    "active_log_max": 99,
+    "active_log_uk": "Віддали Ферро серце чародійки"
+  },
+  {
+    "id": 488,
+    "code": "FACT_KING_IS_DEAD",
+    "active_log": "We've killed the Rapax King!",
+    "active_log_max": 99,
+    "active_log_uk": "Ми вбили Короля Рапаксів!"
+  },
+  {
+    "id": 553,
+    "code": "FACT_TRYNNIE_SHAMAN_DIES",
+    "active_log": "The Rapax have destroyed Trynton...",
+    "active_log_max": 99,
+    "active_log_uk": "Рапакси знищили Трінтон..."
+  },
+  {
+    "id": 577,
+    "code": "FACT_QUEST_RAPAX_LANDSLIDE",
+    "active_log": "A Rapax Landslide blocks path to Ascension Peak.",
+    "active_log_max": 99,
+    "active_log_uk": "Зсув Рапаксів блокує шлях до Піка Вознесіння."
+  },
+  {
+    "id": 578,
+    "code": "FACT_QUEST_BRAFFIT_CIERDAN",
+    "active_log": "Use Wheel Key from Crypt to get Cierdan's Weapons.",
+    "active_log_max": 99,
+    "done_log": "Cierdan's Weapons found! The Rapax are in trouble...",
+    "done_log_max": 99,
+    "active_log_uk": "Ключем-колесом зі Склепу дістати зброю Сьєрдана.",
+    "done_log_uk": "Зброю Сьєрдана знайдено! Рапаксам непереливки..."
+  },
+  {
+    "id": 579,
+    "code": "FACT_QUEST_ANTONE_ZYNARYX_PLATE_ITEMS",
+    "active_log": "Zynaryx Plate: Venom Crab Shell, Tomb Skull ",
+    "active_log_max": 99,
+    "active_log_uk": "Зинариксова кіраса: панцир отруйного краба, череп з гробниці"
+  },
+  {
+    "id": 580,
+    "code": "FACT_QUEST_ANTONE_STEELHIDE_ITEMS",
+    "active_log": "Steelhide Armor: Steelhide Croc Hide, Poison ",
+    "active_log_max": 99,
+    "active_log_uk": "Сталешкіра броня: шкура сталешкірого крокодила, отрута"
+  },
+  {
+    "id": 581,
+    "code": "FACT_QUEST_ANTONE_FEATHERWEIGHT_ITEMS",
+    "active_log": "Featherweight: Tanto Wasp Wings, Plumed Serpent ",
+    "active_log_max": 99,
+    "active_log_uk": "Невагома броня: крила оси танто, пернатий змій"
+  },
+  {
+    "id": 582,
+    "code": "FACT_QUEST_ANTONE_BEASTSLAYER_ITEMS",
+    "active_log": "Beastslayer: Piercer Modai Claw, Wide Cleaver Blade",
+    "active_log_max": 99,
+    "active_log_uk": "Сокира Звіробоя: кіготь пробивного модаї, широке лезо тесака"
+  },
+  {
+    "id": 583,
+    "code": "FACT_QUEST_ANTONE_EBON_STAFF_ITEMS",
+    "active_log": "Ebon Staff: Wood Spirit Staff, Ebon Gem and",
+    "active_log_max": 99,
+    "active_log_uk": "Ебеновий посох: посох духа лісу, ебеновий камінь і"
+  },
+  {
+    "id": 584,
+    "code": "FACT_QUEST_FUZZFAS_HELI_SAID_HELLO_EASY",
+    "active_log": "Let Fuzzfas know He'li says hello...",
+    "active_log_max": 99,
+    "done_log": "He'li's message delivered. Picked up potions.",
+    "done_log_max": 99,
+    "active_log_uk": "Передати Фазфасу вітання від Ге'Лі...",
+    "done_log_uk": "Послання Ге'Лі передано. Забрали зілля."
+  },
+  {
+    "id": 586,
+    "code": "FACT_QUEST_NEWS_RAPAX_SAVANT_ALIGN",
+    "active_log": "The Dark Savant and the Rapax have aligned!",
+    "active_log_max": 99,
+    "active_log_uk": "Темний Савант і Рапакси об'єдналися!"
+  },
+  {
+    "id": 587,
+    "code": "FACT_QUEST_RETURNED_DIAMOND",
+    "active_log": "Returned stolen diamond to bank.",
+    "active_log_max": 99,
+    "active_log_uk": "Повернули викрадений діамант до банку."
+  },
+  {
+    "id": 588,
+    "code": "FACT_QUEST_MYLES_RESCUE_VI",
+    "active_log": "On rescue for profit mission. Looking for Vi Domina.",
+    "active_log_max": 99,
+    "done_log": "Rescued Vi Domina from Savant Troopers!",
+    "done_log_max": 99,
+    "active_log_uk": "На завданні з порятунку за винагороду. Шукаємо Ві Доміну.",
+    "done_log_uk": "Врятували Ві Доміну від бійців Саванта!"
+  },
+  {
+    "id": 589,
+    "code": "FACT_QUEST_MYLES_BANK_VAULT",
+    "active_log": "Equity Liberation. Find tunnel from jail to vault.",
+    "active_log_max": 99,
+    "done_log": "Success! Broke into Bank Vault. Grabbed Loot.",
+    "done_log_max": 99,
+    "active_log_uk": "Звільнення капіталу. Знайти тунель з в'язниці у сховище.",
+    "done_log_uk": "Успіх! Пробралися в сховище банку. Забрали здобич."
+  },
+  {
+    "id": 590,
+    "code": "FACT_QUEST_MYLES_FIND_DIAMOND",
+    "active_log": "Locate diamond between Monastery and Mt. Gigas.",
+    "active_log_max": 99,
+    "done_log": "Found diamond!",
+    "done_log_max": 99,
+    "active_log_uk": "Знайти діамант між Монастирем і Горою Гігас.",
+    "done_log_uk": "Знайшли діамант!"
+  },
+  {
+    "id": 591,
+    "code": "FACT_QUEST_MYLES_WEAPONS_CACHE",
+    "active_log": "Find Myles' weapons cache in cave near Rift.",
+    "active_log_max": 99,
+    "done_log": "Found the weapons cache!",
+    "done_log_max": 99,
+    "active_log_uk": "Знайти схованку зброї Майлза в печері біля Розлому.",
+    "done_log_uk": "Знайшли схованку зі зброєю!"
+  },
+  {
+    "id": 592,
+    "code": "FACT_QUEST_ARNIKA_SPACEPORT_BROKE",
+    "active_log": "Computer in Spaceport missing tracking device.",
+    "active_log_max": 99,
+    "done_log": "Found tracking device. Fixed Spaceport computer!",
+    "done_log_max": 99,
+    "active_log_uk": "У комп'ютері космопорту бракує пристрою стеження.",
+    "done_log_uk": "Знайшли пристрій стеження. Полагодили комп'ютер космопорту!"
+  },
+  {
+    "id": 593,
+    "code": "FACT_QUEST_MOOK_ALLIANCE_NEEDED",
+    "active_log": "Need to obtain alliance with Mook...",
+    "active_log_max": 99,
+    "done_log": "Secured an Alliance with the Mook!",
+    "done_log_max": 99,
+    "active_log_uk": "Потрібно укласти союз із Муками...",
+    "done_log_uk": "Уклали союз із Муками!"
+  },
+  {
+    "id": 594,
+    "code": "FACT_QUEST_MOOK_TRYNNIE_THEFT",
+    "active_log": "Mook suspect Trynnie stole a device from Spaceport.",
+    "active_log_max": 99,
+    "active_log_uk": "Муки підозрюють, що Трінні вкрали пристрій з космопорту."
+  },
+  {
+    "id": 595,
+    "code": "FACT_QUEST_MOOK_ESCORT",
+    "active_log": "The Mook require an escort for a field explorer.",
+    "active_log_max": 99,
+    "done_log": "We've hired on to escort Urq.",
+    "done_log_max": 99,
+    "active_log_uk": "Мукам потрібен супровід для польового дослідника.",
+    "done_log_uk": "Ми найнялися супроводжувати Урка."
+  },
+  {
+    "id": 596,
+    "code": "FACT_QUEST_SPACESHIP_CRASH_BAYJIN",
+    "active_log": "The Mook learned of a spaceship crash near Bayjin.",
+    "active_log_max": 99,
+    "active_log_uk": "Муки дізналися про аварію зорельота біля Байджіна."
+  },
+  {
+    "id": 597,
+    "code": "FACT_QUEST_MOOK_HINT_MARTEN",
+    "active_log": "The Mook believe Marten is in the Sea Caves.",
+    "active_log_max": 99,
+    "active_log_uk": "Муки вважають, що Мартен у Морських печерах."
+  },
+  {
+    "id": 598,
+    "code": "FACT_QUEST_WEAPON_IN_MONASTERY",
+    "active_log": "Weapons in the Monastery used against Al-Sedexus.",
+    "active_log_max": 99,
+    "active_log_uk": "Зброя в Монастирі, використана проти Аль-Седексус."
+  },
+  {
+    "id": 599,
+    "code": "FACT_QUEST_SAVANT_TARGET_COORDINATES",
+    "active_log": "TARGET coordinates of Savant's ship: 1X 1Y 2Z",
+    "active_log_max": 99,
+    "active_log_uk": "ЦІЛЬОВІ координати корабля Саванта: 1X 1Y 2Z"
+  },
+  {
+    "id": 600,
+    "code": "FACT_QUEST_SAVANT_BOMB_DISCOVER",
+    "active_log": "Found Savant's tower. Device warns of explosive.",
+    "active_log_max": 99,
+    "active_log_uk": "Знайшли вежу Саванта. Пристрій попереджає про вибухівку."
+  },
+  {
+    "id": 601,
+    "code": "FACT_QUEST_SAVANT_BOMB_DEACTIVATED",
+    "active_log": "There is a dangerous device in the Arnika Tower...",
+    "active_log_max": 99,
+    "done_log": "Deactived Savant's Bomb!",
+    "done_log_max": 99,
+    "active_log_uk": "У вежі Арніки є небезпечний пристрій...",
+    "done_log_uk": "Знешкодили бомбу Саванта!"
+  },
+  {
+    "id": 602,
+    "code": "FACT_QUEST_MET_CHILD",
+    "active_log": "Met child today. No more affairs with demons.",
+    "active_log_max": 99,
+    "active_log_uk": "Зустріли сьогодні дитину. Жодних справ із демонами."
+  },
+  {
+    "id": 603,
+    "code": "FACT_QUEST_ASCEND_TO_CIRCLE",
+    "active_log": "Ascend to the Cosmic Circle from Ascension Peak.",
+    "active_log_max": 99,
+    "done_log": "We've reached the Cosmic Circle at last!",
+    "done_log_max": 99,
+    "active_log_uk": "Зійти до Космічного Кола з Піка Вознесіння.",
+    "done_log_uk": "Ми нарешті дісталися Космічного Кола!"
+  },
+  {
+    "id": 604,
+    "code": "FACT_QUEST_UMPANI_GOTO_AP",
+    "active_log": "Meet Yamir and IUF forces on Ascension Peak.",
+    "active_log_max": 99,
+    "active_log_uk": "Зустрітися з Яміром і силами І.У.Ф. на Піку Вознесіння."
+  },
+  {
+    "id": 605,
+    "code": "FACT_QUEST_BURZ_MARTEN_TRYNTON",
+    "active_log": "Burz says we need to go through Trynton to find Marten.",
+    "active_log_max": 99,
+    "active_log_uk": "Бурз каже, що треба йти через Трінтон, щоб знайти Мартена."
+  },
+  {
+    "id": 606,
+    "code": "FACT_QUEST_BURZ_REPORT_SHIP",
+    "active_log": "Burz reported two ships crashing, here and in the south.",
+    "active_log_max": 99,
+    "active_log_uk": "Бурз доповів про падіння двох кораблів: тут і на півдні."
+  },
+  {
+    "id": 607,
+    "code": "FACT_QUEST_RATTUS_BANK_ROBBERY",
+    "active_log": "Accepted bank job from guy named Rattus...",
+    "active_log_max": 99,
+    "done_log": "Bank Robbery complete. Not our proudest moment.",
+    "done_log_max": 99,
+    "active_log_uk": "Прийняли справу щодо банку від хлопця на ім'я Раттус...",
+    "done_log_uk": "Пограбування банку завершено. Не найкраща наша мить."
+  },
+  {
+    "id": 608,
+    "code": "FACT_RATTUS_GO_TO_MILANO",
+    "active_log": "Rattus suggests I talk to Milano about the Dark Savant.",
+    "active_log_max": 99,
+    "active_log_uk": "Раттус радить поговорити з Мілано про Темного Саванта."
+  },
+  {
+    "id": 609,
+    "code": "FACT_QUEST_MILANO_RATTKIN_COLLECT",
+    "active_log": "Milano says Rattkin will collect a debt from Savant.",
+    "active_log_max": 99,
+    "active_log_uk": "Мілано каже, що Раткіни стягнуть борг із Саванта."
+  },
+  {
+    "id": 610,
+    "code": "FACT_QUEST_MILANO_TALKS_ASTRAL",
+    "active_log": "Milano says Savant got Astral Dominae on Guardia.",
+    "active_log_max": 99,
+    "active_log_uk": "Мілано каже, що Савант здобув Астрал Доміне на Гвардії."
+  },
+  {
+    "id": 611,
+    "code": "FACT_QUEST_BARLONE_TALK_ASTRAL",
+    "active_log": "Barlone will sell Astral Dominae... once he gets it.",
+    "active_log_max": 99,
+    "done_log": "Rattkin stole the Astral Dominae from Savant!",
+    "done_log_max": 99,
+    "active_log_uk": "Барлоне продасть Астрал Доміне... коли дістане його.",
+    "done_log_uk": "Раткіни вкрали Астрал Доміне у Саванта!"
+  },
+  {
+    "id": 612,
+    "code": "FACT_QUEST_SHAMAN_DESTINY_ONE",
+    "active_log": "7th bough... Our destiny is to find Destinae Dominus",
+    "active_log_max": 99,
+    "active_log_uk": "7-ма гілка... Наша доля - знайти Дестіне Домінус"
+  },
+  {
+    "id": 613,
+    "code": "FACT_QUEST_SHAMAN_DESTINY_TWO",
+    "active_log": "7th bough... Go to Marten's Bluff. Get idol and words.",
+    "active_log_max": 99,
+    "done_log": "Got idol! Got Marten's Diary!",
+    "done_log_max": 99,
+    "active_log_uk": "7-ма гілка... Йти до Урвища Мартена. Дістати ідола й слова.",
+    "done_log_uk": "Здобули ідола! Здобули щоденник Мартена!"
+  },
+  {
+    "id": 614,
+    "code": "FACT_QUEST_SHAMAN_DESTINY_TWO_EASY",
+    "active_log": "Words? Shaman probably meant a diary...",
+    "active_log_max": 99,
+    "active_log_uk": "Слова? Шаман, мабуть, мав на увазі щоденник..."
+  },
+  {
+    "id": 615,
+    "code": "FACT_QUEST_SHAMAN_DESTINY_THREE",
+    "active_log": "7th bough... After Bluff, meet Shaman on 6th bough.",
+    "active_log_max": 99,
+    "done_log": "Got Key of Serenity!",
+    "done_log_max": 99,
+    "active_log_uk": "7-ма гілка... Після Урвища зустріти Шамана на 6-й гілці.",
+    "done_log_uk": "Отримали Ключ Спокою!"
+  },
+  {
+    "id": 616,
+    "code": "FACT_QUEST_MARTEN_DIARY",
+    "active_log": "Marten's Diary: \"Eternal Trust Survives the Soul\"",
+    "active_log_max": 99,
+    "active_log_uk": "Щоденник Мартена: \"Вічна довіра переживає душу\""
+  },
+  {
+    "id": 617,
+    "code": "FACT_QUEST_SHAMAN_GET_HELM",
+    "active_log": "Get the Helm of Serenity.",
+    "active_log_max": 99,
+    "done_log": "Claimed the Helm of Serenity!",
+    "done_log_max": 99,
+    "active_log_uk": "Дістати Шолом Спокою.",
+    "done_log_uk": "Заволоділи Шоломом Спокою!"
+  },
+  {
+    "id": 618,
+    "code": "FACT_QUEST_SHAMAN_BRIDGE_EASY",
+    "active_log": "Use Gooda Vines to make bridge.",
+    "active_log_max": 99,
+    "active_log_uk": "Зробити міст із лози Гуда."
+  },
+  {
+    "id": 619,
+    "code": "FACT_QUEST_SHAMAN_DD_HELM",
+    "active_log": "To hold Destinae Dominus, wear Helm of Serenity.",
+    "active_log_max": 99,
+    "active_log_uk": "Щоб тримати Дестіне Домінус, одягніть Шолом Спокою."
+  },
+  {
+    "id": 620,
+    "code": "FACT_QUEST_SHAMAN_FIND_MARTEN",
+    "active_log": "Find Marten... disappeared long, long ago.",
+    "active_log_max": 99,
+    "done_log": "Found Marten!",
+    "done_log_max": 99,
+    "active_log_uk": "Знайти Мартена... зник давним-давно.",
+    "done_log_uk": "Знайшли Мартена!"
+  },
+  {
+    "id": 621,
+    "code": "FACT_QUEST_GARI_TALKS_SECRET",
+    "active_log": "Chief Gari told us of pact with Marten. See Shaman.",
+    "active_log_max": 99,
+    "active_log_uk": "Вождь Гарі розповів про угоду з Мартеном. До Шамана."
+  },
+  {
+    "id": 622,
+    "code": "FACT_QUEST_CHIEF_KILL_RATTS",
+    "active_log": "Find Madras on fourth bough. Something about rats?",
+    "active_log_max": 99,
+    "done_log": "Found Madras!",
+    "done_log_max": 99,
+    "active_log_uk": "Знайти Мадраса на четвертій гілці. Щось про щурів?",
+    "done_log_uk": "Знайшли Мадраса!"
+  },
+  {
+    "id": 623,
+    "code": "FACT_QUEST_CHIEF_TO_MADRAS",
+    "active_log": "Go to the 4th bough and find Madras.",
+    "active_log_max": 99,
+    "done_log": "Found Madras!",
+    "done_log_max": 99,
+    "active_log_uk": "Піти на 4-ту гілку і знайти Мадраса.",
+    "done_log_uk": "Знайшли Мадраса!"
+  },
+  {
+    "id": 624,
+    "code": "FACT_QUEST_MADRAS_MARTEN_RUMOR",
+    "active_log": "Madras thinks Marten might be in Sea Caves",
+    "active_log_max": 99,
+    "active_log_uk": "Мадрас думає, що Мартен може бути в Морських печерах"
+  },
+  {
+    "id": 625,
+    "code": "FACT_QUEST_MADRAS_MOOK_RUMOR",
+    "active_log": "Madras thinks Mook want Umpani or T'Rang alliance.",
+    "active_log_max": 99,
+    "active_log_uk": "Мадрас думає, Муки хочуть союзу з Умпані чи Т'Ранг."
+  },
+  {
+    "id": 626,
+    "code": "FACT_QUEST_MADRAS_SEVEN_BOUGH",
+    "active_log": "Madras says we can learn our destiny at 7th bough.",
+    "active_log_max": 99,
+    "active_log_uk": "Мадрас каже, про нашу долю можна дізнатися на 7-й гілці."
+  },
+  {
+    "id": 627,
+    "code": "FACT_QUEST_MADRAS_OPEXTERM",
+    "active_log": "Kill Breeder Rats - Save Trynton!",
+    "active_log_max": 99,
+    "done_log": "Destroyed the Rattkin Breeders! Saved Trynton!",
+    "done_log_max": 99,
+    "active_log_uk": "Убити щурів-розплідників - врятувати Трінтон!",
+    "done_log_uk": "Раткінів-розплідників знищено! Трінтон врятовано!"
+  },
+  {
+    "id": 628,
+    "code": "FACT_QUEST_MADRAS_CROCK_DD",
+    "active_log": "Madras thinks Crock knows D.Dominus' location",
+    "active_log_max": 99,
+    "active_log_uk": "Мадрас вважає, що Крок знає, де Д.Домінус"
+  },
+  {
+    "id": 629,
+    "code": "FACT_QUEST_FUZZFAS_SEVENTH_BOUGH",
+    "active_log": "Go to 7th bough. Use Zuzu Petals and Mystery Potion.",
+    "active_log_max": 99,
+    "done_log": "Finished 7th bough! Destiny revealed!",
+    "done_log_max": 99,
+    "active_log_uk": "Ідіть на 7-му Гілку. Використайте пелюстки Зузу й Таємне зілля.",
+    "done_log_uk": "7-му Гілку пройдено! Долю розкрито!"
+  },
+  {
+    "id": 630,
+    "code": "FACT_QUEST_RUMOR_MARTEN_DD",
+    "active_log": "Word has it that Marten stole the Destinae Dominus.",
+    "active_log_max": 99,
+    "active_log_uk": "Подейкують, що Мартен викрав Дестіне Домінус."
+  },
+  {
+    "id": 633,
+    "code": "FACT_QUEST_VIRGIN_1",
+    "active_log": "Your ship has crashed, and Grimpak is dead.",
+    "active_log_max": 99,
+    "active_log_uk": "Ваш корабель розбився, і Грімпак загинув."
+  },
+  {
+    "id": 634,
+    "code": "FACT_QUEST_VIRGIN_2",
+    "active_log": "Yet, at long last, you have arrived on Dominus.",
+    "active_log_max": 99,
+    "active_log_uk": "Та нарешті ви прибули на Домінус."
+  },
+  {
+    "id": 635,
+    "code": "FACT_QUEST_VIRGIN_3",
+    "active_log": "Not the best beginning. It has to get better. Doesn't it?",
+    "active_log_max": 99,
+    "active_log_uk": "Не найкращий початок. Далі має бути краще. Хіба ні?"
+  },
+  {
+    "id": 637,
+    "code": "FACT_QUEST_SAVANT_MEET_1",
+    "active_log": "Met the Dark Savant... briefly. Then, he disappeared.",
+    "active_log_max": 99,
+    "active_log_uk": "Зустріли Темного Саванта... ненадовго. Потім він зник."
+  },
+  {
+    "id": 638,
+    "code": "FACT_QUEST_SAVANT_MEET_2",
+    "active_log": "He claims we have stolen the Astral Dominae!",
+    "active_log_max": 99,
+    "active_log_uk": "Він стверджує, що ми вкрали Астрал Доміне!"
+  },
+  {
+    "id": 639,
+    "code": "FACT_QUEST_SAVANT_MEET_3",
+    "active_log": "*We* haven't, but suspect the Rattkin have...",
+    "active_log_max": 99,
+    "active_log_uk": "*Ми* не крали, але підозрюємо, що це Раткіни..."
+  },
+  {
+    "id": 640,
+    "code": "FACT_QUEST_CROCK_GET_TO_SEA",
+    "active_log": "Crock says go through Bayjin to get to Sea Caves.",
+    "active_log_max": 99,
+    "active_log_uk": "Крок каже йти через Байджін до Морських печер."
+  },
+  {
+    "id": 641,
+    "code": "FACT_QUEST_CROCK_WHERE_IS_MARTEN",
+    "active_log": "According to Crock, Marten is in the Sea Caves!",
+    "active_log_max": 99,
+    "active_log_uk": "За словами Крока, Мартен у Морських печерах!"
+  },
+  {
+    "id": 642,
+    "code": "FACT_QUEST_CROCK_KILL_BREKEK",
+    "active_log": "Kill Brekek and return to Crock with proof!",
+    "active_log_max": 99,
+    "done_log": "Crock's mutant swamp frog is dead. Grow 'em big here.",
+    "done_log_max": 99,
+    "active_log_uk": "Убийте Брекека й поверніться до Крока з доказом!",
+    "done_log_uk": "Болотна жаба-мутант Крока мертва. Великими ж тут ростуть."
+  },
+  {
+    "id": 643,
+    "code": "FACT_QUEST_ANDROID_FOUND",
+    "active_log": "Found what seems to be a Savant Trooper.",
+    "active_log_max": 99,
+    "active_log_uk": "Знайшли щось схоже на штурмовика Саванта."
+  },
+  {
+    "id": 644,
+    "code": "FACT_QUEST_ANDROID_BROKEN",
+    "active_log": "This Android doesn't seem to be working right...",
+    "active_log_max": 99,
+    "done_log": "Fixed the Android! Can't wait to see what it knows...",
+    "done_log_max": 99,
+    "active_log_uk": "Цей андроїд, здається, працює несправно...",
+    "done_log_uk": "Андроїда полагоджено! Цікаво, що він знає..."
+  },
+  {
+    "id": 645,
+    "code": "FACT_QUEST_BAYJIN_JANETTE_HINT",
+    "active_log": "Jan-ette's ship may hold clue to Savant's location.",
+    "active_log_max": 99,
+    "active_log_uk": "На кораблі Жан-етт може бути підказка, де Савант."
+  },
+  {
+    "id": 646,
+    "code": "FACT_QUEST_UMPANI_FIND_GLUMPH",
+    "active_log": "Find Sgt. Glumph! Lost in Bayjin mission.",
+    "active_log_max": 99,
+    "done_log": "Found Sgt. Glumph. Mission accomplished.",
+    "done_log_max": 99,
+    "active_log_uk": "Знайдіть Серж. Гламфа! Зник у місії на Байджін.",
+    "done_log_uk": "Знайшли Серж. Гламфа. Місію виконано."
+  },
+  {
+    "id": 647,
+    "code": "FACT_QUEST_UMPANI_ESCORT_GLUMPH",
+    "active_log": "Escort Sgt. Glumph to Gen. Yamir.",
+    "active_log_max": 99,
+    "done_log": "Job done! Brought Sgt. Glumph safely home.",
+    "done_log_max": 99,
+    "active_log_uk": "Супроводіть Серж. Гламфа до Ген. Яміра.",
+    "done_log_uk": "Справу зроблено! Привели Серж. Гламфа живим додому."
+  },
+  {
+    "id": 648,
+    "code": "FACT_QUEST_UMPANI_FIND_GLUMPH_TRANG",
+    "active_log": "Freed an Umpani soldier, Sgt. Glumph in Bayjin.",
+    "active_log_max": 99,
+    "active_log_uk": "Звільнили бійця Умпані, Серж. Гламфа в Байджіні."
+  },
+  {
+    "id": 649,
+    "code": "FACT_QUEST_UMPANI_FIND_GLUMPH_NO_ALIGN",
+    "active_log": "Freed Umpani soldier Sgt. Glumph.",
+    "active_log_max": 99,
+    "active_log_uk": "Звільнили бійця Умпані Серж. Гламфа."
+  },
+  {
+    "id": 650,
+    "code": "FACT_QUEST_MARTEN_ON_SAVANT",
+    "active_log": "Marten reveals our destiny is to fight the Savant.",
+    "active_log_max": 99,
+    "active_log_uk": "Мартен розкриває: наша доля - битися з Савантом."
+  },
+  {
+    "id": 651,
+    "code": "FACT_QUEST_MARTEN_ON_FORGE",
+    "active_log": "Marten says the Cosmic Forge writes destiny itself!",
+    "active_log_max": 99,
+    "active_log_uk": "Мартен каже, що Космічна Кузня пише саму долю!"
+  },
+  {
+    "id": 652,
+    "code": "FACT_QUEST_MARTEN_GET_HELM",
+    "active_log": "Marten tells us we need the Helm of Serenity.",
+    "active_log_max": 99,
+    "active_log_uk": "Мартен каже, що нам потрібен Шолом Спокою."
+  },
+  {
+    "id": 653,
+    "code": "FACT_QUEST_ANSELM_ON_ASCENSION",
+    "active_log": "Met Anselm. He believes we are the ones to ascend!",
+    "active_log_max": 99,
+    "active_log_uk": "Зустріли Ансельма. Він вірить, що саме ми вознесемося!"
+  },
+  {
+    "id": 654,
+    "code": "FACT_QUEST_RAPAX_KING_MINDREAD_QUEEN",
+    "active_log": "Mindread Rapax King... the Queen is caged here.",
+    "active_log_max": 99,
+    "active_log_uk": "Читання думок короля Рапаксів... Королева тут у клітці."
+  },
+  {
+    "id": 655,
+    "code": "FACT_QUEST_RAPAX_FERRO_SEE_KING",
+    "active_log": "Ferro tells us the Rapax King wishes to see us.",
+    "active_log_max": 99,
+    "done_log": "We are now the official Rapax interrogators!",
+    "done_log_max": 99,
+    "active_log_uk": "Ферро каже, що король Рапаксів бажає нас бачити.",
+    "done_log_uk": "Тепер ми офіційні допитувачі Рапаксів!"
+  },
+  {
+    "id": 656,
+    "code": "FACT_QUEST_RAPAX_KING_FIND_PRISONERS",
+    "active_log": "Interrogate Umpani and T'Rang prisoners.",
+    "active_log_max": 99,
+    "done_log": "Found prisoners. Interrogation, of sorts, complete.",
+    "done_log_max": 99,
+    "active_log_uk": "Допитайте полонених Умпані та Т'Ранг.",
+    "done_log_uk": "Знайшли полонених. Допит, так би мовити, завершено."
+  },
+  {
+    "id": 657,
+    "code": "FACT_QUEST_RAPAX_KING_VERIFIED_ALLIANCE",
+    "active_log": "The King verified Savant and Rapax Alliance.",
+    "active_log_max": 99,
+    "active_log_uk": "Король підтвердив союз Саванта і Рапаксів."
+  },
+  {
+    "id": 658,
+    "code": "FACT_QUEST_RAPAX_KING_REVEALS_PLAN",
+    "active_log": "The Rapax plan to destroy Trynton then Bayjin.",
+    "active_log_max": 99,
+    "active_log_uk": "Рапакси планують знищити Трінтон, а потім Байджін."
+  },
+  {
+    "id": 659,
+    "code": "FACT_QUEST_RAPAX_QUEEN_REVEALS_BOMB",
+    "active_log": "Queen reveals entrance to Tower in Rapax Castle.",
+    "active_log_max": 99,
+    "active_log_uk": "Королева розкриває вхід до Вежі в Замку Рапаксів."
+  },
+  {
+    "id": 660,
+    "code": "FACT_QUEST_PEACE_MISSION_ON",
+    "active_log": "Achieve peace between Umpani and T'Rang!",
+    "active_log_max": 99,
+    "done_log": "Peace between Umpani and T'Rang achieved!",
+    "done_log_max": 99,
+    "active_log_uk": "Досягніть миру між Умпані та Т'Ранг!",
+    "done_log_uk": "Миру між Умпані та Т'Ранг досягнуто!"
+  },
+  {
+    "id": 661,
+    "code": "FACT_QUEST_PEACE_UNLOCK_CAGES",
+    "active_log": "Get key from Rapax Guard. Free Rodan & Drazic.",
+    "active_log_max": 99,
+    "done_log": "Freed Rodan and Drazic from cages!",
+    "done_log_max": 99,
+    "active_log_uk": "Візьміть ключ у вартового Рапаксів. Звільніть Родана й Дразича.",
+    "done_log_uk": "Звільнили Родана і Дразича з кліток!"
+  },
+  {
+    "id": 662,
+    "code": "FACT_QUEST_ORBITLOG_BLACKSHIP",
+    "active_log": "BLACK SHIP: Time, 2:21. Tracking Jammed.",
+    "active_log_max": 99,
+    "active_log_uk": "ЧОРНИЙ КОРАБЕЛЬ: Час, 2:21. Стеження заглушено."
+  },
+  {
+    "id": 663,
+    "code": "FACT_QUEST_ORBITLOG_GUARDIA",
+    "active_log": "GUARDIA: Time, 11:34. Systems Failure.",
+    "active_log_max": 99,
+    "active_log_uk": "ГВАРДІЯ: Час, 11:34. Відмова систем."
+  },
+  {
+    "id": 664,
+    "code": "FACT_QUEST_ORBITLOG_DEFENDER",
+    "active_log": "DEFENDER: Time, 11:37. Intercept mission...",
+    "active_log_max": 99,
+    "active_log_uk": "ЗАХИСНИК: Час, 11:37. Місія перехоплення..."
+  },
+  {
+    "id": 665,
+    "code": "FACT_QUEST_ORBITLOG_CALLISTO",
+    "active_log": "CALLISTO: Landed.",
+    "active_log_max": 99,
+    "active_log_uk": "КАЛЛІСТО: Здійснив посадку."
+  },
+  {
+    "id": 666,
+    "code": "FACT_QUEST_ORBITLOG_BLACKSHIP2",
+    "active_log": "BLACKSHIP: Tracking Jammed at Source.",
+    "active_log_max": 99,
+    "active_log_uk": "ЧОРНИЙ КОРАБЕЛЬ: Стеження заглушено біля джерела."
+  },
+  {
+    "id": 667,
+    "code": "FACT_QUEST_ORBITLOG_NARGISST",
+    "active_log": "NARGISST: Time, 141:24. Track: 2X 4Y 10Z",
+    "active_log_max": 99,
+    "active_log_uk": "НАРГІССТ: Час, 141:24. Курс: 2X 4Y 10Z"
+  },
+  {
+    "id": 668,
+    "code": "FACT_QUEST_ORBITLOG_GALLEON",
+    "active_log": "GALLEON: Time, 141:25. Landed. Mt. Gigas.",
+    "active_log_max": 99,
+    "active_log_uk": "ГАЛЕОН: Час, 141:25. Посадка. Гора Гігас."
+  },
+  {
+    "id": 669,
+    "code": "FACT_QUEST_ORBITLOG_BLACKSHIP3",
+    "active_log": "BLACK SHIP: ----Ship Destroyed----",
+    "active_log_max": 99,
+    "active_log_uk": "ЧОРНИЙ КОРАБЕЛЬ: ----Корабель знищено----"
+  },
+  {
+    "id": 670,
+    "code": "FACT_QUEST_ORBITCOOR_BLACKSHIP",
+    "active_log": "BLACKSHIP: Orbit Coordinates: 10:24",
+    "active_log_max": 99,
+    "active_log_uk": "ЧОРНИЙ КОРАБЕЛЬ: Координати орбіти: 10:24"
+  },
+  {
+    "id": 671,
+    "code": "FACT_QUEST_ORBITCOOR_TRANG",
+    "active_log": "NARGISST: Orbit Coordinates: 7:17",
+    "active_log_max": 99,
+    "active_log_uk": "НАРГІССТ: Координати орбіти: 7:17"
+  },
+  {
+    "id": 672,
+    "code": "FACT_QUEST_ANTONE_ZYNARYX_PLATE_ITEMS2",
+    "active_log": ". . . and Spider Silk",
+    "active_log_max": 99,
+    "active_log_uk": ". . . і павуковий шовк"
+  },
+  {
+    "id": 673,
+    "code": "FACT_QUEST_ANTONE_STEELHIDE_ITEMS2",
+    "active_log": ". . . Seeker Sac and a Iron Weed Thorn.",
+    "active_log_max": 99,
+    "active_log_uk": ". . . мішок шукача та шип залізного бур'яну."
+  },
+  {
+    "id": 674,
+    "code": "FACT_QUEST_ANTONE_FEATHERWEIGHT_ITEMS2",
+    "active_log": ". . . Feather and a Djinn Eye.",
+    "active_log_max": 99,
+    "active_log_uk": ". . . перо й око джина."
+  },
+  {
+    "id": 675,
+    "code": "FACT_QUEST_ANTONE_BEASTSLAYER_ITEMS2",
+    "active_log": ". . . and a Giant Picus Egg.",
+    "active_log_max": 99,
+    "active_log_uk": ". . . і яйце велетенського пікуса."
+  },
+  {
+    "id": 676,
+    "code": "FACT_QUEST_ANTONE_EBON_STAFF_ITEMS2",
+    "active_log": ". . .  Mummy Dust.",
+    "active_log_max": 99,
+    "active_log_uk": ". . .  прах мумії."
+  },
+  {
+    "id": 678,
+    "code": "FACT_QUEST_KILL_ALSEDEXUS",
+    "active_log": "We must kill Al-Sedexus to cure this condition...",
+    "active_log_max": 99,
+    "done_log": "At last, Al-Sedexus is dead!",
+    "done_log_max": 99,
+    "active_log_uk": "Ми маємо вбити Аль-Седексус, щоб вилікувати цей стан...",
+    "done_log_uk": "Нарешті Аль-Седексус мертва!"
+  },
+  {
+    "id": 679,
+    "code": "FACT_QUEST_FERRO_MIRROR_ARMOR_ITEMS",
+    "active_log": "Mirror Armor: Silver Ore, Obsidian from Rapax Rift...",
+    "active_log_max": 99,
+    "active_log_uk": "Дзеркальна броня: срібна руда, обсидіан із Розлому Рапаксів..."
+  },
+  {
+    "id": 680,
+    "code": "FACT_QUEST_FERRO_MIRROR_ARMOR_ITEMS2",
+    "active_log": "... and a Locket of Reflection.",
+    "active_log_max": 99,
+    "active_log_uk": "... і медальйон відображення."
+  },
+  {
+    "id": 681,
+    "code": "FACT_QUEST_FERRO_IVORY_BLADE_ITEMS",
+    "active_log": "Ivory Blade: Hogar tusk, piece of Coral from Sea",
+    "active_log_max": 99,
+    "active_log_uk": "Клинок слонової кістки: ікло хогара, корал з Морських"
+  },
+  {
+    "id": 682,
+    "code": "FACT_QUEST_FERRO_IVORY_BLADE_ITEM2",
+    "active_log": "... Caves and a Ring of Protection.",
+    "active_log_max": 99,
+    "active_log_uk": "... печер і перстень захисту."
+  },
+  {
+    "id": 683,
+    "code": "FACT_QUEST_FERRO_VAMPIRE_CHAIN_ITEMS",
+    "active_log": "Vampire Chain: Vampire Bat's Wing, a Prisoner's...",
+    "active_log_max": 99,
+    "active_log_uk": "Вампірський ланцюг: крило кажана-вампіра, ланцюг..."
+  },
+  {
+    "id": 684,
+    "code": "FACT_QUEST_FERRO_VAMPIRE_CHAIN_ITEM2",
+    "active_log": "... Chain from the Rift and the Heart of a Sorceress.",
+    "active_log_max": 99,
+    "active_log_uk": "... в'язня з Розлому і серце чародійки."
+  },
+  {
+    "id": 685,
+    "code": "FACT_QUEST_ALADRYIAN_GOTO_TEMPLE",
+    "active_log": "Initiation begins at Temple of the Initiate.",
+    "active_log_max": 99,
+    "done_log": "Our Initiation complete, we returned to Al-Adryian.",
+    "done_log_max": 99,
+    "active_log_uk": "Посвячення починається в Храмі Посвяченого.",
+    "done_log_uk": "Посвячення завершено, ми повернулися до Аль-Адріана."
+  },
+  {
+    "id": 686,
+    "code": "FACT_QUEST_RAPAX_INITIATES",
+    "active_log": "Complete Templar Initiation.",
+    "active_log_max": 99,
+    "done_log": "Templar Initiation Complete! ",
+    "done_log_max": 99,
+    "active_log_uk": "Пройдіть посвячення в Тамплієри.",
+    "done_log_uk": "Посвячення в Тамплієри завершено!"
+  },
+  {
+    "id": 688,
+    "code": "FACT_QUEST_FREE_QUEEN",
+    "active_log": "Free the Rapax Queen from her cage.",
+    "active_log_max": 99,
+    "done_log": "Rapax Queen is free and returning to Castle.",
+    "done_log_max": 99,
+    "active_log_uk": "Звільніть королеву Рапаксів з клітки.",
+    "done_log_uk": "Королева Рапаксів вільна і повертається в Замок."
+  },
+  {
+    "id": 689,
+    "code": "FACT_QUEST_RAPAX_RAFE2",
+    "active_log": "Beckoning Stone opens Al-Sedexus' altar's gate",
+    "active_log_max": 99,
+    "active_log_uk": "Камінь заклику відкриває браму вівтаря Аль-Седексус"
+  },
+  {
+    "id": 690,
+    "code": "FACT_QUEST_RAPAX_TEMPLAR_INPROGRESS",
+    "active_log": "Become a Templar Rapax.",
+    "active_log_max": 99,
+    "done_log": "We have become Templar Rapax!",
+    "done_log_max": 99,
+    "active_log_uk": "Станьте Тамплієром Рапаксів.",
+    "done_log_uk": "Ми стали Тамплієрами Рапаксів!"
+  },
+  {
+    "id": 691,
+    "code": "FACT_QUEST_ALADRYIAN_GOTO_TEMPLE_DETAIL1",
+    "active_log": "... for Initiation: Tell them Al-Adryian sent us.",
+    "active_log_max": 99,
+    "active_log_uk": "... для Посвячення: скажіть, що нас прислав Аль-Адріан."
+  },
+  {
+    "id": 692,
+    "code": "FACT_QUEST_ALADRYIAN_GOTO_TEMPLE_DETAIL2",
+    "active_log": "... for Initiation: Get 3 items of Al-Sedexus Canezou.",
+    "active_log_max": 99,
+    "active_log_uk": "... для Посвячення: здобудьте 3 речі Канзу Аль-Седексус."
+  },
+  {
+    "id": 693,
+    "code": "FACT_QUEST_RAPAX_TEMPLAR_CEREMONY_ACTIVE",
+    "active_log": "Complete Ceremony of the Initiate",
+    "active_log_max": 99,
+    "done_log": "The Ceremony is complete!",
+    "done_log_max": 99,
+    "active_log_uk": "Завершіть Церемонію Посвяченого",
+    "done_log_uk": "Церемонію завершено!"
+  },
+  {
+    "id": 694,
+    "code": "FACT_QUEST_ALADRYIAN_GOTO_TEMPLE_DETAIL3",
+    "active_log": "... for Initiation: Lastly, return to Al-Adryian.",
+    "active_log_max": 99,
+    "active_log_uk": "... для Посвячення: нарешті, поверніться до Аль-Адріана."
+  },
+  {
+    "id": 697,
+    "code": "FACT_QUEST_RAPAX_TEMPLAR_CEREMONY_ACTIVE1",
+    "active_log": "... For Ceremony: Dress a member in Canezou.",
+    "active_log_max": 99,
+    "active_log_uk": "... Для Церемонії: одягніть супутника в Канзу."
+  },
+  {
+    "id": 698,
+    "code": "FACT_QUEST_RAPAX_TEMPLAR_CEREMONY_ACTIVE2",
+    "active_log": "... For Ceremony: Use Dark Nectar upon Altar.",
+    "active_log_max": 99,
+    "active_log_uk": "... Для Церемонії: використайте Темний нектар на вівтарі."
+  },
+  {
+    "id": 700,
+    "code": "FACT_QUEST_TRANG_FIND_UMPANI_OPERATIVE",
+    "active_log": "Find Umpani Operative. \"Destiny Arrives Tonight.\"",
+    "active_log_max": 99,
+    "done_log": "Found Umpani Operative: Sgt. Kunar!",
+    "done_log_max": 99,
+    "active_log_uk": "Знайдіть агента Умпані. \"Доля прибуде цієї ночі.\"",
+    "done_log_uk": "Знайдено агента Умпані: Серж. Кунар!"
+  },
+  {
+    "id": 701,
+    "code": "FACT_QUEST_ANTONE_REPEAT_ITEM",
+    "active_log": "... but I had already provided it. He gave it back.",
+    "active_log_max": 99,
+    "active_log_uk": "... але це вже було передано. Він повернув це."
+  },
+  {
+    "id": 702,
+    "code": "FACT_QUEST_FERRO_REPEAT_ITEM",
+    "active_log": "... but I had already provided it. He gave it back.",
+    "active_log_max": 99,
+    "active_log_uk": "... але це вже було передано. Він повернув це."
+  },
+  {
+    "id": 703,
+    "code": "FACT_QUEST_BALBRAK_LETTER_MOOK",
+    "active_log": "Deliver Yamir's letter to Mook in Arnika. ",
+    "active_log_max": 99,
+    "done_log": "General's letter delivered. Report back to Balbrak.",
+    "done_log_max": 99,
+    "active_log_uk": "Доставити лист Яміра Мукам в Арніці.",
+    "done_log_uk": "Лист генерала доставлено. Доповісти Балбраку."
+  },
+  {
+    "id": 704,
+    "code": "FACT_QUEST_BALBRAK_MOOK_ACCEPTANCE",
+    "active_log": "Bring Mook's letter to Sgt. Balbrak.",
+    "active_log_max": 99,
+    "done_log": "Gave Mook's Letter to Balbrak.",
+    "done_log_max": 99,
+    "active_log_uk": "Принести лист Муків серж. Балбраку.",
+    "done_log_uk": "Лист Муків віддано Балбраку."
+  },
+  {
+    "id": 705,
+    "code": "FACT_YAMIR_MOTHER_OF_ALL_MISSIONS",
+    "active_log": "Find T'Rang transporter. Disable. Destroy ship!",
+    "active_log_max": 99,
+    "done_log": "Success! T'Rang ship destroyed! Report to Yamir.",
+    "done_log_max": 99,
+    "active_log_uk": "Знайти телепорт Т'Рангів. Вимкнути. Знищити корабель!",
+    "done_log_uk": "Успіх! Корабель Т'Рангів знищено! Доповісти Яміру."
+  },
+  {
+    "id": 706,
+    "code": "FACT_QUEST_YAMIR_BLOWUP_SAVANT",
+    "active_log": "Destroy Savant's ship. Use Cannons on Gigas top.",
+    "active_log_max": 99,
+    "done_log": "Savant's ship destroyed!! Report back to Yamir.",
+    "done_log_max": 99,
+    "active_log_uk": "Знищити корабель Саванта гарматами з вершини Гігаса.",
+    "done_log_uk": "Корабель Саванта знищено!! Доповісти Яміру."
+  },
+  {
+    "id": 707,
+    "code": "FACT_QUEST_BILDUBLU_RATTKIN",
+    "active_log": "Sgt. Bildublu says he's heard of Rattkin in Trynton.",
+    "active_log_max": 99,
+    "active_log_uk": "Серж. Білдублу каже, що чув про Раткінів у Трінтоні."
+  },
+  {
+    "id": 708,
+    "code": "FACT_QUEST_BILDUBLU_AP",
+    "active_log": "Sgt. Bildublu believes Cosmic Circle is a real place.",
+    "active_log_max": 99,
+    "active_log_uk": "Серж. Білдублу вірить, що Космічне Коло існує насправді."
+  },
+  {
+    "id": 709,
+    "code": "FACT_QUEST_SPARKLE_SHAMAN_MARTEN",
+    "active_log": "Pvt. Sparkle says talk to Shaman about Marten.",
+    "active_log_max": 99,
+    "active_log_uk": "Ряд. Спаркл радить поговорити з Шаманом про Мартена."
+  },
+  {
+    "id": 710,
+    "code": "FACT_QUEST_SPARKLE_SHAMAN_ASCENSION",
+    "active_log": "Pvt. Sparkle says talk to Shaman about Ascension.",
+    "active_log_max": 99,
+    "active_log_uk": "Ряд. Спаркл радить спитати Шамана про Вознесіння."
+  },
+  {
+    "id": 711,
+    "code": "FACT_QUEST_SPARKLE_RAT",
+    "active_log": "Pvt. Sparkle says the Trynnie have a Rat problem.",
+    "active_log_max": 99,
+    "active_log_uk": "Ряд. Спаркл каже, що у Трінні проблеми зі Щурами."
+  },
+  {
+    "id": 712,
+    "code": "FACT_QUEST_BALBRAK_COMM_CREDIT",
+    "active_log": "Go to Commissary and get equipped.",
+    "active_log_max": 99,
+    "done_log": "Got Commissary credit.",
+    "done_log_max": 99,
+    "active_log_uk": "Піти до інтенданта й отримати спорядження.",
+    "done_log_uk": "Отримано кредит в інтенданта."
+  },
+  {
+    "id": 713,
+    "code": "FACT_QUEST_KUNAR_INSTRUCTIONS1",
+    "active_log": "Got Fake Top Pass from Kunar. Use it to get inside",
+    "active_log_max": 99,
+    "active_log_uk": "Отримано фальшиву перепустку від Кунара. Проникнути"
+  },
+  {
+    "id": 714,
+    "code": "FACT_QUEST_KUNAR_INSTRUCTIONS2",
+    "active_log": "... Mt. Gigas. Get to top level. Reach ship and",
+    "active_log_max": 99,
+    "active_log_uk": "... в Гору Гігас на верхній рівень. Дійти до корабля"
+  },
+  {
+    "id": 715,
+    "code": "FACT_QUEST_KUNAR_INSTRUCTIONS3",
+    "active_log": "... sever latch cord. Code: \"Transfer to Base.\"",
+    "active_log_max": 99,
+    "active_log_uk": "... і перерізати трос замка. Код: \"Transfer to Base.\""
+  },
+  {
+    "id": 716,
+    "code": "FACT_QUEST_RUBBLE_DO_OC",
+    "active_log": "Complete Umpani Obstacle Course.",
+    "active_log_max": 99,
+    "done_log": "Obstacle Course complete. Report to Balbrak.",
+    "done_log_max": 99,
+    "active_log_uk": "Пройти смугу перешкод Умпані.",
+    "done_log_uk": "Смугу перешкод пройдено. Доповісти Балбраку."
+  },
+  {
+    "id": 717,
+    "code": "FACT_QUEST_BALBRAK_TO_RUBBLE_OC",
+    "active_log": "Report to Sgt. Rubble on Obstacle Course.",
+    "active_log_max": 99,
+    "done_log": "Reported for training at Obstacle Course.",
+    "done_log_max": 99,
+    "active_log_uk": "З'явитися до серж. Раббла на смузі перешкод.",
+    "done_log_uk": "Прибули на тренування на смугу перешкод."
+  },
+  {
+    "id": 718,
+    "code": "FACT_QUEST_PANRACK_BUY_FLAG",
+    "active_log": "Sgt. Panrack says we can get flag at Commissary.",
+    "active_log_max": 99,
+    "active_log_uk": "Серж. Панрак каже, прапор можна взяти в інтенданта."
+  },
+  {
+    "id": 719,
+    "code": "FACT_QUEST_BALBRAK_REPORT_YAMIR",
+    "active_log": "Report to General Yamir.",
+    "active_log_max": 99,
+    "done_log": "Reported to General Yamir as ordered.",
+    "done_log_max": 99,
+    "active_log_uk": "Доповісти генералу Яміру.",
+    "done_log_uk": "Доповіли генералу Яміру за наказом."
+  },
+  {
+    "id": 720,
+    "code": "FACT_QUEST_YAMIR_FORGE",
+    "active_log": "General tells of Cosmic Forge, pen of destiny.",
+    "active_log_max": 99,
+    "active_log_uk": "Генерал розповів про Космічну Кузню, перо долі."
+  },
+  {
+    "id": 721,
+    "code": "FACT_QUEST_YAMIR_BOYS_HOME",
+    "active_log": "Go to Bayjin and bring our troops back home!",
+    "active_log_max": 99,
+    "done_log": "Returned our soldier from Bayjin. ",
+    "done_log_max": 99,
+    "active_log_uk": "Вирушити на Байджін і повернути наших бійців додому!",
+    "done_log_uk": "Повернули нашого солдата з Байджіна."
+  },
+  {
+    "id": 722,
+    "code": "FACT_QUEST_YAMIR_TO_RUBBLE_UTU",
+    "active_log": "Report to Sgt. Rubble for UTU Training.",
+    "active_log_max": 99,
+    "done_log": "Reported to Sgt. Rubble as ordered.",
+    "done_log_max": 99,
+    "active_log_uk": "З'явитися до серж. Раббла на підготовку ПТП.",
+    "done_log_uk": "З'явилися до серж. Раббла за наказом."
+  },
+  {
+    "id": 723,
+    "code": "FACT_QUEST_YAMIR_GLUMPH_SURPRISE",
+    "active_log": "Brought Glumph to the General. He's safe at last.",
+    "active_log_max": 99,
+    "active_log_uk": "Доставили Гламфа до генерала. Нарешті він у безпеці."
+  },
+  {
+    "id": 724,
+    "code": "FACT_QUEST_BALBRAK_HIGARDI_ASCENSION",
+    "active_log": "Sgt. Balbrak says talk to Higardi about Ascension.",
+    "active_log_max": 99,
+    "active_log_uk": "Серж. Балбрак радить спитати Гігарді про Вознесіння."
+  },
+  {
+    "id": 725,
+    "code": "FACT_QUEST_UMPANI_BEGIN1",
+    "active_log": "Our ship was shot down by the Dark Savant...",
+    "active_log_max": 99,
+    "active_log_uk": "Наш корабель збив Темний Савант..."
+  },
+  {
+    "id": 726,
+    "code": "FACT_QUEST_UMPANI_BEGIN2",
+    "active_log": "... We all survived. Our luggage? Schrapnel, we",
+    "active_log_max": 99,
+    "active_log_uk": "... Ми всі вижили. А наш багаж? Лише уламки, як ми"
+  },
+  {
+    "id": 727,
+    "code": "FACT_QUEST_UMPANI_BEGIN3",
+    "active_log": "... figure. The Umpani got us out alive and brought",
+    "active_log_max": 99,
+    "active_log_uk": "... гадаємо. Умпані врятували нас і привели"
+  },
+  {
+    "id": 728,
+    "code": "FACT_QUEST_UMPANI_BEGIN4",
+    "active_log": "... us to Mt. Gigas. Haven't decided whether we'll",
+    "active_log_max": 99,
+    "active_log_uk": "... до Гори Гігас. Ще не вирішили, чи підемо"
+  },
+  {
+    "id": 729,
+    "code": "FACT_QUEST_UMPANI_BEGIN5",
+    "active_log": "... re-enlist. Such a big world. So much possibility.",
+    "active_log_max": 99,
+    "active_log_uk": "... знову на службу. Такий великий світ. Стільки шансів."
+  },
+  {
+    "id": 730,
+    "code": "FACT_QUEST_UMPANI_THE_END",
+    "active_log": "Sgt. Balbrak tossed us out of the IUF! ",
+    "active_log_max": 99,
+    "active_log_uk": "Серж. Балбрак вигнав нас із І.У.Ф.!"
+  },
+  {
+    "id": 731,
+    "code": "FACT_QUEST_BALBRAK_TO_TRANG_ITEM1",
+    "active_log": "Confirm T'Rang sighting at Marten's Bluff.",
+    "active_log_max": 99,
+    "done_log": "Confirmed T'Rang Camp! ",
+    "done_log_max": 99,
+    "active_log_uk": "Підтвердити появу Т'Рангів на Урвищі Мартена.",
+    "done_log_uk": "Табір Т'Рангів підтверджено!"
+  },
+  {
+    "id": 732,
+    "code": "FACT_QUEST_BALBRAK_TO_TRANG_ITEM2",
+    "active_log": "...Bring back 100 percent T'Rang item.",
+    "active_log_max": 99,
+    "active_log_uk": "...Принести 100-відсоткову річ Т'Рангів."
+  },
+  {
+    "id": 733,
+    "code": "FACT_QUEST_BALBRAK_RECON_REPORTS1",
+    "active_log": "Recon: News of 2 objects similar to Astral Dominae",
+    "active_log_max": 99,
+    "active_log_uk": "Розвідка: чутки про 2 предмети, схожі на Астрал Доміне"
+  },
+  {
+    "id": 735,
+    "code": "FACT_QUEST_BALBRAK_TO_RUBBLE_FR",
+    "active_log": "Report to Sgt. Rubble inside for more training.",
+    "active_log_max": 99,
+    "done_log": "Reported for Training with Rubble.",
+    "done_log_max": 99,
+    "active_log_uk": "З'явитися до серж. Раббла всередині для тренувань.",
+    "done_log_uk": "Прибули на тренування до Раббла."
+  },
+  {
+    "id": 736,
+    "code": "FACT_QUEST_BALBRAK_EWAXXLOGIN",
+    "active_log": "EWAXX: Login: STORM. Password: BIGBADMAMA.",
+    "active_log_max": 99,
+    "active_log_uk": "EWAXX: Логін: STORM. Пароль: BIGBADMAMA."
+  },
+  {
+    "id": 737,
+    "code": "FACT_QUEST_BALBRAK_GLUMPH",
+    "active_log": "Seems we missed one, Glumph, in Bayjin.",
+    "active_log_max": 99,
+    "active_log_uk": "Здається, ми пропустили одного: Гламфа на Байджіні."
+  },
+  {
+    "id": 738,
+    "code": "FACT_QUEST_BALBRAK_GLUMPH_SURPRISE",
+    "active_log": "Balbrak wants us and Glumph to see the General.",
+    "active_log_max": 99,
+    "active_log_uk": "Балбрак хоче, щоб ми з Гламфом пішли до генерала."
+  },
+  {
+    "id": 739,
+    "code": "FACT_QUEST_RUBBLE_SIGNUP",
+    "active_log": "Sgt. Rubble says I need to see Balbrak first...",
+    "active_log_max": 99,
+    "active_log_uk": "Серж. Раббл каже, що спершу треба піти до Балбрака..."
+  },
+  {
+    "id": 740,
+    "code": "FACT_QUEST_RUBBLE_FR1",
+    "active_log": "Got Rocket Launcher. Use Range to improve skill.",
+    "active_log_max": 99,
+    "active_log_uk": "Отримано ракетомет. Вправляйтеся на стрільбищі."
+  },
+  {
+    "id": 741,
+    "code": "FACT_QUEST_RUBBLE_FR2",
+    "active_log": "Report to Rubble at Covert Ops.",
+    "active_log_max": 99,
+    "done_log": "Reported at Covert Ops as requested.",
+    "done_log_max": 99,
+    "active_log_uk": "З'явитися до Раббла в центр таємних операцій.",
+    "done_log_uk": "З'явилися в центр таємних операцій за наказом."
+  },
+  {
+    "id": 742,
+    "code": "FACT_QUEST_RUBBLE_CO1",
+    "active_log": "Complete Covert Ops.",
+    "active_log_max": 99,
+    "done_log": "Completed Covert Ops. Report back to Balbrak.",
+    "done_log_max": 99,
+    "active_log_uk": "Виконати таємну операцію.",
+    "done_log_uk": "Таємну операцію виконано. Доповісти Балбраку."
+  },
+  {
+    "id": 743,
+    "code": "FACT_QUEST_RUBBLE_CO2",
+    "active_log": "... Get five flags. Get out alive. Report to Rubble.",
+    "active_log_max": 99,
+    "active_log_uk": "... Взяти п'ять прапорів. Вижити. Доповісти Рабблу."
+  },
+  {
+    "id": 744,
+    "code": "FACT_QUEST_RUBBLE_UTU",
+    "active_log": "Train for Underwater Tactical Unit. Suit up.",
+    "active_log_max": 99,
+    "done_log": "Training done... sort of. It's an on-the-job thing!",
+    "done_log_max": 99,
+    "active_log_uk": "Підготовка в ПТП (підводний загін). Вдягти скафандр.",
+    "done_log_uk": "Підготовка завершена... майже. Решта — вже у бою!"
+  },
+  {
+    "id": 745,
+    "code": "FACT_QUEST_RUBBLE_UTU2",
+    "active_log": "... UTU: Magic might not work. Keep our suits on at",
+    "active_log_max": 99,
+    "active_log_uk": "... ПТП: Магія може не діяти. Не знімати скафандри"
+  },
+  {
+    "id": 746,
+    "code": "FACT_QUEST_RUBBLE_UTU3",
+    "active_log": "... all times. One tunnel below leads to Bayjin.",
+    "active_log_max": 99,
+    "active_log_uk": "... ніколи. Один із тунелів унизу веде до Байджіна."
+  },
+  {
+    "id": 757,
+    "code": "FACT_QUEST_VI_BRING_TO_BRAFFIT",
+    "active_log": "Vi would like to see Lord Braffit...",
+    "active_log_max": 99,
+    "done_log": "Brought Vi to Braffit safely.",
+    "done_log_max": 99,
+    "active_log_uk": "Ві хотіла б побачити лорда Браффіта...",
+    "done_log_uk": "Безпечно привели Ві до Браффіта."
+  },
+  {
+    "id": 758,
+    "code": "FACT_QUEST_VI_BRING_TO_HELI",
+    "active_log": "Vi would like to visit He'Li at her bar.",
+    "active_log_max": 99,
+    "done_log": "Visited He'Li with Vi.",
+    "done_log_max": 99,
+    "active_log_uk": "Ві хотіла б завітати до Ге'Лі в її бар.",
+    "done_log_uk": "Відвідали Ге'Лі разом із Ві."
+  },
+  {
+    "id": 761,
+    "code": "FACT_QUEST_BELA_SETUP2",
+    "active_log": "Bela has long been interested in the Cosmic Circle.",
+    "active_log_max": 99,
+    "active_log_uk": "Бела давно цікавиться Космічним Колом."
+  },
+  {
+    "id": 762,
+    "code": "FACT_QUEST_BELA_SETUP3",
+    "active_log": "The Cosmic Forge is in the Cosmic Circle.",
+    "active_log_max": 99,
+    "active_log_uk": "Космічна Кузня знаходиться в Космічному Колі."
+  },
+  {
+    "id": 763,
+    "code": "FACT_QUEST_BELA_SETUP1",
+    "active_log": "We met Bela. He says he's been waiting for us.",
+    "active_log_max": 99,
+    "active_log_uk": "Зустріли Белу. Він каже, що давно чекав на нас."
+  },
+  {
+    "id": 764,
+    "code": "FACT_QUEST_BELA_AGREED",
+    "active_log": "Bela asked for our help, and we agreed.",
+    "active_log_max": 99,
+    "active_log_uk": "Бела попросив про допомогу, і ми погодилися."
+  },
+  {
+    "id": 765,
+    "code": "FACT_QUEST_BELA_PLAN1",
+    "active_log": "Bela's plan is this: We go to Arnika and disarm the",
+    "active_log_max": 99,
+    "active_log_uk": "План Бели такий: ми йдемо в Арніку, знешкоджуємо"
+  },
+  {
+    "id": 766,
+    "code": "FACT_QUEST_BELA_PLAN2",
+    "active_log": "... bomb inside the Tower. Then, we gather the 3",
+    "active_log_max": 99,
+    "active_log_uk": "... бомбу у Вежі. Потім збираємо 3"
+  },
+  {
+    "id": 767,
+    "code": "FACT_QUEST_BELA_PLAN3",
+    "active_log": "... artifacts and meet him on Ascension Peak.",
+    "active_log_max": 99,
+    "active_log_uk": "... артефакти і зустрічаємось із ним на Піку Вознесіння."
+  },
+  {
+    "id": 768,
+    "code": "FACT_QUEST_BELA_RING",
+    "active_log": "At long last, we returned Becky's ring.",
+    "active_log_max": 99,
+    "active_log_uk": "Нарешті ми повернули каблучку Беккі."
+  },
+  {
+    "id": 769,
+    "code": "FACT_QUEST_BELA_SETUP4",
+    "active_log": "Many years ago, the Forge was stolen from the",
+    "active_log_max": 99,
+    "active_log_uk": "Багато років тому Кузню викрали з"
+  },
+  {
+    "id": 770,
+    "code": "FACT_QUEST_BELA_SETUP5",
+    "active_log": "Cosmic Circle. That's how this whole mess began.",
+    "active_log_max": 99,
+    "active_log_uk": "Космічного Кола. Так і почалася вся ця халепа."
+  },
+  {
+    "id": 771,
+    "code": "FACT_QUEST_ALETHEIDES_MEET1",
+    "active_log": "Met Aletheides, who claims to be a servant of the",
+    "active_log_max": 99,
+    "active_log_uk": "Зустріли Алетеїда, який називає себе слугою"
+  },
+  {
+    "id": 772,
+    "code": "FACT_QUEST_ALETHEIDES_MEET2",
+    "active_log": "... Cosmic Lords. He says there are others here, the",
+    "active_log_max": 99,
+    "active_log_uk": "... Космічних Владик. Каже, що тут є й інші:"
+  },
+  {
+    "id": 773,
+    "code": "FACT_QUEST_ALETHEIDES_MEET3",
+    "active_log": "... Umpani, T'Rang, Mook and the Dark Savant, all",
+    "active_log_max": 99,
+    "active_log_uk": "... Умпані, Т'Ранги, Муки і Темний Савант, усі"
+  },
+  {
+    "id": 774,
+    "code": "FACT_QUEST_ALETHEIDES_MEET4",
+    "active_log": "... for the same reason: ascend to the Cosmic Circle.",
+    "active_log_max": 99,
+    "active_log_uk": "... з однією метою: зійти до Космічного Кола."
+  },
+  {
+    "id": 776,
+    "code": "FACT_QUEST_MOOK_BUDDY_TELLS_OF_CM",
+    "active_log": "Our Mook says these Mook have the Chaos Moliri!",
+    "active_log_max": 99,
+    "active_log_uk": "Наш Мук каже, що ці Муки мають Хаос Молірі!"
+  },
+  {
+    "id": 783,
+    "code": "FACT_QUEST_UMISSION_RODAN_MISSING",
+    "active_log": "Balbrak notes someone named Rodan is missing...",
+    "active_log_max": 99,
+    "done_log": "Found Rodan!",
+    "done_log_max": 99,
+    "active_log_uk": "Балбрак згадав, що зник хтось на ім'я Родан...",
+    "done_log_uk": "Родана знайдено!"
+  },
+  {
+    "id": 785,
+    "code": "FACT_QUEST_SAVANT_TARGET_COORDINATES1",
+    "active_log": "Use Orbit Tracker to get Orbital Coordinates",
+    "active_log_max": 99,
+    "active_log_uk": "Отримати орбітальні координати через орбітальний трекер"
+  },
+  {
+    "id": 798,
+    "code": "FACT_ASTRAL_FAKE_POSSESS1",
+    "active_log": "...Might be able to use this to fool others!",
+    "active_log_max": 99,
+    "active_log_uk": "...Можливо, цим вдасться обдурити інших!"
+  },
+  {
+    "id": 805,
+    "code": "FACT_QUEST_RAPAX_RAFE_SHE_DEAD",
+    "active_log": "Of course, we already killed her...",
+    "active_log_max": 99,
+    "active_log_uk": "Звісно, ми вже вбили її..."
+  }
+]

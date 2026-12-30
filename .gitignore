@@ -1,0 +1,29 @@
+# Original game assets, extracted English texts, built STIs & backups (NEVER commit copyrighted game files)
+data/
+backup/
+_ukrainizer_backup/
+*.SLF
+*.slf
+*.STI
+*.sti
+*.orig
+*.bin
+
+# Build & release binaries (published via GitHub Releases, not git history)
+build/
+release/
+*.exe
+*.zip
+*.dat
+
+# Dev-only convenience scripts & local batch automation
+tools/translate_workflow.py
+install_ukrainian.bat
+restore_english.bat
+
+# Python / IDE / OS
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db

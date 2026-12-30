@@ -1,0 +1,253 @@
+!Sir-Tech Canada, Ltd.
+
+!Продюсер
+Linda Currie
+
+
+!Геймдизайн
+Brenda (Garno) Brathwaite
+Linda Currie
+Alex Meduna
+Charles Miles
+
+!Додатковий геймдизайн
+Chris Camfield
+Alex Parlour
+Ian Currie
+Steve Taylor
+
+!Дизайнери-співавтори
+Уся команда проєкту!
+
+
+!Провідний інженер
+Derek Beland
+
+!Провідний програміст ігрових систем
+Alex Meduna
+
+!Програмісти
+Alex Parlour
+Steve Taylor
+Chris Camfield
+Andrew Emmons
+
+!Додаткові програмісти
+Mark Fournier
+Henning Hoffman
+Dave French
+Gilles Beauparlant
+
+
+!Провідні художники рівнів
+James Ferris
+Kris Eggleston
+
+!Художники рівнів
+Richard Dancause
+Jade Jones
+Norm Olsen
+Yu-Hsiang (Tim) Tseng
+
+!Додаткові текстури рівнів
+Andrew Stacey
+Joey Whelan
+Eric Belisle
+
+
+!Провідний модельєр персонажів і предметів
+Richard Dancause
+
+!Додаткове моделювання персонажів
+Lee Haneman
+
+!Текстури персонажів
+Andrew Stacey
+
+!Додаткові текстури персонажів
+Eric Belisle
+Joey Whelan
+
+
+!Анімація персонажів
+Lee Haneman
+Jade Jones
+
+!Додаткова анімація персонажів
+Scot Loving
+
+!Анімація ефектів заклять
+Jade Jones
+
+
+!2D-графіка та інтерфейс
+Andrew Stacey
+Joey Whelan
+
+!Додаткова графіка
+Eric Belisle
+
+!Попередній концепт-арт
+Dimitri Joannides
+
+
+!Сюжет
+Brenda (Garno) Brathwaite
+
+!Додатковий сюжет
+Charles Miles
+
+!Скрипти та діалоги NPC
+Brenda (Garno) Brathwaite
+
+!Репліки та тексти персонажів партії
+Charles Miles
+Brenda (Garno) Brathwaite
+
+!Додаткові тексти персонажів
+Linda Currie
+
+!Баланс монстрів і предметів
+Charles Miles
+
+
+!Додаткове продюсування
+Ian Currie
+
+
+!Оригінальний саундтрек
+Kevin Manthei
+
+!Додаткова музика (вступ)
+George Brook
+
+
+!Звуковий дизайн
+George Brook
+
+!Додатковий звуковий дизайн
+Robin Dumas
+Colin Schlachta
+
+!Розташування звуків
+Richard Dancause
+
+
+!Режисура озвучення
+Shaun Lyng
+
+!Актори озвучення
+Lynne Adams
+Sonja Ball
+Tyrone Benskin
+Maria Bircher
+Thor Bishopric
+Mark Camacho
+Emma Campbell
+Tedd Dillion
+Bruce Dinsmore
+Richard Dumont
+Kathleen Fee
+Ian Finley
+Susan Glover
+Alain Goulem
+A.J. Henderson
+Matt Holland
+Rick Jones
+Don Jordon
+John Koensgen
+Pauline Little
+Pierre Lenoir
+Gordon Masten
+Brady Moffat
+John Moore
+Jennifer Morehouse
+Eleanor Noble
+Simon Peacock
+Michael Rudder
+Terrence Scammell
+Jennifer Seguin
+Neil Shee
+Harry Standjoski
+John Tarzwell
+Laura Teasdale
+Danny Wells
+Ross Wilson
+Jane Woods
+
+!Студійний звукоінженер
+Marc Bourbonnais
+
+!Монтаж діалогів
+John Branton
+
+
+!Провідний альфа-тестувальник
+Felix Leung
+
+!Провідний бета-тестувальник
+Terry Brose
+
+!Внутрішні тестувальники
+Jason Parlour
+Jason Hickman
+Chris Camfield
+Ian Currie
+Linda Currie
+Richard Dancause
+Lee Haneman
+Jade Jones
+Roddie Kieley
+Shaun Lyng
+Alex Parlour
+Andrew Stacey
+Jeff Stone
+
+!Перевірка діалогів
+Cheryl Cunningham
+
+!Зовнішні тестувальники
+David DeMille
+Rick Rice
+Mary Jo DiBella
+Walter Phillips
+Tom Linkenback
+Robert Cummings
+Steve Goldstein
+Michel Gingras 
+Jeff Campbell
+Troy Brown
+Aaron McCaffrey
+Guy Rochette
+Penney May
+Bryan Birkrem
+Jim McDonnell
+Benjamin Bess
+Jeremy Janishewski
+Mike Gazlay
+Barry Gelfand
+Carlos Rocchetti
+Robert Josey
+Jon Krupp
+Matt Del Vecchio
+
+
+!Технічна підтримка
+Darin Mead
+
+!Дизайн вебсайту
+Jeff Stone
+
+!Адміністрація
+Cheryl Cunningham
+
+
+!Стороннє програмне забезпечення
+Miles Sound System. Copyright (C) 1991-2000 by RAD Game Tools, Inc.
+Bink Video. Copyright (C) 1997-2000 by RAD Game Tools, Inc.
+SurRender 3D Rasterizer. Hybrid Holding, Ltd.
+
+
+!Українська локалізація
+Створено спеціально для Wizardry 8
+Шрифти, інтерфейс, бази даних, репліки та діалоги

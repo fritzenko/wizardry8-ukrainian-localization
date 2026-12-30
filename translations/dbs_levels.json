@@ -1,0 +1,362 @@
+[
+  {
+    "id": 0,
+    "name": "Arnika",
+    "name_max": 29,
+    "name_uk": "Арніка"
+  },
+  {
+    "id": 1,
+    "name": "Ascension Peak",
+    "name_max": 29,
+    "name_uk": "Пік Вознесіння"
+  },
+  {
+    "id": 2,
+    "name": "Bayjin 1",
+    "name_max": 29,
+    "name_uk": "Байджін 1"
+  },
+  {
+    "id": 3,
+    "name": "Bayjin 2",
+    "name_max": 29,
+    "name_uk": "Байджін 2"
+  },
+  {
+    "id": 4,
+    "name": "Cosmic Circle",
+    "name_max": 29,
+    "name_uk": "Космічне Коло"
+  },
+  {
+    "id": 5,
+    "name": "Marten's Bluff 1",
+    "name_max": 29,
+    "name_uk": "Урвище Мартена 1"
+  },
+  {
+    "id": 6,
+    "name": "Marten's Bluff 2",
+    "name_max": 29,
+    "name_uk": "Урвище Мартена 2"
+  },
+  {
+    "id": 7,
+    "name": "Mine Tunnels",
+    "name_max": 29,
+    "name_uk": "Шахтні тунелі"
+  },
+  {
+    "id": 8,
+    "name": "Monastery 1",
+    "name_max": 29,
+    "name_uk": "Монастир 1"
+  },
+  {
+    "id": 9,
+    "name": "Monastery 2",
+    "name_max": 29,
+    "name_uk": "Монастир 2"
+  },
+  {
+    "id": 10,
+    "name": "Mt. Gigas Water Caves",
+    "name_max": 29,
+    "name_uk": "Гора Гігас: водні печери"
+  },
+  {
+    "id": 11,
+    "name": "Mt. Gigas Below Caves",
+    "name_max": 29,
+    "name_uk": "Гора Гігас: під печерами"
+  },
+  {
+    "id": 12,
+    "name": "Mt. Gigas Cave 1",
+    "name_max": 29,
+    "name_uk": "Гора Гігас: печера 1"
+  },
+  {
+    "id": 13,
+    "name": "Mt. Gigas Cave 2",
+    "name_max": 29,
+    "name_uk": "Гора Гігас: печера 2"
+  },
+  {
+    "id": 14,
+    "name": "Mt. Gigas (Outer)",
+    "name_max": 29,
+    "name_uk": "Гора Гігас (ззовні)"
+  },
+  {
+    "id": 15,
+    "name": "Mt. Gigas (Top)",
+    "name_max": 29,
+    "name_uk": "Гора Гігас (вершина)"
+  },
+  {
+    "id": 16,
+    "name": "Rapax Away Camp",
+    "name_max": 29,
+    "name_uk": "Табір Рапаксів"
+  },
+  {
+    "id": 17,
+    "name": "Rapax Cellar",
+    "name_max": 29,
+    "name_uk": "Підвал Рапаксів"
+  },
+  {
+    "id": 18,
+    "name": "Rapax Main Floor",
+    "name_max": 29,
+    "name_uk": "Головний поверх Рапаксів"
+  },
+  {
+    "id": 19,
+    "name": "Rapax Upper Floor",
+    "name_max": 29,
+    "name_uk": "Верхній поверх Рапаксів"
+  },
+  {
+    "id": 20,
+    "name": "Rapax Exterior",
+    "name_max": 29,
+    "name_uk": "Замок Рапаксів (ззовні)"
+  },
+  {
+    "id": 21,
+    "name": "Rapax Rift",
+    "name_max": 29,
+    "name_uk": "Розлом Рапаксів"
+  },
+  {
+    "id": 22,
+    "name": "Sea Cave 1",
+    "name_max": 29,
+    "name_uk": "Морська печера 1"
+  },
+  {
+    "id": 23,
+    "name": "Sea Cave 2",
+    "name_max": 29,
+    "name_uk": "Морська печера 2"
+  },
+  {
+    "id": 24,
+    "name": "Swamp",
+    "name_max": 29,
+    "name_uk": "Болото"
+  },
+  {
+    "id": 25,
+    "name": "Trynnie (Lower)",
+    "name_max": 29,
+    "name_uk": "Трінні (нижній ярус)"
+  },
+  {
+    "id": 26,
+    "name": "Trynnie (Upper)",
+    "name_max": 29,
+    "name_uk": "Трінні (верхній ярус)"
+  },
+  {
+    "id": 27,
+    "name": "Arnika_Trynton",
+    "name_max": 29,
+    "name_uk": "Арніка_Трінтон"
+  },
+  {
+    "id": 28,
+    "name": "Trynton_Swamp",
+    "name_max": 29,
+    "name_uk": "Трінтон_Болото"
+  },
+  {
+    "id": 29,
+    "name": "SouthEastWilderness",
+    "name_max": 29,
+    "name_uk": "Південно-східні дикі землі"
+  },
+  {
+    "id": 30,
+    "name": "Rift_Peak",
+    "name_max": 29,
+    "name_uk": "Розлом_Пік"
+  },
+  {
+    "id": 31,
+    "name": "NorthEastWilderness",
+    "name_max": 29,
+    "name_uk": "Північно-східні дикі землі"
+  },
+  {
+    "id": 32,
+    "name": "NorthWilderness",
+    "name_max": 29,
+    "name_uk": "Північні дикі землі"
+  },
+  {
+    "id": 33,
+    "name": "Arnika_StarterDungeon",
+    "name_max": 29,
+    "name_uk": "Арніка_Початкове підземелля"
+  },
+  {
+    "id": 34,
+    "name": "Peak_RapaxCastle",
+    "name_max": 29,
+    "name_uk": "Пік_Замок Рапаксів"
+  },
+  {
+    "id": 35,
+    "name": "Footstep Test Level",
+    "name_max": 29,
+    "name_uk": "Footstep Test Level"
+  },
+  {
+    "id": 36,
+    "name": "Savant Tower",
+    "name_max": 29,
+    "name_uk": "Вежа Саванта"
+  },
+  {
+    "id": 37,
+    "name": "Ratkin",
+    "name_max": 29,
+    "name_uk": "Раткіни"
+  },
+  {
+    "id": 38,
+    "name": "Spare12",
+    "name_max": 29,
+    "name_uk": "Spare12"
+  },
+  {
+    "id": 39,
+    "name": "Spare13",
+    "name_max": 29,
+    "name_uk": "Spare13"
+  },
+  {
+    "id": 40,
+    "name": "Spare14",
+    "name_max": 29,
+    "name_uk": "Spare14"
+  },
+  {
+    "id": 41,
+    "name": "Spare15",
+    "name_max": 29,
+    "name_uk": "Spare15"
+  },
+  {
+    "id": 42,
+    "name": "Spare16",
+    "name_max": 29,
+    "name_uk": "Spare16"
+  },
+  {
+    "id": 43,
+    "name": "Spare17",
+    "name_max": 29,
+    "name_uk": "Spare17"
+  },
+  {
+    "id": 44,
+    "name": "Spare18",
+    "name_max": 29,
+    "name_uk": "Spare18"
+  },
+  {
+    "id": 45,
+    "name": "Spare19",
+    "name_max": 29,
+    "name_uk": "Spare19"
+  },
+  {
+    "id": 46,
+    "name": "Spare21",
+    "name_max": 29,
+    "name_uk": "Spare21"
+  },
+  {
+    "id": 47,
+    "name": "Spare22",
+    "name_max": 29,
+    "name_uk": "Spare22"
+  },
+  {
+    "id": 48,
+    "name": "Spare23",
+    "name_max": 29,
+    "name_uk": "Spare23"
+  },
+  {
+    "id": 49,
+    "name": "Spare24",
+    "name_max": 29,
+    "name_uk": "Spare24"
+  },
+  {
+    "id": 50,
+    "name": "Spare25",
+    "name_max": 29,
+    "name_uk": "Spare25"
+  },
+  {
+    "id": 51,
+    "name": "Spare26",
+    "name_max": 29,
+    "name_uk": "Spare26"
+  },
+  {
+    "id": 52,
+    "name": "Spare27",
+    "name_max": 29,
+    "name_uk": "Spare27"
+  },
+  {
+    "id": 53,
+    "name": "Spare28",
+    "name_max": 29,
+    "name_uk": "Spare28"
+  },
+  {
+    "id": 54,
+    "name": "Spare29",
+    "name_max": 29,
+    "name_uk": "Spare29"
+  },
+  {
+    "id": 55,
+    "name": "Spare30",
+    "name_max": 29,
+    "name_uk": "Spare30"
+  },
+  {
+    "id": 56,
+    "name": "Spare31",
+    "name_max": 29,
+    "name_uk": "Spare31"
+  },
+  {
+    "id": 57,
+    "name": "Spare32",
+    "name_max": 29,
+    "name_uk": "Spare32"
+  },
+  {
+    "id": 58,
+    "name": "Spare33",
+    "name_max": 29,
+    "name_uk": "Spare33"
+  },
+  {
+    "id": 59,
+    "name": "Spare34",
+    "name_max": 29,
+    "name_uk": "Spare34"
+  }
+]

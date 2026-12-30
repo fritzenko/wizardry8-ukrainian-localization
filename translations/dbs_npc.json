@@ -1,0 +1,926 @@
+[
+  {
+    "id": 0,
+    "name": "T'Rang Pilot",
+    "name_max": 29,
+    "name_uk": "Пілот Т'Ранг"
+  },
+  {
+    "id": 1,
+    "name": "Saxx",
+    "name_max": 29,
+    "rpc_short": "Saxx",
+    "rpc_short_max": 9,
+    "rpc_full": "Saxx",
+    "rpc_full_max": 19,
+    "name_uk": "Сакс",
+    "rpc_short_uk": "Сакс",
+    "rpc_full_uk": "Сакс"
+  },
+  {
+    "id": 2,
+    "name": "Anna",
+    "name_max": 29,
+    "name_uk": "Анна"
+  },
+  {
+    "id": 3,
+    "name": "Antone",
+    "name_max": 29,
+    "name_uk": "Антон"
+  },
+  {
+    "id": 4,
+    "name": "He'Li",
+    "name_max": 29,
+    "name_uk": "Ге'Лі"
+  },
+  {
+    "id": 5,
+    "name": "Lorrac",
+    "name_max": 29,
+    "name_uk": "Лоррак"
+  },
+  {
+    "id": 6,
+    "name": "Aletheides",
+    "name_max": 29,
+    "name_uk": "Алетеїд"
+  },
+  {
+    "id": 7,
+    "name": "Myles",
+    "name_max": 29,
+    "rpc_short": "Myles",
+    "rpc_short_max": 9,
+    "rpc_full": "Myles",
+    "rpc_full_max": 19,
+    "name_uk": "Майлз",
+    "rpc_short_uk": "Майлз",
+    "rpc_full_uk": "Майлз"
+  },
+  {
+    "id": 8,
+    "name": "Nord",
+    "name_max": 29,
+    "name_uk": "Норд"
+  },
+  {
+    "id": 9,
+    "name": "Tramain",
+    "name_max": 29,
+    "name_uk": "Трамейн"
+  },
+  {
+    "id": 10,
+    "name": "Braffit",
+    "name_max": 29,
+    "name_uk": "Браффіт"
+  },
+  {
+    "id": 11,
+    "name": "HLL Scanning Panel",
+    "name_max": 29,
+    "name_uk": "Панель сканування HLL"
+  },
+  {
+    "id": 12,
+    "name": "Sgt. Balbrak",
+    "name_max": 29,
+    "name_uk": "Серж. Балбрак"
+  },
+  {
+    "id": 13,
+    "name": "Arnika Bank Guard",
+    "name_max": 29,
+    "name_uk": "Охоронець банку Арніки"
+  },
+  {
+    "id": 14,
+    "name": "Speaker",
+    "name_max": 29,
+    "name_uk": "Гучномовець"
+  },
+  {
+    "id": 15,
+    "name": "Z'Ant",
+    "name_max": 29,
+    "rpc_short": "Z'Ant",
+    "rpc_short_max": 9,
+    "rpc_full": "Z'Ant T'Rang",
+    "rpc_full_max": 19,
+    "name_uk": "З'Ант",
+    "rpc_short_uk": "З'Ант",
+    "rpc_full_uk": "З'Ант Т'Ранг"
+  },
+  {
+    "id": 16,
+    "name": "Drazic",
+    "name_max": 29,
+    "rpc_short": "Drazic",
+    "rpc_short_max": 9,
+    "rpc_full": "Drazic",
+    "rpc_full_max": 19,
+    "name_uk": "Дразич",
+    "rpc_short_uk": "Дразич",
+    "rpc_full_uk": "Дразич"
+  },
+  {
+    "id": 17,
+    "name": "Rodan Lewarx",
+    "name_max": 29,
+    "rpc_short": "Rodan",
+    "rpc_short_max": 9,
+    "rpc_full": "Rodan",
+    "rpc_full_max": 19,
+    "name_uk": "Родан Леваркс",
+    "rpc_short_uk": "Родан",
+    "rpc_full_uk": "Родан"
+  },
+  {
+    "id": 18,
+    "name": "General Yamir",
+    "name_max": 29,
+    "name_uk": "Генерал Ямір"
+  },
+  {
+    "id": 19,
+    "name": "HllIntruder",
+    "name_max": 29,
+    "name_uk": "HllIntruder"
+  },
+  {
+    "id": 20,
+    "name": "Blackbox",
+    "name_max": 29,
+    "name_uk": "Чорна скринька"
+  },
+  {
+    "id": 21,
+    "name": "Callisto",
+    "name_max": 29,
+    "name_uk": "Каллісто"
+  },
+  {
+    "id": 22,
+    "name": "Orbittracker",
+    "name_max": 29,
+    "name_uk": "Трекер орбіти"
+  },
+  {
+    "id": 23,
+    "name": "Screg",
+    "name_max": 29,
+    "name_uk": "Скрег"
+  },
+  {
+    "id": 24,
+    "name": "Vi Domina",
+    "name_max": 29,
+    "rpc_short": "Vi",
+    "rpc_short_max": 9,
+    "rpc_full": "Vi Domina",
+    "rpc_full_max": 19,
+    "name_uk": "Ві Доміна",
+    "rpc_short_uk": "Ві",
+    "rpc_full_uk": "Ві Доміна"
+  },
+  {
+    "id": 25,
+    "name": "Arnika Patrol",
+    "name_max": 29,
+    "name_uk": "Патруль Арніки"
+  },
+  {
+    "id": 26,
+    "name": "Arnika Fellow",
+    "name_max": 29,
+    "name_uk": "Мешканець Арніки"
+  },
+  {
+    "id": 27,
+    "name": "EWAXX",
+    "name_max": 29,
+    "name_uk": "EWAXX"
+  },
+  {
+    "id": 28,
+    "name": "Play Day",
+    "name_max": 29,
+    "name_uk": "Play Day"
+  },
+  {
+    "id": 29,
+    "name": "Raven Rapax",
+    "name_max": 29,
+    "name_uk": "Рейвен Рапакс"
+  },
+  {
+    "id": 30,
+    "name": "Crock",
+    "name_max": 29,
+    "name_uk": "Крок"
+  },
+  {
+    "id": 31,
+    "name": "T'Rang Guard",
+    "name_max": 29,
+    "name_uk": "Вартовий Т'Ранг"
+  },
+  {
+    "id": 32,
+    "name": "RFS-81",
+    "name_max": 29,
+    "rpc_short": "RFS-81",
+    "rpc_short_max": 9,
+    "rpc_full": "RFS-81",
+    "rpc_full_max": 19,
+    "name_uk": "RFS-81",
+    "rpc_short_uk": "RFS-81",
+    "rpc_full_uk": "RFS-81"
+  },
+  {
+    "id": 33,
+    "name": "RFS-81",
+    "name_max": 29,
+    "rpc_short": "RFS-81",
+    "rpc_short_max": 9,
+    "rpc_full": "RFS-81",
+    "rpc_full_max": 19,
+    "name_uk": "RFS-81",
+    "rpc_short_uk": "RFS-81",
+    "rpc_full_uk": "RFS-81"
+  },
+  {
+    "id": 34,
+    "name": "Sadok",
+    "name_max": 29,
+    "name_uk": "Садок"
+  },
+  {
+    "id": 35,
+    "name": "Tantris",
+    "name_max": 29,
+    "rpc_short": "Tantris",
+    "rpc_short_max": 9,
+    "rpc_full": "Tantris T'Rang",
+    "rpc_full_max": 19,
+    "name_uk": "Тантріс",
+    "rpc_short_uk": "Тантріс",
+    "rpc_full_uk": "Тантріс Т'Ранг"
+  },
+  {
+    "id": 36,
+    "name": "Marten",
+    "name_max": 29,
+    "name_uk": "Мартен"
+  },
+  {
+    "id": 37,
+    "name": "Nargisst",
+    "name_max": 29,
+    "name_uk": "Наргісст"
+  },
+  {
+    "id": 38,
+    "name": "Rapax Patrol",
+    "name_max": 29,
+    "name_uk": "Патруль рапаксів"
+  },
+  {
+    "id": 39,
+    "name": "T'Rang Patrol",
+    "name_max": 29,
+    "name_uk": "Патруль Т'Ранг"
+  },
+  {
+    "id": 40,
+    "name": "T'Rang Harassment",
+    "name_max": 29,
+    "name_uk": "Рейд Т'Ранг"
+  },
+  {
+    "id": 41,
+    "name": "Sgt. Rubble",
+    "name_max": 29,
+    "name_uk": "Серж. Раббл"
+  },
+  {
+    "id": 42,
+    "name": "Pvt. Panrack",
+    "name_max": 29,
+    "name_uk": "Ряд. Панрак"
+  },
+  {
+    "id": 43,
+    "name": "Sgt. Glumph",
+    "name_max": 29,
+    "rpc_short": "Glumph",
+    "rpc_short_max": 9,
+    "rpc_full": "Sgt. Glumph",
+    "rpc_full_max": 19,
+    "name_uk": "Серж. Гламф",
+    "rpc_short_uk": "Гламф",
+    "rpc_full_uk": "Серж. Гламф"
+  },
+  {
+    "id": 44,
+    "name": "Sgt. Kunar",
+    "name_max": 29,
+    "name_uk": "Серж. Кунар"
+  },
+  {
+    "id": 45,
+    "name": "Aletheides",
+    "name_max": 29,
+    "name_uk": "Алетеїд"
+  },
+  {
+    "id": 46,
+    "name": "Aletheides",
+    "name_max": 29,
+    "name_uk": "Алетеїд"
+  },
+  {
+    "id": 47,
+    "name": "Aletheides",
+    "name_max": 29,
+    "name_uk": "Алетеїд"
+  },
+  {
+    "id": 48,
+    "name": "Amit",
+    "name_max": 29,
+    "name_uk": "Аміт"
+  },
+  {
+    "id": 49,
+    "name": "The Rapax Prince",
+    "name_max": 29,
+    "name_uk": "Принц рапаксів"
+  },
+  {
+    "id": 50,
+    "name": "Al-Child",
+    "name_max": 29,
+    "name_uk": "Аль-Дитя"
+  },
+  {
+    "id": 51,
+    "name": "Dark Savant",
+    "name_max": 29,
+    "name_uk": "Темний Савант"
+  },
+  {
+    "id": 52,
+    "name": "Bela",
+    "name_max": 29,
+    "name_uk": "Бела"
+  },
+  {
+    "id": 53,
+    "name": "Set Fact",
+    "name_max": 29,
+    "name_uk": "Set Fact"
+  },
+  {
+    "id": 54,
+    "name": "Rapax Trooper",
+    "name_max": 29,
+    "name_uk": "Солдат рапаксів"
+  },
+  {
+    "id": 55,
+    "name": "Rapax Guard",
+    "name_max": 29,
+    "name_uk": "Вартовий рапаксів"
+  },
+  {
+    "id": 56,
+    "name": "Pvt. Sparkle",
+    "name_max": 29,
+    "rpc_short": "Sparkle",
+    "rpc_short_max": 9,
+    "rpc_full": "Pvt. Sparkle",
+    "rpc_full_max": 19,
+    "name_uk": "Ряд. Спаркл",
+    "rpc_short_uk": "Спаркл",
+    "rpc_full_uk": "Ряд. Спаркл"
+  },
+  {
+    "id": 57,
+    "name": "Ferro",
+    "name_max": 29,
+    "name_uk": "Ферро"
+  },
+  {
+    "id": 58,
+    "name": "Surdan",
+    "name_max": 29,
+    "name_uk": "Сурдан"
+  },
+  {
+    "id": 59,
+    "name": "Al-Adryian",
+    "name_max": 29,
+    "name_uk": "Аль-Адріан"
+  },
+  {
+    "id": 60,
+    "name": "Saydin",
+    "name_max": 29,
+    "name_uk": "Сайдін"
+  },
+  {
+    "id": 61,
+    "name": "Al-Asaiz",
+    "name_max": 29,
+    "name_uk": "Аль-Асаїз"
+  },
+  {
+    "id": 62,
+    "name": "Al-Madeus",
+    "name_max": 29,
+    "name_uk": "Аль-Мадеус"
+  },
+  {
+    "id": 63,
+    "name": "Al-Lure",
+    "name_max": 29,
+    "name_uk": "Аль-Люр"
+  },
+  {
+    "id": 64,
+    "name": "Al-Sedexus",
+    "name_max": 29,
+    "name_uk": "Аль-Седексус"
+  },
+  {
+    "id": 65,
+    "name": "Al-Adryian",
+    "name_max": 29,
+    "name_uk": "Аль-Адріан"
+  },
+  {
+    "id": 66,
+    "name": "Al-Sedexus",
+    "name_max": 29,
+    "name_uk": "Аль-Седексус"
+  },
+  {
+    "id": 67,
+    "name": "Constable",
+    "name_max": 29,
+    "name_uk": "Констебль"
+  },
+  {
+    "id": 68,
+    "name": "Rafe",
+    "name_max": 29,
+    "name_uk": "Рейф"
+  },
+  {
+    "id": 69,
+    "name": "DS Ball",
+    "name_max": 29,
+    "name_uk": "DS Ball"
+  },
+  {
+    "id": 70,
+    "name": "DS Bomb",
+    "name_max": 29,
+    "name_uk": "DS Bomb"
+  },
+  {
+    "id": 71,
+    "name": "Chief Gari",
+    "name_max": 29,
+    "name_uk": "Вождь Гарі"
+  },
+  {
+    "id": 72,
+    "name": "Don Barlone",
+    "name_max": 29,
+    "name_uk": "Дон Барлоне"
+  },
+  {
+    "id": 73,
+    "name": "Fuzzfas",
+    "name_max": 29,
+    "name_uk": "Фазфас"
+  },
+  {
+    "id": 74,
+    "name": "Madras",
+    "name_max": 29,
+    "rpc_short": "Madras",
+    "rpc_short_max": 9,
+    "rpc_full": "Madras, Gadgeteer to",
+    "rpc_full_max": 19,
+    "name_uk": "Мадрас",
+    "rpc_short_uk": "Мадрас",
+    "rpc_full_uk": "Мадрас, Винахідник"
+  },
+  {
+    "id": 75,
+    "name": "Milano Calzone",
+    "name_max": 29,
+    "name_uk": "Мілано Кальцоне"
+  },
+  {
+    "id": 76,
+    "name": "Shaman Das",
+    "name_max": 29,
+    "name_uk": "Шаман Дас"
+  },
+  {
+    "id": 77,
+    "name": "Shaman Das",
+    "name_max": 29,
+    "name_uk": "Шаман Дас"
+  },
+  {
+    "id": 78,
+    "name": "TRYNFOUN",
+    "name_max": 29,
+    "name_uk": "TRYNFOUN"
+  },
+  {
+    "id": 79,
+    "name": "Sexus",
+    "name_max": 29,
+    "rpc_short": "Sexus",
+    "rpc_short_max": 9,
+    "rpc_full": "Sexus Rapax",
+    "rpc_full_max": 19,
+    "name_uk": "Сексус",
+    "rpc_short_uk": "Сексус",
+    "rpc_full_uk": "Сексус Рапакс"
+  },
+  {
+    "id": 80,
+    "name": "Burz",
+    "name_max": 29,
+    "name_uk": "Бурз"
+  },
+  {
+    "id": 81,
+    "name": "The Rapax King",
+    "name_max": 29,
+    "name_uk": "Король рапаксів"
+  },
+  {
+    "id": 82,
+    "name": "Rattus Rattus",
+    "name_max": 29,
+    "name_uk": "Раттус Раттус"
+  },
+  {
+    "id": 83,
+    "name": "Savant Henchman",
+    "name_max": 29,
+    "name_uk": "Поплічник Саванта"
+  },
+  {
+    "id": 84,
+    "name": "The Rapax Prince",
+    "name_max": 29,
+    "name_uk": "Принц рапаксів"
+  },
+  {
+    "id": 85,
+    "name": "The Rapax Prince",
+    "name_max": 29,
+    "name_uk": "Принц рапаксів"
+  },
+  {
+    "id": 86,
+    "name": "The Rapax Queen",
+    "name_max": 29,
+    "name_uk": "Королева рапаксів"
+  },
+  {
+    "id": 87,
+    "name": "Bela",
+    "name_max": 29,
+    "name_uk": "Бела"
+  },
+  {
+    "id": 88,
+    "name": "EWAXX CANNON1",
+    "name_max": 29,
+    "name_uk": "EWAXX CANNON1"
+  },
+  {
+    "id": 89,
+    "name": "EWAXX SENTRY",
+    "name_max": 29,
+    "name_uk": "EWAXX SENTRY"
+  },
+  {
+    "id": 90,
+    "name": "Screg",
+    "name_max": 29,
+    "name_uk": "Скрег"
+  },
+  {
+    "id": 91,
+    "name": "EWAXXTRAIN",
+    "name_max": 29,
+    "name_uk": "EWAXXTRAIN"
+  },
+  {
+    "id": 92,
+    "name": "EWAXXLIFT3",
+    "name_max": 29,
+    "name_uk": "EWAXXLIFT3"
+  },
+  {
+    "id": 93,
+    "name": "EWAXXLIFT1",
+    "name_max": 29,
+    "name_uk": "EWAXXLIFT1"
+  },
+  {
+    "id": 94,
+    "name": "EWAXXLIFT2",
+    "name_max": 29,
+    "name_uk": "EWAXXLIFT2"
+  },
+  {
+    "id": 95,
+    "name": "EWAXXTOPDOOR1",
+    "name_max": 29,
+    "name_uk": "EWAXXTOPDOOR1"
+  },
+  {
+    "id": 96,
+    "name": "EWAXXTOPDOOR2",
+    "name_max": 29,
+    "name_uk": "EWAXXTOPDOOR2"
+  },
+  {
+    "id": 97,
+    "name": "Rapax Prisoner",
+    "name_max": 29,
+    "name_uk": "Полонений рапакс"
+  },
+  {
+    "id": 98,
+    "name": "Jan-Ette",
+    "name_max": 29,
+    "name_uk": "Джан-Етт"
+  },
+  {
+    "id": 99,
+    "name": "Vi Domina",
+    "name_max": 29,
+    "rpc_short": "Vi",
+    "rpc_short_max": 9,
+    "rpc_full": "Vi Domina",
+    "rpc_full_max": 19,
+    "name_uk": "Ві Доміна",
+    "rpc_short_uk": "Ві",
+    "rpc_full_uk": "Ві Доміна"
+  },
+  {
+    "id": 100,
+    "name": "Marten",
+    "name_max": 29,
+    "name_uk": "Мартен"
+  },
+  {
+    "id": 101,
+    "name": "Anselm",
+    "name_max": 29,
+    "name_uk": "Ансельм"
+  },
+  {
+    "id": 102,
+    "name": "Arnika Guard",
+    "name_max": 29,
+    "name_uk": "Вартовий Арніки"
+  },
+  {
+    "id": 103,
+    "name": "Armika Harassment",
+    "name_max": 29,
+    "name_uk": "Рейд Арніки"
+  },
+  {
+    "id": 104,
+    "name": "Urq",
+    "name_max": 29,
+    "rpc_short": "Urq",
+    "rpc_short_max": 9,
+    "rpc_full": "Specialist Urq",
+    "rpc_full_max": 19,
+    "name_uk": "Урк",
+    "rpc_short_uk": "Урк",
+    "rpc_full_uk": "Спеціаліст Урк"
+  },
+  {
+    "id": 105,
+    "name": "Mook Guard",
+    "name_max": 29,
+    "name_uk": "Вартовий муків"
+  },
+  {
+    "id": 106,
+    "name": "Mook Patrol",
+    "name_max": 29,
+    "name_uk": "Патруль муків"
+  },
+  {
+    "id": 107,
+    "name": "Rapax Drunk",
+    "name_max": 29,
+    "name_uk": "П'яний рапакс"
+  },
+  {
+    "id": 108,
+    "name": "Savant Trooper",
+    "name_max": 29,
+    "name_uk": "Солдат Саванта"
+  },
+  {
+    "id": 109,
+    "name": "Rapax Harassment",
+    "name_max": 29,
+    "name_uk": "Рейд рапаксів"
+  },
+  {
+    "id": 110,
+    "name": "King's Assassin",
+    "name_max": 29,
+    "name_uk": "Королівський убивця"
+  },
+  {
+    "id": 111,
+    "name": "Rapax Jail Guard",
+    "name_max": 29,
+    "name_uk": "Тюремний вартовий рапаксів"
+  },
+  {
+    "id": 112,
+    "name": "Trynnie Guard",
+    "name_max": 29,
+    "name_uk": "Вартовий Трінні"
+  },
+  {
+    "id": 113,
+    "name": "Rapax Female Guard",
+    "name_max": 29,
+    "name_uk": "Вартова рапаксів"
+  },
+  {
+    "id": 114,
+    "name": "Rapax Female Patrol",
+    "name_max": 29,
+    "name_uk": "Жіночий патруль рапаксів"
+  },
+  {
+    "id": 115,
+    "name": "Shaman Das",
+    "name_max": 29,
+    "name_uk": "Шаман Дас"
+  },
+  {
+    "id": 116,
+    "name": "Rattkin Guard",
+    "name_max": 29,
+    "name_uk": "Вартовий раткінів"
+  },
+  {
+    "id": 117,
+    "name": "Rattkin Harass",
+    "name_max": 29,
+    "name_uk": "Рейд раткінів"
+  },
+  {
+    "id": 118,
+    "name": "Rattkin Patrol",
+    "name_max": 29,
+    "name_uk": "Патруль раткінів"
+  },
+  {
+    "id": 119,
+    "name": "Trynnie Ghost",
+    "name_max": 29,
+    "name_uk": "Привид Трінні"
+  },
+  {
+    "id": 120,
+    "name": "Trynnie Patrol",
+    "name_max": 29,
+    "name_uk": "Патруль Трінні"
+  },
+  {
+    "id": 121,
+    "name": "Sgt. Bildublu",
+    "name_max": 29,
+    "name_uk": "Серж. Білдублу"
+  },
+  {
+    "id": 122,
+    "name": "Umpani Guard",
+    "name_max": 29,
+    "name_uk": "Вартовий Умпані"
+  },
+  {
+    "id": 123,
+    "name": "EWAXXCANNON2",
+    "name_max": 29,
+    "name_uk": "EWAXXCANNON2"
+  },
+  {
+    "id": 124,
+    "name": "EWAXX Officer1",
+    "name_max": 29,
+    "name_uk": "EWAXX Officer1"
+  },
+  {
+    "id": 125,
+    "name": "EWAXX Officer 2",
+    "name_max": 29,
+    "name_uk": "EWAXX Officer 2"
+  },
+  {
+    "id": 126,
+    "name": "EWAXX Teleport",
+    "name_max": 29,
+    "name_uk": "EWAXX Teleport"
+  },
+  {
+    "id": 127,
+    "name": "EWAXX Landing",
+    "name_max": 29,
+    "name_uk": "EWAXX Landing"
+  },
+  {
+    "id": 128,
+    "name": "Umpani Harass",
+    "name_max": 29,
+    "name_uk": "Рейд Умпані"
+  },
+  {
+    "id": 129,
+    "name": "Umpani Patrol",
+    "name_max": 29,
+    "name_uk": "Патруль Умпані"
+  },
+  {
+    "id": 130,
+    "name": "Umpani Hut Hut",
+    "name_max": 29,
+    "name_uk": "Умпані Ать-два"
+  },
+  {
+    "id": 132,
+    "name": "Dark Savant",
+    "name_max": 29,
+    "name_uk": "Темний Савант"
+  },
+  {
+    "id": 133,
+    "name": "Dark Savant",
+    "name_max": 29,
+    "name_uk": "Темний Савант"
+  },
+  {
+    "id": 134,
+    "name": "Dark Savant",
+    "name_max": 29,
+    "name_uk": "Темний Савант"
+  },
+  {
+    "id": 135,
+    "name": "Phoonzang",
+    "name_max": 29,
+    "name_uk": "Фунзанг"
+  },
+  {
+    "id": 136,
+    "name": "Aletheides",
+    "name_max": 29,
+    "name_uk": "Алетеїд"
+  },
+  {
+    "id": 138,
+    "name": "Templar Guard",
+    "name_max": 29,
+    "name_uk": "Вартовий тамплієрів"
+  },
+  {
+    "id": 139,
+    "name": "Sgt. Rubble",
+    "name_max": 29,
+    "name_uk": "Серж. Раббл"
+  },
+  {
+    "id": 140,
+    "name": "Roddy T'Rang",
+    "name_max": 29,
+    "name_uk": "Родді Т'Ранг"
+  }
+]

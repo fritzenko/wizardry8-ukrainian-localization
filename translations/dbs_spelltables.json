@@ -1,0 +1,866 @@
+[
+  {
+    "id": 0,
+    "name": "None",
+    "name_max": 29,
+    "name_uk": "Немає"
+  },
+  {
+    "id": 1,
+    "name": "Acid Splash",
+    "name_max": 29,
+    "name_uk": "Кислотний сплеск"
+  },
+  {
+    "id": 2,
+    "name": "Bless",
+    "name_max": 29,
+    "name_uk": "Благословення"
+  },
+  {
+    "id": 3,
+    "name": "Charm",
+    "name_max": 29,
+    "name_uk": "Очарування"
+  },
+  {
+    "id": 4,
+    "name": "Frost",
+    "name_max": 29,
+    "name_uk": "Мороз"
+  },
+  {
+    "id": 5,
+    "name": "Energy Blast",
+    "name_max": 29,
+    "name_uk": "Енергетичний вибух"
+  },
+  {
+    "id": 6,
+    "name": "Heal Wounds",
+    "name_max": 29,
+    "name_uk": "Зцілення ран"
+  },
+  {
+    "id": 7,
+    "name": "Itching Skin",
+    "name_max": 29,
+    "name_uk": "Свербіж шкіри"
+  },
+  {
+    "id": 8,
+    "name": "Light",
+    "name_max": 29,
+    "name_uk": "Світло"
+  },
+  {
+    "id": 9,
+    "name": "Make Wounds",
+    "name_max": 29,
+    "name_uk": "Завдання ран"
+  },
+  {
+    "id": 10,
+    "name": "Mind Stab",
+    "name_max": 29,
+    "name_uk": "Прокол розуму"
+  },
+  {
+    "id": 11,
+    "name": "Paralyze",
+    "name_max": 29,
+    "name_uk": "Параліч"
+  },
+  {
+    "id": 12,
+    "name": "Sleep",
+    "name_max": 29,
+    "name_uk": "Сон"
+  },
+  {
+    "id": 13,
+    "name": "Stamina",
+    "name_max": 29,
+    "name_uk": "Витривалість"
+  },
+  {
+    "id": 14,
+    "name": "Terror",
+    "name_max": 29,
+    "name_uk": "Жах"
+  },
+  {
+    "id": 15,
+    "name": "Blinding Flash",
+    "name_max": 29,
+    "name_uk": "Сліпучий спалах"
+  },
+  {
+    "id": 16,
+    "name": "Cure Lesser Cond",
+    "name_max": 29,
+    "name_uk": "Лікування легких недуг"
+  },
+  {
+    "id": 17,
+    "name": "Detect Secrets",
+    "name_max": 29,
+    "name_uk": "Виявлення таємниць"
+  },
+  {
+    "id": 18,
+    "name": "Divine Trap",
+    "name_max": 29,
+    "name_uk": "Виявлення пастки"
+  },
+  {
+    "id": 19,
+    "name": "Dracon Breath",
+    "name_max": 29,
+    "name_uk": "Подих дракона"
+  },
+  {
+    "id": 20,
+    "name": "Enchanted Blade",
+    "name_max": 29,
+    "name_uk": "Зачарований клинок"
+  },
+  {
+    "id": 21,
+    "name": "Guardian Angel",
+    "name_max": 29,
+    "name_uk": "Ангел-охоронець"
+  },
+  {
+    "id": 22,
+    "name": "Holy Water",
+    "name_max": 29,
+    "name_uk": "Свята вода"
+  },
+  {
+    "id": 23,
+    "name": "Identify Item",
+    "name_max": 29,
+    "name_uk": "Розпізнання предмета"
+  },
+  {
+    "id": 24,
+    "name": "Insanity",
+    "name_max": 29,
+    "name_uk": "Божевілля"
+  },
+  {
+    "id": 25,
+    "name": "Magic Missiles",
+    "name_max": 29,
+    "name_uk": "Магічні стріли"
+  },
+  {
+    "id": 26,
+    "name": "Missile Shield",
+    "name_max": 29,
+    "name_uk": "Щит від снарядів"
+  },
+  {
+    "id": 27,
+    "name": "Razor Cloak",
+    "name_max": 29,
+    "name_uk": "Бритвений плащ"
+  },
+  {
+    "id": 28,
+    "name": "Shrill Sound",
+    "name_max": 29,
+    "name_uk": "Пронизливий звук"
+  },
+  {
+    "id": 29,
+    "name": "Slow",
+    "name_max": 29,
+    "name_uk": "Уповільнення"
+  },
+  {
+    "id": 30,
+    "name": "Sonic Boom",
+    "name_max": 29,
+    "name_uk": "Звуковий удар"
+  },
+  {
+    "id": 31,
+    "name": "Web",
+    "name_max": 29,
+    "name_uk": "Павутина"
+  },
+  {
+    "id": 32,
+    "name": "Armorplate",
+    "name_max": 29,
+    "name_uk": "Панцир"
+  },
+  {
+    "id": 33,
+    "name": "Chameleon",
+    "name_max": 29,
+    "name_uk": "Хамелеон"
+  },
+  {
+    "id": 34,
+    "name": "Cure Paralysis",
+    "name_max": 29,
+    "name_uk": "Лікування паралічу"
+  },
+  {
+    "id": 35,
+    "name": "Cure Poison",
+    "name_max": 29,
+    "name_uk": "Лікування отрути"
+  },
+  {
+    "id": 36,
+    "name": "Fireball",
+    "name_max": 29,
+    "name_uk": "Вогняна куля"
+  },
+  {
+    "id": 37,
+    "name": "Freeze Flesh",
+    "name_max": 29,
+    "name_uk": "Замороження плоті"
+  },
+  {
+    "id": 38,
+    "name": "Hypnotic Lure",
+    "name_max": 29,
+    "name_uk": "Гіпнотична принада"
+  },
+  {
+    "id": 39,
+    "name": "Knock Knock",
+    "name_max": 29,
+    "name_uk": "Стук-стук"
+  },
+  {
+    "id": 40,
+    "name": "Magic Screen",
+    "name_max": 29,
+    "name_uk": "Магічний екран"
+  },
+  {
+    "id": 41,
+    "name": "Mindread",
+    "name_max": 29,
+    "name_uk": "Читання думок"
+  },
+  {
+    "id": 42,
+    "name": "Noxious Fumes",
+    "name_max": 29,
+    "name_uk": "Ядучі випари"
+  },
+  {
+    "id": 43,
+    "name": "Psionic Fire",
+    "name_max": 29,
+    "name_uk": "Псіонічний вогонь"
+  },
+  {
+    "id": 44,
+    "name": "Rest All",
+    "name_max": 29,
+    "name_uk": "Відпочинок для всіх"
+  },
+  {
+    "id": 45,
+    "name": "Shadow Hound",
+    "name_max": 29,
+    "name_uk": "Тіньовий гончак"
+  },
+  {
+    "id": 46,
+    "name": "Silence",
+    "name_max": 29,
+    "name_uk": "Тиша"
+  },
+  {
+    "id": 47,
+    "name": "Whipping Rocks",
+    "name_max": 29,
+    "name_uk": "Кам'яний шквал"
+  },
+  {
+    "id": 48,
+    "name": "Acid Bomb",
+    "name_max": 29,
+    "name_uk": "Кислотна бомба"
+  },
+  {
+    "id": 49,
+    "name": "Armormelt",
+    "name_max": 29,
+    "name_uk": "Плавлення броні"
+  },
+  {
+    "id": 50,
+    "name": "Crush",
+    "name_max": 29,
+    "name_uk": "Розчавлення"
+  },
+  {
+    "id": 51,
+    "name": "Cure Disease",
+    "name_max": 29,
+    "name_uk": "Лікування хвороби"
+  },
+  {
+    "id": 52,
+    "name": "Ego Whip",
+    "name_max": 29,
+    "name_uk": "Батіг его"
+  },
+  {
+    "id": 53,
+    "name": "Element Shield",
+    "name_max": 29,
+    "name_uk": "Стихійний щит"
+  },
+  {
+    "id": 54,
+    "name": "Eye for an Eye",
+    "name_max": 29,
+    "name_uk": "Око за око"
+  },
+  {
+    "id": 55,
+    "name": "Fire Bomb",
+    "name_max": 29,
+    "name_uk": "Вогняна бомба"
+  },
+  {
+    "id": 56,
+    "name": "Haste",
+    "name_max": 29,
+    "name_uk": "Прискорення"
+  },
+  {
+    "id": 57,
+    "name": "Iceball",
+    "name_max": 29,
+    "name_uk": "Крижана куля"
+  },
+  {
+    "id": 58,
+    "name": "Remove Curse",
+    "name_max": 29,
+    "name_uk": "Зняття прокляття"
+  },
+  {
+    "id": 59,
+    "name": "Soul Shield",
+    "name_max": 29,
+    "name_uk": "Щит душі"
+  },
+  {
+    "id": 60,
+    "name": "Summon Elemental",
+    "name_max": 29,
+    "name_uk": "Виклик елементаля"
+  },
+  {
+    "id": 61,
+    "name": "Superman",
+    "name_max": 29,
+    "name_uk": "Надлюдина"
+  },
+  {
+    "id": 62,
+    "name": "Ring of Fire",
+    "name_max": 29,
+    "name_uk": "Кільце вогню"
+  },
+  {
+    "id": 63,
+    "name": "Whirlwind",
+    "name_max": 29,
+    "name_uk": "Вихор"
+  },
+  {
+    "id": 64,
+    "name": "X-Ray",
+    "name_max": 29,
+    "name_uk": "Рентген"
+  },
+  {
+    "id": 65,
+    "name": "Body of Stone",
+    "name_max": 29,
+    "name_uk": "Кам'яне тіло"
+  },
+  {
+    "id": 66,
+    "name": "Dehydrate",
+    "name_max": 29,
+    "name_uk": "Зневоднення"
+  },
+  {
+    "id": 67,
+    "name": "Freeze All",
+    "name_max": 29,
+    "name_uk": "Замороження всіх"
+  },
+  {
+    "id": 68,
+    "name": "Heal All",
+    "name_max": 29,
+    "name_uk": "Зцілення всіх"
+  },
+  {
+    "id": 69,
+    "name": "Hex",
+    "name_max": 29,
+    "name_uk": "Наврочення"
+  },
+  {
+    "id": 70,
+    "name": "Instant Death",
+    "name_max": 29,
+    "name_uk": "Миттєва смерть"
+  },
+  {
+    "id": 71,
+    "name": "Psionic Blast",
+    "name_max": 29,
+    "name_uk": "Псіонічний вибух"
+  },
+  {
+    "id": 72,
+    "name": "Purify Air",
+    "name_max": 29,
+    "name_uk": "Очищення повітря"
+  },
+  {
+    "id": 73,
+    "name": "Return to Portal",
+    "name_max": 29,
+    "name_uk": "Повернення до порталу"
+  },
+  {
+    "id": 74,
+    "name": "Sane Mind",
+    "name_max": 29,
+    "name_uk": "Ясний розум"
+  },
+  {
+    "id": 75,
+    "name": "Set Portal",
+    "name_max": 29,
+    "name_uk": "Встановити портал"
+  },
+  {
+    "id": 76,
+    "name": "Toxic Cloud",
+    "name_max": 29,
+    "name_uk": "Токсична хмара"
+  },
+  {
+    "id": 77,
+    "name": "Banish",
+    "name_max": 29,
+    "name_uk": "Вигнання"
+  },
+  {
+    "id": 78,
+    "name": "Blizzard",
+    "name_max": 29,
+    "name_uk": "Хуртовина"
+  },
+  {
+    "id": 79,
+    "name": "Boiling Blood",
+    "name_max": 29,
+    "name_uk": "Кипляча кров"
+  },
+  {
+    "id": 80,
+    "name": "Draining Cloud",
+    "name_max": 29,
+    "name_uk": "Хмара виснаження"
+  },
+  {
+    "id": 81,
+    "name": "Firestorm",
+    "name_max": 29,
+    "name_uk": "Вогняний шторм"
+  },
+  {
+    "id": 82,
+    "name": "Lifesteal",
+    "name_max": 29,
+    "name_uk": "Викрадення життя"
+  },
+  {
+    "id": 83,
+    "name": "Lightning",
+    "name_max": 29,
+    "name_uk": "Блискавка"
+  },
+  {
+    "id": 84,
+    "name": "Might to Magic",
+    "name_max": 29,
+    "name_uk": "Міць у магію"
+  },
+  {
+    "id": 85,
+    "name": "Pandemonium",
+    "name_max": 29,
+    "name_uk": "Пандемоніум"
+  },
+  {
+    "id": 86,
+    "name": "Prismic Ray",
+    "name_max": 29,
+    "name_uk": "Призматичний промінь"
+  },
+  {
+    "id": 87,
+    "name": "Quicksand",
+    "name_max": 29,
+    "name_uk": "Сипучі піски"
+  },
+  {
+    "id": 88,
+    "name": "Resurrection",
+    "name_max": 29,
+    "name_uk": "Воскресіння"
+  },
+  {
+    "id": 89,
+    "name": "Turncoat",
+    "name_max": 29,
+    "name_uk": "Перебіжчик"
+  },
+  {
+    "id": 90,
+    "name": "Asphyxiation",
+    "name_max": 29,
+    "name_uk": "Задуха"
+  },
+  {
+    "id": 91,
+    "name": "Cerebral Hemorrhage",
+    "name_max": 29,
+    "name_uk": "Крововилив у мозок"
+  },
+  {
+    "id": 92,
+    "name": "Concussion",
+    "name_max": 29,
+    "name_uk": "Контузія"
+  },
+  {
+    "id": 93,
+    "name": "Death Cloud",
+    "name_max": 29,
+    "name_uk": "Хмара смерті"
+  },
+  {
+    "id": 94,
+    "name": "Death Wish",
+    "name_max": 29,
+    "name_uk": "Бажання смерті"
+  },
+  {
+    "id": 95,
+    "name": "Earthquake",
+    "name_max": 29,
+    "name_uk": "Землетрус"
+  },
+  {
+    "id": 96,
+    "name": "Falling Stars",
+    "name_max": 29,
+    "name_uk": "Зорепад"
+  },
+  {
+    "id": 97,
+    "name": "Mind Flay",
+    "name_max": 29,
+    "name_uk": "Шматування розуму"
+  },
+  {
+    "id": 98,
+    "name": "Nuclear Blast",
+    "name_max": 29,
+    "name_uk": "Ядерний вибух"
+  },
+  {
+    "id": 99,
+    "name": "Prismic Chaos",
+    "name_max": 29,
+    "name_uk": "Призматичний хаос"
+  },
+  {
+    "id": 100,
+    "name": "Restoration",
+    "name_max": 29,
+    "name_uk": "Відновлення"
+  },
+  {
+    "id": 101,
+    "name": "Tsunami",
+    "name_max": 29,
+    "name_uk": "Цунамі"
+  },
+  {
+    "id": 102,
+    "name": "<reserved>",
+    "name_max": 29,
+    "name_uk": "<reserved>"
+  },
+  {
+    "id": 103,
+    "name": "<reserved>",
+    "name_max": 29,
+    "name_uk": "<reserved>"
+  },
+  {
+    "id": 104,
+    "name": "<reserved>",
+    "name_max": 29,
+    "name_uk": "<reserved>"
+  },
+  {
+    "id": 105,
+    "name": "<reserved>",
+    "name_max": 29,
+    "name_uk": "<reserved>"
+  },
+  {
+    "id": 106,
+    "name": "<reserved>",
+    "name_max": 29,
+    "name_uk": "<reserved>"
+  },
+  {
+    "id": 107,
+    "name": "<reserved>",
+    "name_max": 29,
+    "name_uk": "<reserved>"
+  },
+  {
+    "id": 108,
+    "name": "<reserved>",
+    "name_max": 29,
+    "name_uk": "<reserved>"
+  },
+  {
+    "id": 109,
+    "name": "<reserved>",
+    "name_max": 29,
+    "name_uk": "<reserved>"
+  },
+  {
+    "id": 110,
+    "name": "<reserved>",
+    "name_max": 29,
+    "name_uk": "<reserved>"
+  },
+  {
+    "id": 111,
+    "name": "<reserved>",
+    "name_max": 29,
+    "name_uk": "<reserved>"
+  },
+  {
+    "id": 112,
+    "name": "<reserved>",
+    "name_max": 29,
+    "name_uk": "<reserved>"
+  },
+  {
+    "id": 113,
+    "name": "<reserved>",
+    "name_max": 29,
+    "name_uk": "<reserved>"
+  },
+  {
+    "id": 114,
+    "name": "Restore Health",
+    "name_max": 29,
+    "name_uk": "Відновлення здоров'я"
+  },
+  {
+    "id": 115,
+    "name": "Restore Magic",
+    "name_max": 29,
+    "name_uk": "Відновлення магії"
+  },
+  {
+    "id": 116,
+    "name": "Smelling Salts",
+    "name_max": 29,
+    "name_uk": "Нюхальна сіль"
+  },
+  {
+    "id": 117,
+    "name": "Rout",
+    "name_max": 29,
+    "name_uk": "Панічна втеча"
+  },
+  {
+    "id": 118,
+    "name": "Boiling Blood Explosion",
+    "name_max": 29,
+    "name_uk": "Вибух киплячої крові"
+  },
+  {
+    "id": 119,
+    "name": "Special Attack Cone",
+    "name_max": 29,
+    "name_uk": "Конус спецатаки"
+  },
+  {
+    "id": 120,
+    "name": "Renewal",
+    "name_max": 29,
+    "name_uk": "Оновлення"
+  },
+  {
+    "id": 121,
+    "name": "Dagger Scatter",
+    "name_max": 29,
+    "name_uk": "Розсип кинджалів"
+  },
+  {
+    "id": 122,
+    "name": "Poison Darts",
+    "name_max": 29,
+    "name_uk": "Отруйні дротики"
+  },
+  {
+    "id": 123,
+    "name": "Alarm",
+    "name_max": 29,
+    "name_uk": "Тривога"
+  },
+  {
+    "id": 124,
+    "name": "Philosopher's Bane",
+    "name_max": 29,
+    "name_uk": "Згуба філософа"
+  },
+  {
+    "id": 125,
+    "name": "Vampiric Vortex",
+    "name_max": 29,
+    "name_uk": "Вампірський вир"
+  },
+  {
+    "id": 126,
+    "name": "Heatwave",
+    "name_max": 29,
+    "name_uk": "Хвиля спеки"
+  },
+  {
+    "id": 127,
+    "name": "Anti-Magic",
+    "name_max": 29,
+    "name_uk": "Антимагія"
+  },
+  {
+    "id": 128,
+    "name": "Death Curse",
+    "name_max": 29,
+    "name_uk": "Прокляття смерті"
+  },
+  {
+    "id": 129,
+    "name": "Dispel Undead",
+    "name_max": 29,
+    "name_uk": "Розвіювання нежиті"
+  },
+  {
+    "id": 130,
+    "name": "Booze",
+    "name_max": 29,
+    "name_uk": "Випивка"
+  },
+  {
+    "id": 131,
+    "name": "Rocket Blast",
+    "name_max": 29,
+    "name_uk": "Ракетний вибух"
+  },
+  {
+    "id": 138,
+    "name": "<unused>",
+    "name_max": 29,
+    "name_uk": "<unused>"
+  },
+  {
+    "id": 139,
+    "name": "<reserved>",
+    "name_max": 29,
+    "name_uk": "<reserved>"
+  },
+  {
+    "id": 140,
+    "name": "<reserved>",
+    "name_max": 29,
+    "name_uk": "<reserved>"
+  },
+  {
+    "id": 141,
+    "name": "<reserved>",
+    "name_max": 29,
+    "name_uk": "<reserved>"
+  },
+  {
+    "id": 142,
+    "name": "<reserved>",
+    "name_max": 29,
+    "name_uk": "<reserved>"
+  },
+  {
+    "id": 143,
+    "name": "<reserved>",
+    "name_max": 29,
+    "name_uk": "<reserved>"
+  },
+  {
+    "id": 144,
+    "name": "<reserved>",
+    "name_max": 29,
+    "name_uk": "<reserved>"
+  },
+  {
+    "id": 145,
+    "name": "<reserved>",
+    "name_max": 29,
+    "name_uk": "<reserved>"
+  },
+  {
+    "id": 146,
+    "name": "<reserved>",
+    "name_max": 29,
+    "name_uk": "<reserved>"
+  },
+  {
+    "id": 147,
+    "name": "<reserved>",
+    "name_max": 29,
+    "name_uk": "<reserved>"
+  },
+  {
+    "id": 148,
+    "name": "<reserved>",
+    "name_max": 29,
+    "name_uk": "<reserved>"
+  },
+  {
+    "id": 149,
+    "name": "Retired Spell",
+    "name_max": 29,
+    "name_uk": "Retired Spell"
+  }
+]

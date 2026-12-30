@@ -1,0 +1,218 @@
+[
+  {
+    "id": 0,
+    "name": "Arrow",
+    "name_max": 29,
+    "name_uk": "Стріла"
+  },
+  {
+    "id": 1,
+    "name": "Acid Splash",
+    "name_max": 29,
+    "name_uk": "Бризки кислоти"
+  },
+  {
+    "id": 2,
+    "name": "Energy Blast",
+    "name_max": 29,
+    "name_uk": "Енергетичний вибух"
+  },
+  {
+    "id": 3,
+    "name": "Mind Stab",
+    "name_max": 29,
+    "name_uk": "Удар по розуму"
+  },
+  {
+    "id": 4,
+    "name": "Paralyze",
+    "name_max": 29,
+    "name_uk": "Параліч"
+  },
+  {
+    "id": 5,
+    "name": "Magic Missile",
+    "name_max": 29,
+    "name_uk": "Магічний снаряд"
+  },
+  {
+    "id": 6,
+    "name": "Boiling Blood",
+    "name_max": 29,
+    "name_uk": "Кипляча кров"
+  },
+  {
+    "id": 7,
+    "name": "Whipping Rocks",
+    "name_max": 29,
+    "name_uk": "Шквал каміння"
+  },
+  {
+    "id": 8,
+    "name": "Death Cloud",
+    "name_max": 29,
+    "name_uk": "Хмара смерті"
+  },
+  {
+    "id": 9,
+    "name": "Acid Bomb",
+    "name_max": 29,
+    "name_uk": "Кислотна бомба"
+  },
+  {
+    "id": 10,
+    "name": "Draining Cloud",
+    "name_max": 29,
+    "name_uk": "Хмара виснаження"
+  },
+  {
+    "id": 11,
+    "name": "Fire bomb",
+    "name_max": 29,
+    "name_uk": "Вогняна бомба"
+  },
+  {
+    "id": 12,
+    "name": "Fire Ball",
+    "name_max": 29,
+    "name_uk": "Вогняна куля"
+  },
+  {
+    "id": 13,
+    "name": "Fire Storm",
+    "name_max": 29,
+    "name_uk": "Вогняна буря"
+  },
+  {
+    "id": 14,
+    "name": "Ice Ball",
+    "name_max": 29,
+    "name_uk": "Крижана куля"
+  },
+  {
+    "id": 15,
+    "name": "Toxic Cloud",
+    "name_max": 29,
+    "name_uk": "Токсична хмара"
+  },
+  {
+    "id": 16,
+    "name": "Quarrel",
+    "name_max": 29,
+    "name_uk": "Арбалетний болт"
+  },
+  {
+    "id": 17,
+    "name": "Dagger",
+    "name_max": 29,
+    "name_uk": "Кинджал"
+  },
+  {
+    "id": 18,
+    "name": "Throwing Star",
+    "name_max": 29,
+    "name_uk": "Метальна зірка"
+  },
+  {
+    "id": 19,
+    "name": "Sling Stone",
+    "name_max": 29,
+    "name_uk": "Камінь для пращі"
+  },
+  {
+    "id": 20,
+    "name": "Dart",
+    "name_max": 29,
+    "name_uk": "Дротик"
+  },
+  {
+    "id": 21,
+    "name": "Musket Ball",
+    "name_max": 29,
+    "name_uk": "Мушкетна куля"
+  },
+  {
+    "id": 22,
+    "name": "Small Energy Bolt",
+    "name_max": 29,
+    "name_uk": "Малий енергетичний заряд"
+  },
+  {
+    "id": 23,
+    "name": "Big Energy Bolt",
+    "name_max": 29,
+    "name_uk": "Великий енергетичний заряд"
+  },
+  {
+    "id": 24,
+    "name": "Spear",
+    "name_max": 29,
+    "name_uk": "Спис"
+  },
+  {
+    "id": 25,
+    "name": "Small Fire Ball",
+    "name_max": 29,
+    "name_uk": "Мала вогняна куля"
+  },
+  {
+    "id": 26,
+    "name": "Poison Spit",
+    "name_max": 29,
+    "name_uk": "Отруйний плювок"
+  },
+  {
+    "id": 27,
+    "name": "Chunk of flesh",
+    "name_max": 29,
+    "name_uk": "Шматок плоті"
+  },
+  {
+    "id": 28,
+    "name": "Big Rock",
+    "name_max": 29,
+    "name_uk": "Великий камінь"
+  },
+  {
+    "id": 29,
+    "name": "Stinger Thorn",
+    "name_max": 29,
+    "name_uk": "Шип-жало"
+  },
+  {
+    "id": 30,
+    "name": "Quicksand",
+    "name_max": 29,
+    "name_uk": "Хиткі піски"
+  },
+  {
+    "id": 31,
+    "name": "Web",
+    "name_max": 29,
+    "name_uk": "Павутина"
+  },
+  {
+    "id": 32,
+    "name": "Poison Dart (For Trap)",
+    "name_max": 29,
+    "name_uk": "Отруйний дротик (для пастки)"
+  },
+  {
+    "id": 33,
+    "name": "Biggest Rock",
+    "name_max": 29,
+    "name_uk": "Найбільший камінь"
+  },
+  {
+    "id": 34,
+    "name": "Dagger (For Trap)",
+    "name_max": 29,
+    "name_uk": "Кинджал (для пастки)"
+  },
+  {
+    "id": 35,
+    "name": "Rocket",
+    "name_max": 29,
+    "name_uk": "Ракета"
+  }
+]

@@ -1,0 +1,4910 @@
+[
+  {
+    "id": 0,
+    "name": "Dagger",
+    "name_max": 30,
+    "name_uk": "Кинджал"
+  },
+  {
+    "id": 1,
+    "name": "Main Gauche",
+    "name_max": 30,
+    "name_uk": "Мен-гош"
+  },
+  {
+    "id": 2,
+    "name": "Poignard",
+    "name_max": 30,
+    "name_uk": "Пуаньярд"
+  },
+  {
+    "id": 3,
+    "name": "Stiletto",
+    "name_max": 30,
+    "name_uk": "Стилет"
+  },
+  {
+    "id": 4,
+    "name": "Poison Dagger",
+    "name_max": 30,
+    "name_uk": "Отруйний кинджал"
+  },
+  {
+    "id": 5,
+    "name": "Thieves Dagger",
+    "name_max": 30,
+    "name_uk": "Злодійський кинджал"
+  },
+  {
+    "id": 6,
+    "name": "Tarnished Sword",
+    "name_max": 30,
+    "name_uk": "Потьмянілий меч"
+  },
+  {
+    "id": 7,
+    "name": "Longsword",
+    "name_max": 30,
+    "name_uk": "Довгий меч"
+  },
+  {
+    "id": 8,
+    "name": "Broadsword",
+    "name_max": 30,
+    "name_uk": "Широкий меч"
+  },
+  {
+    "id": 9,
+    "name": "Bastard Sword",
+    "name_max": 30,
+    "name_uk": "Меч-бастард"
+  },
+  {
+    "id": 10,
+    "name": "Walriblade",
+    "name_max": 30,
+    "name_uk": "Клинок Вальрі"
+  },
+  {
+    "id": 11,
+    "name": "Enchanted Broadsword",
+    "name_max": 30,
+    "name_uk": "Зачарований широкий меч"
+  },
+  {
+    "id": 12,
+    "name": "Saint Bastard",
+    "name_max": 30,
+    "name_uk": "Святий бастард"
+  },
+  {
+    "id": 13,
+    "name": "Bipennis",
+    "name_max": 30,
+    "name_uk": "Біпеніс"
+  },
+  {
+    "id": 14,
+    "name": "Crusader's 2H Axe +1",
+    "name_max": 30,
+    "name_uk": "2Р сокира хрестоносця +1"
+  },
+  {
+    "id": 15,
+    "name": "Axe of Many Runes",
+    "name_max": 30,
+    "name_uk": "Сокира багатьох рун"
+  },
+  {
+    "id": 16,
+    "name": "Blades of Aesir",
+    "name_max": 30,
+    "name_uk": "Клинки Асів"
+  },
+  {
+    "id": 17,
+    "name": "Bearded War Axe",
+    "name_max": 30,
+    "name_uk": "Бородата бойова сокира"
+  },
+  {
+    "id": 18,
+    "name": "Battle Axe",
+    "name_max": 30,
+    "name_uk": "Бойова сокира"
+  },
+  {
+    "id": 19,
+    "name": "Anointed Flail",
+    "name_max": 30,
+    "name_uk": "Освячений ціп"
+  },
+  {
+    "id": 20,
+    "name": "Zizka Star",
+    "name_max": 30,
+    "name_uk": "Зірка Жижки"
+  },
+  {
+    "id": 21,
+    "name": "War Scepter",
+    "name_max": 30,
+    "name_uk": "Бойовий скіпетр"
+  },
+  {
+    "id": 22,
+    "name": "Mace",
+    "name_max": 30,
+    "name_uk": "Булава"
+  },
+  {
+    "id": 23,
+    "name": "Morning Star",
+    "name_max": 30,
+    "name_uk": "Моргенштерн"
+  },
+  {
+    "id": 24,
+    "name": "Maiden Head",
+    "name_max": 30,
+    "name_uk": "Дівоча голова"
+  },
+  {
+    "id": 25,
+    "name": "Diamond Eyes",
+    "name_max": 30,
+    "name_uk": "Діамантові очі"
+  },
+  {
+    "id": 26,
+    "name": "Hammer",
+    "name_max": 30,
+    "name_uk": "Молот"
+  },
+  {
+    "id": 27,
+    "name": "Vulcan Hammer",
+    "name_max": 30,
+    "name_uk": "Молот Вулкана"
+  },
+  {
+    "id": 28,
+    "name": "Short Staff",
+    "name_max": 30,
+    "name_uk": "Короткий посох"
+  },
+  {
+    "id": 29,
+    "name": "Cane of Corpus",
+    "name_max": 30,
+    "name_uk": "Тростина Корпуса"
+  },
+  {
+    "id": 30,
+    "name": "Claymore",
+    "name_max": 30,
+    "name_uk": "Клеймор"
+  },
+  {
+    "id": 31,
+    "name": "Zweihander",
+    "name_max": 30,
+    "name_uk": "Цвайгандер"
+  },
+  {
+    "id": 32,
+    "name": "Dragon Slayer",
+    "name_max": 30,
+    "name_uk": "Драконоборець"
+  },
+  {
+    "id": 33,
+    "name": "Sword of 4 Winds",
+    "name_max": 30,
+    "name_uk": "Меч 4 вітрів"
+  },
+  {
+    "id": 34,
+    "name": "Excaliber",
+    "name_max": 30,
+    "name_uk": "Екскалібур"
+  },
+  {
+    "id": 35,
+    "name": "Rapier",
+    "name_max": 30,
+    "name_uk": "Рапіра"
+  },
+  {
+    "id": 36,
+    "name": "Sword of Hearts",
+    "name_max": 30,
+    "name_uk": "Меч сердець"
+  },
+  {
+    "id": 37,
+    "name": "Estoc De Olivia",
+    "name_max": 30,
+    "name_uk": "Есток де Олівії"
+  },
+  {
+    "id": 38,
+    "name": "Katana",
+    "name_max": 30,
+    "name_uk": "Катана"
+  },
+  {
+    "id": 39,
+    "name": "No-Dachi",
+    "name_max": 30,
+    "name_uk": "Нодачі"
+  },
+  {
+    "id": 40,
+    "name": "Bushido Blade",
+    "name_max": 30,
+    "name_uk": "Клинок Бусідо"
+  },
+  {
+    "id": 41,
+    "name": "Muramasa Blade",
+    "name_max": 30,
+    "name_uk": "Клинок Мурамаси"
+  },
+  {
+    "id": 42,
+    "name": "Wand of Winds",
+    "name_max": 30,
+    "name_uk": "Жезл вітрів"
+  },
+  {
+    "id": 43,
+    "name": "Stave of 12 Stars",
+    "name_max": 30,
+    "name_uk": "Посох 12 зірок"
+  },
+  {
+    "id": 44,
+    "name": "Stave of Silence",
+    "name_max": 30,
+    "name_uk": "Посох тиші"
+  },
+  {
+    "id": 45,
+    "name": "Staff Pro Paralysis",
+    "name_max": 30,
+    "name_uk": "Посох від паралічу"
+  },
+  {
+    "id": 46,
+    "name": "Potion of Dracon Breath",
+    "name_max": 30,
+    "name_uk": "Зілля подиху дракона"
+  },
+  {
+    "id": 47,
+    "name": "Potion of Razor Cloak",
+    "name_max": 30,
+    "name_uk": "Зілля бритвеного плаща"
+  },
+  {
+    "id": 48,
+    "name": "Coil of The Serpent",
+    "name_max": 30,
+    "name_uk": "Виток змія"
+  },
+  {
+    "id": 49,
+    "name": "Wakizashi",
+    "name_max": 30,
+    "name_uk": "Вакідзасі"
+  },
+  {
+    "id": 50,
+    "name": "Ninjato",
+    "name_max": 30,
+    "name_uk": "Ніндзято"
+  },
+  {
+    "id": 51,
+    "name": "Enchanted Wakizashi",
+    "name_max": 30,
+    "name_uk": "Зачароване вакідзасі"
+  },
+  {
+    "id": 52,
+    "name": "War Hammer",
+    "name_max": 30,
+    "name_uk": "Бойовий молот"
+  },
+  {
+    "id": 53,
+    "name": "Bec De Corbin",
+    "name_max": 30,
+    "name_uk": "Бек-де-корбен"
+  },
+  {
+    "id": 54,
+    "name": "Flamberge",
+    "name_max": 30,
+    "name_uk": "Фламберг"
+  },
+  {
+    "id": 55,
+    "name": "Sai",
+    "name_max": 30,
+    "name_uk": "Сай"
+  },
+  {
+    "id": 56,
+    "name": "Nunchaka",
+    "name_max": 30,
+    "name_uk": "Нунчаку"
+  },
+  {
+    "id": 57,
+    "name": "Vorpal Blade",
+    "name_max": 30,
+    "name_uk": "Ворпальний клинок"
+  },
+  {
+    "id": 58,
+    "name": "Blade Cuisinart",
+    "name_max": 30,
+    "name_uk": "Клинок Куїзінарт"
+  },
+  {
+    "id": 59,
+    "name": "Fang",
+    "name_max": 30,
+    "name_uk": "Ікло"
+  },
+  {
+    "id": 60,
+    "name": "Sword of Fire",
+    "name_max": 30,
+    "name_uk": "Меч вогню"
+  },
+  {
+    "id": 61,
+    "name": "The Avenger",
+    "name_max": 30,
+    "name_uk": "Месник"
+  },
+  {
+    "id": 62,
+    "name": "*Light* *Sword*",
+    "name_max": 30,
+    "name_uk": "*Світловий* *меч*"
+  },
+  {
+    "id": 63,
+    "name": "Faerie Stick",
+    "name_max": 30,
+    "name_uk": "Палиця феї"
+  },
+  {
+    "id": 64,
+    "name": "Wooden Dowel",
+    "name_max": 30,
+    "name_uk": "Дерев'яний штифт"
+  },
+  {
+    "id": 65,
+    "name": "Notched Shaft",
+    "name_max": 30,
+    "name_uk": "Древко із зарубками"
+  },
+  {
+    "id": 66,
+    "name": "Baselard",
+    "name_max": 30,
+    "name_uk": "Базелард"
+  },
+  {
+    "id": 67,
+    "name": "Cutlass",
+    "name_max": 30,
+    "name_uk": "Абордажна шабля"
+  },
+  {
+    "id": 68,
+    "name": "Winterwand",
+    "name_max": 30,
+    "name_uk": "Зимовий жезл"
+  },
+  {
+    "id": 69,
+    "name": "Eye for an Eye Potion",
+    "name_max": 30,
+    "name_uk": "Зілля Око за око"
+  },
+  {
+    "id": 70,
+    "name": "Rod of Sprites",
+    "name_max": 30,
+    "name_uk": "Жезл спрайтів"
+  },
+  {
+    "id": 71,
+    "name": "Ymmu's Paw",
+    "name_max": 30,
+    "name_uk": "Лапа Імму"
+  },
+  {
+    "id": 72,
+    "name": "Halberd",
+    "name_max": 30,
+    "name_uk": "Алебарда"
+  },
+  {
+    "id": 73,
+    "name": "Raven's Bill",
+    "name_max": 30,
+    "name_uk": "Дзьоб ворона"
+  },
+  {
+    "id": 74,
+    "name": "Faust Halberd",
+    "name_max": 30,
+    "name_uk": "Алебарда Фауста"
+  },
+  {
+    "id": 75,
+    "name": "Spear",
+    "name_max": 30,
+    "name_uk": "Спис"
+  },
+  {
+    "id": 76,
+    "name": "Awl Pike",
+    "name_max": 30,
+    "name_uk": "Піка-шило"
+  },
+  {
+    "id": 77,
+    "name": "Mystic Spear",
+    "name_max": 30,
+    "name_uk": "Містичний спис"
+  },
+  {
+    "id": 78,
+    "name": "Spear of Death",
+    "name_max": 30,
+    "name_uk": "Спис смерті"
+  },
+  {
+    "id": 79,
+    "name": "Bo",
+    "name_max": 30,
+    "name_uk": "Бо"
+  },
+  {
+    "id": 80,
+    "name": "Hayai Bo",
+    "name_max": 30,
+    "name_uk": "Хаяй Бо"
+  },
+  {
+    "id": 81,
+    "name": "Zatoichi Bo",
+    "name_max": 30,
+    "name_uk": "Дзатоїчі Бо"
+  },
+  {
+    "id": 82,
+    "name": "Quarter Staff",
+    "name_max": 30,
+    "name_uk": "Бойовий посох"
+  },
+  {
+    "id": 83,
+    "name": "Monstrance",
+    "name_max": 30,
+    "name_uk": "Монстранція"
+  },
+  {
+    "id": 84,
+    "name": "Holy Basher",
+    "name_max": 30,
+    "name_uk": "Святий крушитель"
+  },
+  {
+    "id": 85,
+    "name": "Rammbus Staff",
+    "name_max": 30,
+    "name_uk": "Посох Рамбуса"
+  },
+  {
+    "id": 86,
+    "name": "Staff of Doom",
+    "name_max": 30,
+    "name_uk": "Посох погибелі"
+  },
+  {
+    "id": 87,
+    "name": "Staff of Charming",
+    "name_max": 30,
+    "name_uk": "Посох очарування"
+  },
+  {
+    "id": 88,
+    "name": "Staff of Blessing",
+    "name_max": 30,
+    "name_uk": "Посох благословення"
+  },
+  {
+    "id": 89,
+    "name": "Crux of Crossing",
+    "name_max": 30,
+    "name_uk": "Хрест переходу"
+  },
+  {
+    "id": 90,
+    "name": "Bullwhip",
+    "name_max": 30,
+    "name_uk": "Батіг"
+  },
+  {
+    "id": 91,
+    "name": "Fauchard",
+    "name_max": 30,
+    "name_uk": "Фошар"
+  },
+  {
+    "id": 92,
+    "name": "Naginata",
+    "name_max": 30,
+    "name_uk": "Нагіната"
+  },
+  {
+    "id": 93,
+    "name": "Longstem Spade",
+    "name_max": 30,
+    "name_uk": "Довгодержакова лопата"
+  },
+  {
+    "id": 94,
+    "name": "Cat'o Nine Tails",
+    "name_max": 30,
+    "name_uk": "Кішка-дев'ятихвістка"
+  },
+  {
+    "id": 95,
+    "name": "Lance",
+    "name_max": 30,
+    "name_uk": "Лицарський спис"
+  },
+  {
+    "id": 96,
+    "name": "Maenad's Lance",
+    "name_max": 30,
+    "name_uk": "Спис менади"
+  },
+  {
+    "id": 97,
+    "name": "Stun Rod",
+    "name_max": 30,
+    "name_uk": "Жезл оглушення"
+  },
+  {
+    "id": 98,
+    "name": "Shock Rod",
+    "name_max": 30,
+    "name_uk": "Шоковий жезл"
+  },
+  {
+    "id": 99,
+    "name": "Throwing Knife",
+    "name_max": 30,
+    "name_uk": "Метальний ніж"
+  },
+  {
+    "id": 100,
+    "name": "Icicle Stix",
+    "name_max": 30,
+    "name_uk": "Крижані палички"
+  },
+  {
+    "id": 101,
+    "name": "Fire Stix",
+    "name_max": 30,
+    "name_uk": "Вогняні палички"
+  },
+  {
+    "id": 102,
+    "name": "Rocket Stix",
+    "name_max": 30,
+    "name_uk": "Ракетні палички"
+  },
+  {
+    "id": 103,
+    "name": "Feather Darts",
+    "name_max": 30,
+    "name_uk": "Оперені дротики"
+  },
+  {
+    "id": 104,
+    "name": "Poison Dart",
+    "name_max": 30,
+    "name_uk": "Отруйний дротик"
+  },
+  {
+    "id": 105,
+    "name": "Shuriken",
+    "name_max": 30,
+    "name_uk": "Сюрикен"
+  },
+  {
+    "id": 106,
+    "name": "Death Star",
+    "name_max": 30,
+    "name_uk": "Зірка смерті"
+  },
+  {
+    "id": 107,
+    "name": "Thermal Pineapple",
+    "name_max": 30,
+    "name_uk": "Термічний ананас"
+  },
+  {
+    "id": 108,
+    "name": "Sparkle Stix",
+    "name_max": 30,
+    "name_uk": "Іскристі палички"
+  },
+  {
+    "id": 109,
+    "name": "Cracker Stix",
+    "name_max": 30,
+    "name_uk": "Тріскучі палички"
+  },
+  {
+    "id": 110,
+    "name": "Short Bow",
+    "name_max": 30,
+    "name_uk": "Короткий лук"
+  },
+  {
+    "id": 111,
+    "name": "Long Bow",
+    "name_max": 30,
+    "name_uk": "Довгий лук"
+  },
+  {
+    "id": 112,
+    "name": "Enchanted Bow",
+    "name_max": 30,
+    "name_uk": "Зачарований лук"
+  },
+  {
+    "id": 113,
+    "name": "Light Crossbow",
+    "name_max": 30,
+    "name_uk": "Легкий арбалет"
+  },
+  {
+    "id": 114,
+    "name": "Heavy Crossbow",
+    "name_max": 30,
+    "name_uk": "Важкий арбалет"
+  },
+  {
+    "id": 115,
+    "name": "Seige Arbalest",
+    "name_max": 30,
+    "name_uk": "Облоговий арбалет"
+  },
+  {
+    "id": 116,
+    "name": "Sling",
+    "name_max": 30,
+    "name_uk": "Праща"
+  },
+  {
+    "id": 117,
+    "name": "Wrist Rocket",
+    "name_max": 30,
+    "name_uk": "Наручна рогатка"
+  },
+  {
+    "id": 118,
+    "name": "Great Bow",
+    "name_max": 30,
+    "name_uk": "Великий лук"
+  },
+  {
+    "id": 119,
+    "name": "Elven Bow",
+    "name_max": 30,
+    "name_uk": "Ельфійський лук"
+  },
+  {
+    "id": 120,
+    "name": "Cobaltine Powerglove",
+    "name_max": 30,
+    "name_uk": "Кобальтова силова рукавиця"
+  },
+  {
+    "id": 121,
+    "name": "Frontier Phaser",
+    "name_max": 30,
+    "name_uk": "Прикордонний фазер"
+  },
+  {
+    "id": 122,
+    "name": "Mystery Ray",
+    "name_max": 30,
+    "name_uk": "Загадковий промінь"
+  },
+  {
+    "id": 123,
+    "name": "Musket",
+    "name_max": 30,
+    "name_uk": "Мушкет"
+  },
+  {
+    "id": 124,
+    "name": "Blunder Buss",
+    "name_max": 30,
+    "name_uk": "Мушкетон"
+  },
+  {
+    "id": 125,
+    "name": "Bundle of Arrows",
+    "name_max": 30,
+    "name_uk": "В'язка стріл"
+  },
+  {
+    "id": 126,
+    "name": "Bundle of Shrike Arrows",
+    "name_max": 30,
+    "name_uk": "В'язка стріл-сорокопудів"
+  },
+  {
+    "id": 127,
+    "name": "Bundle of Barbed Arrows",
+    "name_max": 30,
+    "name_uk": "В'язка зазублених стріл"
+  },
+  {
+    "id": 128,
+    "name": "Bundle of Armor Piercers",
+    "name_max": 30,
+    "name_uk": "В'язка бронебійних стріл"
+  },
+  {
+    "id": 129,
+    "name": "Bundle of Viper Arrows",
+    "name_max": 30,
+    "name_uk": "В'язка гадючих стріл"
+  },
+  {
+    "id": 130,
+    "name": "Bundle of Mystic Arrows",
+    "name_max": 30,
+    "name_uk": "В'язка містичних стріл"
+  },
+  {
+    "id": 131,
+    "name": "Bundle of Peacemakers",
+    "name_max": 30,
+    "name_uk": "В'язка миротворців"
+  },
+  {
+    "id": 132,
+    "name": "Bullet Stones",
+    "name_max": 30,
+    "name_uk": "Камені-кулі"
+  },
+  {
+    "id": 133,
+    "name": "Spike Stones",
+    "name_max": 30,
+    "name_uk": "Шипасті камені"
+  },
+  {
+    "id": 134,
+    "name": "Impaling Stones",
+    "name_max": 30,
+    "name_uk": "Пробивні камені"
+  },
+  {
+    "id": 135,
+    "name": "Ta-Li Stones",
+    "name_max": 30,
+    "name_uk": "Камені Та-Лі"
+  },
+  {
+    "id": 136,
+    "name": "Medusa Stones",
+    "name_max": 30,
+    "name_uk": "Камені Медузи"
+  },
+  {
+    "id": 137,
+    "name": "Bundle of Quarrels",
+    "name_max": 30,
+    "name_uk": "В'язка болтів"
+  },
+  {
+    "id": 138,
+    "name": "Bundle of Hunter Quarrels",
+    "name_max": 30,
+    "name_uk": "В'язка мисливських болтів"
+  },
+  {
+    "id": 139,
+    "name": "Bundle of Lightning Bolts",
+    "name_max": 30,
+    "name_uk": "В'язка болтів-блискавок"
+  },
+  {
+    "id": 140,
+    "name": "Powerpaks",
+    "name_max": 30,
+    "name_uk": "Енергоблоки"
+  },
+  {
+    "id": 141,
+    "name": "Musket Balls",
+    "name_max": 30,
+    "name_uk": "Мушкетні кулі"
+  },
+  {
+    "id": 142,
+    "name": "Dragon Kite",
+    "name_max": 30,
+    "name_uk": "Великий щит дракона"
+  },
+  {
+    "id": 143,
+    "name": "Buckler Shield",
+    "name_max": 30,
+    "name_uk": "Баклер"
+  },
+  {
+    "id": 144,
+    "name": "Round Shield",
+    "name_max": 30,
+    "name_uk": "Круглий щит"
+  },
+  {
+    "id": 145,
+    "name": "Shield of Soaring",
+    "name_max": 30,
+    "name_uk": "Щит ширяння"
+  },
+  {
+    "id": 146,
+    "name": "*Light* *Shield*",
+    "name_max": 30,
+    "name_uk": "*Легкий* *щит*"
+  },
+  {
+    "id": 147,
+    "name": "Heater Shield",
+    "name_max": 30,
+    "name_uk": "Лицарський щит"
+  },
+  {
+    "id": 148,
+    "name": "Plate Mail (U)",
+    "name_max": 30,
+    "name_uk": "Латна броня (В)"
+  },
+  {
+    "id": 149,
+    "name": "Deathmail",
+    "name_max": 30,
+    "name_uk": "Броня смерті"
+  },
+  {
+    "id": 150,
+    "name": "Plate Mail+2 (U)",
+    "name_max": 30,
+    "name_uk": "Латна броня+2 (В)"
+  },
+  {
+    "id": 151,
+    "name": "Plate Mail+3 (U)",
+    "name_max": 30,
+    "name_uk": "Латна броня+3 (В)"
+  },
+  {
+    "id": 152,
+    "name": "Ebony Plate (U)",
+    "name_max": 30,
+    "name_uk": "Ебенові лати (В)"
+  },
+  {
+    "id": 153,
+    "name": "Leather Cuirass",
+    "name_max": 30,
+    "name_uk": "Шкіряна кіраса"
+  },
+  {
+    "id": 154,
+    "name": "Bronze Cuirass",
+    "name_max": 30,
+    "name_uk": "Бронзова кіраса"
+  },
+  {
+    "id": 155,
+    "name": "Flak Vest",
+    "name_max": 30,
+    "name_uk": "Протиуламковий жилет"
+  },
+  {
+    "id": 156,
+    "name": "Cloth Shirt",
+    "name_max": 30,
+    "name_uk": "Тканинна сорочка"
+  },
+  {
+    "id": 157,
+    "name": "Suede Doublet",
+    "name_max": 30,
+    "name_uk": "Замшевий дублет"
+  },
+  {
+    "id": 158,
+    "name": "Quilt Tunic",
+    "name_max": 30,
+    "name_uk": "Стьобана туніка"
+  },
+  {
+    "id": 159,
+    "name": "Leather Hauberk",
+    "name_max": 30,
+    "name_uk": "Шкіряний гауберк"
+  },
+  {
+    "id": 160,
+    "name": "Oliveskin Doublet",
+    "name_max": 30,
+    "name_uk": "Оливковошкірий дублет"
+  },
+  {
+    "id": 161,
+    "name": "Studded Hauberk",
+    "name_max": 30,
+    "name_uk": "Клепаний гауберк"
+  },
+  {
+    "id": 162,
+    "name": "Jazeraint Tunic",
+    "name_max": 30,
+    "name_uk": "Джазерантова туніка"
+  },
+  {
+    "id": 163,
+    "name": "Chamail Doublet+2",
+    "name_max": 30,
+    "name_uk": "Кольчужний дублет+2"
+  },
+  {
+    "id": 164,
+    "name": "Flak Jacket",
+    "name_max": 30,
+    "name_uk": "Протиуламкова куртка"
+  },
+  {
+    "id": 165,
+    "name": "Robes (U)",
+    "name_max": 30,
+    "name_uk": "Мантія (В)"
+  },
+  {
+    "id": 166,
+    "name": "Robes (U) +1",
+    "name_max": 30,
+    "name_uk": "Мантія (В) +1"
+  },
+  {
+    "id": 167,
+    "name": "Robes of Enchant(U)",
+    "name_max": 30,
+    "name_uk": "Мантія зачарування (В)"
+  },
+  {
+    "id": 168,
+    "name": "Black Gown of Death(U)",
+    "name_max": 30,
+    "name_uk": "Чорна риза смерті (В)"
+  },
+  {
+    "id": 169,
+    "name": "Gossamer Gown (U)",
+    "name_max": 30,
+    "name_uk": "Серпанкова риза (В)"
+  },
+  {
+    "id": 170,
+    "name": "Fur Halter",
+    "name_max": 30,
+    "name_uk": "Хутряний ліф"
+  },
+  {
+    "id": 171,
+    "name": "Stud-Cuir Bra+2",
+    "name_max": 30,
+    "name_uk": "Клепаний шкіряний ліф+2"
+  },
+  {
+    "id": 172,
+    "name": "Breast Plate",
+    "name_max": 30,
+    "name_uk": "Нагрудник"
+  },
+  {
+    "id": 173,
+    "name": "Do-Maru (U)",
+    "name_max": 30,
+    "name_uk": "До-мару (В)"
+  },
+  {
+    "id": 174,
+    "name": "Tosei-Do (U)",
+    "name_max": 30,
+    "name_uk": "Тосей-до (В)"
+  },
+  {
+    "id": 175,
+    "name": "Hi-Kane-Do (U)",
+    "name_max": 30,
+    "name_uk": "Хі-кане-до (В)"
+  },
+  {
+    "id": 176,
+    "name": "Tarnished Mail",
+    "name_max": 30,
+    "name_uk": "Потьмяніла кольчуга"
+  },
+  {
+    "id": 177,
+    "name": "Chain Hauberk",
+    "name_max": 30,
+    "name_uk": "Кольчужний гауберк"
+  },
+  {
+    "id": 178,
+    "name": "Chain Mail+1 (U)",
+    "name_max": 30,
+    "name_uk": "Кольчуга+1 (В)"
+  },
+  {
+    "id": 179,
+    "name": "Gown(U) of Divinemail",
+    "name_max": 30,
+    "name_uk": "Риза бож. кольчуги (В)"
+  },
+  {
+    "id": 180,
+    "name": "Ninja Garb (U)",
+    "name_max": 30,
+    "name_uk": "Одяг ніндзя (В)"
+  },
+  {
+    "id": 181,
+    "name": "Plate Mail (L)",
+    "name_max": 30,
+    "name_uk": "Латна броня (Н)"
+  },
+  {
+    "id": 182,
+    "name": "Plate Mail+2 (L)",
+    "name_max": 30,
+    "name_uk": "Латна броня+2 (Н)"
+  },
+  {
+    "id": 183,
+    "name": "Plate Mail+3 (L)",
+    "name_max": 30,
+    "name_uk": "Латна броня+3 (Н)"
+  },
+  {
+    "id": 184,
+    "name": "Ebony Plate (L)",
+    "name_max": 30,
+    "name_uk": "Ебенові лати (Н)"
+  },
+  {
+    "id": 185,
+    "name": "Leather Greaves",
+    "name_max": 30,
+    "name_uk": "Шкіряні поножі"
+  },
+  {
+    "id": 186,
+    "name": "Bronze Greaves",
+    "name_max": 30,
+    "name_uk": "Бронзові поножі"
+  },
+  {
+    "id": 187,
+    "name": "Cloth Pants",
+    "name_max": 30,
+    "name_uk": "Тканинні штани"
+  },
+  {
+    "id": 188,
+    "name": "Suede Pants",
+    "name_max": 30,
+    "name_uk": "Замшеві штани"
+  },
+  {
+    "id": 189,
+    "name": "Leather Legging",
+    "name_max": 30,
+    "name_uk": "Шкіряні ноговиці"
+  },
+  {
+    "id": 190,
+    "name": "Stud Chausses",
+    "name_max": 30,
+    "name_uk": "Клепані шоси"
+  },
+  {
+    "id": 191,
+    "name": "Chamail Pants+2",
+    "name_max": 30,
+    "name_uk": "Кольчужні штани +2"
+  },
+  {
+    "id": 192,
+    "name": "Robes (L)",
+    "name_max": 30,
+    "name_uk": "Мантія (Н)"
+  },
+  {
+    "id": 193,
+    "name": "Robes (L) +1",
+    "name_max": 30,
+    "name_uk": "Мантія (Н) +1"
+  },
+  {
+    "id": 194,
+    "name": "Robes of Enchant(L)",
+    "name_max": 30,
+    "name_uk": "Мантія чарів (Н)"
+  },
+  {
+    "id": 195,
+    "name": "Black Gown of Death(L)",
+    "name_max": 30,
+    "name_uk": "Чорна сукня смерті (Н)"
+  },
+  {
+    "id": 196,
+    "name": "Gossamer Gown (L)",
+    "name_max": 30,
+    "name_uk": "Павутинна сукня (Н)"
+  },
+  {
+    "id": 197,
+    "name": "Chamois Skirt",
+    "name_max": 30,
+    "name_uk": "Замшева спідниця"
+  },
+  {
+    "id": 198,
+    "name": "Jazeraint Skirt",
+    "name_max": 30,
+    "name_uk": "Джазерантова спідниця"
+  },
+  {
+    "id": 199,
+    "name": "Stud-Cuir Skirt+2",
+    "name_max": 30,
+    "name_uk": "Клепано-шкір. спідниця+2"
+  },
+  {
+    "id": 200,
+    "name": "Do-Maru (L)",
+    "name_max": 30,
+    "name_uk": "До-мару (Н)"
+  },
+  {
+    "id": 201,
+    "name": "Tosei-Do (L)",
+    "name_max": 30,
+    "name_uk": "Тосей-до (Н)"
+  },
+  {
+    "id": 202,
+    "name": "Hi-Kane-Do (L)",
+    "name_max": 30,
+    "name_uk": "Хі-кане-до (Н)"
+  },
+  {
+    "id": 203,
+    "name": "Fur Legging",
+    "name_max": 30,
+    "name_uk": "Хутряні поножі"
+  },
+  {
+    "id": 204,
+    "name": "Quilt Legging",
+    "name_max": 30,
+    "name_uk": "Стьобані поножі"
+  },
+  {
+    "id": 205,
+    "name": "Oliveskin Leggings",
+    "name_max": 30,
+    "name_uk": "Оливковошкірі поножі"
+  },
+  {
+    "id": 206,
+    "name": "Chain Chausses",
+    "name_max": 30,
+    "name_uk": "Кольчужні шоси"
+  },
+  {
+    "id": 207,
+    "name": "Chain Mail+1 (L)",
+    "name_max": 30,
+    "name_uk": "Кольчуга +1 (Н)"
+  },
+  {
+    "id": 208,
+    "name": "Gown(L) of Divinemail",
+    "name_max": 30,
+    "name_uk": "Сукня божеств. кольчуги (Н)"
+  },
+  {
+    "id": 209,
+    "name": "Ninja Garb (L)",
+    "name_max": 30,
+    "name_uk": "Одяг ніндзя (Н)"
+  },
+  {
+    "id": 210,
+    "name": "Steel Helm",
+    "name_max": 30,
+    "name_uk": "Сталевий шолом"
+  },
+  {
+    "id": 211,
+    "name": "Bascinet",
+    "name_max": 30,
+    "name_uk": "Бацинет"
+  },
+  {
+    "id": 212,
+    "name": "Helm & Coif",
+    "name_max": 30,
+    "name_uk": "Шолом і койф"
+  },
+  {
+    "id": 213,
+    "name": "Bascinet & Camail",
+    "name_max": 30,
+    "name_uk": "Бацинет і бармиця"
+  },
+  {
+    "id": 214,
+    "name": "Wizard's Cone",
+    "name_max": 30,
+    "name_uk": "Ковпак чарівника"
+  },
+  {
+    "id": 215,
+    "name": "Leather Helm",
+    "name_max": 30,
+    "name_uk": "Шкіряний шолом"
+  },
+  {
+    "id": 216,
+    "name": "Skullcap",
+    "name_max": 30,
+    "name_uk": "Черепник"
+  },
+  {
+    "id": 217,
+    "name": "Cap of Wiles",
+    "name_max": 30,
+    "name_uk": "Шапка хитрощів"
+  },
+  {
+    "id": 218,
+    "name": "Faerie Cap",
+    "name_max": 30,
+    "name_uk": "Шапка феї"
+  },
+  {
+    "id": 219,
+    "name": "Beanie",
+    "name_max": 30,
+    "name_uk": "Шапка-біні"
+  },
+  {
+    "id": 220,
+    "name": "Feathered Hat",
+    "name_max": 30,
+    "name_uk": "Капелюх із пером"
+  },
+  {
+    "id": 221,
+    "name": "Phrygian Cap",
+    "name_max": 30,
+    "name_uk": "Фригійський ковпак"
+  },
+  {
+    "id": 222,
+    "name": "Flynn's Cap",
+    "name_max": 30,
+    "name_uk": "Шапка Флінна"
+  },
+  {
+    "id": 223,
+    "name": "Mitre",
+    "name_max": 30,
+    "name_uk": "Митра"
+  },
+  {
+    "id": 224,
+    "name": "Mitre De Sanct",
+    "name_max": 30,
+    "name_uk": "Митра Де Санкт"
+  },
+  {
+    "id": 225,
+    "name": "Kabuto",
+    "name_max": 30,
+    "name_uk": "Кабуто"
+  },
+  {
+    "id": 226,
+    "name": "Burgonet Helm",
+    "name_max": 30,
+    "name_uk": "Бургіньйот"
+  },
+  {
+    "id": 227,
+    "name": "Mail Coif",
+    "name_max": 30,
+    "name_uk": "Кольчужний койф"
+  },
+  {
+    "id": 228,
+    "name": "Coif of Divinemail",
+    "name_max": 30,
+    "name_uk": "Койф божеств. кольчуги"
+  },
+  {
+    "id": 229,
+    "name": "Armet",
+    "name_max": 30,
+    "name_uk": "Армет"
+  },
+  {
+    "id": 230,
+    "name": "Ninja Cowl",
+    "name_max": 30,
+    "name_uk": "Каптур ніндзя"
+  },
+  {
+    "id": 231,
+    "name": "Heaume",
+    "name_max": 30,
+    "name_uk": "Великий шолом"
+  },
+  {
+    "id": 232,
+    "name": "Ebony Heaume",
+    "name_max": 30,
+    "name_uk": "Ебеновий великий шолом"
+  },
+  {
+    "id": 233,
+    "name": "Crusader Helm",
+    "name_max": 30,
+    "name_uk": "Шолом хрестоносця"
+  },
+  {
+    "id": 234,
+    "name": "Necromatic Helm",
+    "name_max": 30,
+    "name_uk": "Некромантський шолом"
+  },
+  {
+    "id": 235,
+    "name": "Steel Gauntlets",
+    "name_max": 30,
+    "name_uk": "Сталеві рукавиці"
+  },
+  {
+    "id": 236,
+    "name": "Silver Gloves",
+    "name_max": 30,
+    "name_uk": "Срібні рукавички"
+  },
+  {
+    "id": 237,
+    "name": "Cuir Gauntlets",
+    "name_max": 30,
+    "name_uk": "Шкіряні рукавиці"
+  },
+  {
+    "id": 238,
+    "name": "Silken Gloves",
+    "name_max": 30,
+    "name_uk": "Шовкові рукавички"
+  },
+  {
+    "id": 239,
+    "name": "Chamois Gloves",
+    "name_max": 30,
+    "name_uk": "Замшеві рукавички"
+  },
+  {
+    "id": 240,
+    "name": "Mantis Gloves",
+    "name_max": 30,
+    "name_uk": "Рукавички богомола"
+  },
+  {
+    "id": 241,
+    "name": "Mail Mittens",
+    "name_max": 30,
+    "name_uk": "Кольчужні рукавиці"
+  },
+  {
+    "id": 242,
+    "name": "Copper Gloves",
+    "name_max": 30,
+    "name_uk": "Мідні рукавички"
+  },
+  {
+    "id": 243,
+    "name": "Sollerets",
+    "name_max": 30,
+    "name_uk": "Солерети"
+  },
+  {
+    "id": 244,
+    "name": "Silver Sollerets",
+    "name_max": 30,
+    "name_uk": "Срібні солерети"
+  },
+  {
+    "id": 245,
+    "name": "Magnetic Boots",
+    "name_max": 30,
+    "name_uk": "Магнітні чоботи"
+  },
+  {
+    "id": 246,
+    "name": "Sandals",
+    "name_max": 30,
+    "name_uk": "Сандалії"
+  },
+  {
+    "id": 247,
+    "name": "Buskins",
+    "name_max": 30,
+    "name_uk": "Напівчоботи"
+  },
+  {
+    "id": 248,
+    "name": "Rubber Shoe (1)",
+    "name_max": 30,
+    "name_uk": "Гумовий черевик (1)"
+  },
+  {
+    "id": 249,
+    "name": "Leather Boots",
+    "name_max": 30,
+    "name_uk": "Шкіряні чоботи"
+  },
+  {
+    "id": 250,
+    "name": "Goatfoot Boots",
+    "name_max": 30,
+    "name_uk": "Козоногі чоботи"
+  },
+  {
+    "id": 251,
+    "name": "Mantis Boots",
+    "name_max": 30,
+    "name_uk": "Чоботи богомола"
+  },
+  {
+    "id": 252,
+    "name": "Chain Hosen",
+    "name_max": 30,
+    "name_uk": "Кольчужні панчохи"
+  },
+  {
+    "id": 253,
+    "name": "Tabi Boots",
+    "name_max": 30,
+    "name_uk": "Чоботи табі"
+  },
+  {
+    "id": 254,
+    "name": "Amulet of Healing",
+    "name_max": 30,
+    "name_uk": "Амулет зцілення"
+  },
+  {
+    "id": 255,
+    "name": "Amulet of Spiders",
+    "name_max": 30,
+    "name_uk": "Амулет павуків"
+  },
+  {
+    "id": 256,
+    "name": "Amulet of Stillness",
+    "name_max": 30,
+    "name_uk": "Амулет нерухомості"
+  },
+  {
+    "id": 257,
+    "name": "Amulet of Airs",
+    "name_max": 30,
+    "name_uk": "Амулет повітря"
+  },
+  {
+    "id": 258,
+    "name": "Canned Elemental",
+    "name_max": 30,
+    "name_uk": "Елементаль у банці"
+  },
+  {
+    "id": 259,
+    "name": "Amulet of Life",
+    "name_max": 30,
+    "name_uk": "Амулет життя"
+  },
+  {
+    "id": 260,
+    "name": "Granite Potion",
+    "name_max": 30,
+    "name_uk": "Гранітне зілля"
+  },
+  {
+    "id": 261,
+    "name": "Ring of Stars",
+    "name_max": 30,
+    "name_uk": "Перстень зірок"
+  },
+  {
+    "id": 262,
+    "name": "Ring of Sanity",
+    "name_max": 30,
+    "name_uk": "Перстень розсудку"
+  },
+  {
+    "id": 263,
+    "name": "Ring of Resounding",
+    "name_max": 30,
+    "name_uk": "Перстень відлуння"
+  },
+  {
+    "id": 264,
+    "name": "Magic Nectar",
+    "name_max": 30,
+    "name_uk": "Магічний нектар"
+  },
+  {
+    "id": 265,
+    "name": "Mystic's Ring",
+    "name_max": 30,
+    "name_uk": "Перстень містика"
+  },
+  {
+    "id": 266,
+    "name": "Ring Pro Frost",
+    "name_max": 30,
+    "name_uk": "Перстень захисту від морозу"
+  },
+  {
+    "id": 267,
+    "name": "Ring Pro Magic",
+    "name_max": 30,
+    "name_uk": "Перстень захисту від магії"
+  },
+  {
+    "id": 268,
+    "name": "Ring of Reflextion",
+    "name_max": 30,
+    "name_uk": "Перстень відбиття"
+  },
+  {
+    "id": 269,
+    "name": "Smelling Salts",
+    "name_max": 30,
+    "name_uk": "Нюхальна сіль"
+  },
+  {
+    "id": 270,
+    "name": "Cameo Locket",
+    "name_max": 30,
+    "name_uk": "Медальйон з камеєю"
+  },
+  {
+    "id": 271,
+    "name": "Ankh of Might",
+    "name_max": 30,
+    "name_uk": "Анкх могутності"
+  },
+  {
+    "id": 272,
+    "name": "Ankh of Youth",
+    "name_max": 30,
+    "name_uk": "Анкх молодості"
+  },
+  {
+    "id": 273,
+    "name": "Ankh of Speed",
+    "name_max": 30,
+    "name_uk": "Анкх швидкості"
+  },
+  {
+    "id": 274,
+    "name": "Ankh of Dexterity",
+    "name_max": 30,
+    "name_uk": "Анкх спритності"
+  },
+  {
+    "id": 275,
+    "name": "Ankh of Sanctity",
+    "name_max": 30,
+    "name_uk": "Анкх святості"
+  },
+  {
+    "id": 276,
+    "name": "Ankh of Life",
+    "name_max": 30,
+    "name_uk": "Анкх життя"
+  },
+  {
+    "id": 277,
+    "name": "Ankh of Death",
+    "name_max": 30,
+    "name_uk": "Анкх смерті"
+  },
+  {
+    "id": 278,
+    "name": "Ankh of Healing",
+    "name_max": 30,
+    "name_uk": "Анкх зцілення"
+  },
+  {
+    "id": 279,
+    "name": "Blackbelt of 5 Flowers",
+    "name_max": 30,
+    "name_uk": "Чорний пояс 5 квіток"
+  },
+  {
+    "id": 280,
+    "name": "Garland of Roses",
+    "name_max": 30,
+    "name_uk": "Гірлянда з троянд"
+  },
+  {
+    "id": 281,
+    "name": "Silver Cross",
+    "name_max": 30,
+    "name_uk": "Срібний хрест"
+  },
+  {
+    "id": 282,
+    "name": "Dust of Dessication",
+    "name_max": 30,
+    "name_uk": "Пил висушування"
+  },
+  {
+    "id": 283,
+    "name": "Cross of Protection",
+    "name_max": 30,
+    "name_uk": "Хрест захисту"
+  },
+  {
+    "id": 284,
+    "name": "Valentine Necklace",
+    "name_max": 30,
+    "name_uk": "Намисто Валентина"
+  },
+  {
+    "id": 285,
+    "name": "Amulet of Asphyxiate",
+    "name_max": 30,
+    "name_uk": "Амулет задухи"
+  },
+  {
+    "id": 286,
+    "name": "Amulet Pro Magic",
+    "name_max": 30,
+    "name_uk": "Амулет захисту від магії"
+  },
+  {
+    "id": 287,
+    "name": "Amulet of Rainbows",
+    "name_max": 30,
+    "name_uk": "Амулет веселок"
+  },
+  {
+    "id": 288,
+    "name": "Golden Medallion",
+    "name_max": 30,
+    "name_uk": "Золотий медальйон"
+  },
+  {
+    "id": 289,
+    "name": "Emerald Talisman",
+    "name_max": 30,
+    "name_uk": "Смарагдовий талісман"
+  },
+  {
+    "id": 290,
+    "name": "Helazoid Pendant",
+    "name_max": 30,
+    "name_uk": "Гелазоїдний кулон"
+  },
+  {
+    "id": 291,
+    "name": "Scarab Necklace",
+    "name_max": 30,
+    "name_uk": "Намисто скарабея"
+  },
+  {
+    "id": 292,
+    "name": "Pk Crystal",
+    "name_max": 30,
+    "name_uk": "ПК-кристал"
+  },
+  {
+    "id": 293,
+    "name": "Bat Necklace",
+    "name_max": 30,
+    "name_uk": "Намисто кажана"
+  },
+  {
+    "id": 294,
+    "name": "Gem of Power",
+    "name_max": 30,
+    "name_uk": "Самоцвіт сили"
+  },
+  {
+    "id": 295,
+    "name": "Vitriolic Warder",
+    "name_max": 30,
+    "name_uk": "Купоросний оберіг"
+  },
+  {
+    "id": 296,
+    "name": "Diamond Ring",
+    "name_max": 30,
+    "name_uk": "Діамантовий перстень"
+  },
+  {
+    "id": 297,
+    "name": "Rock Crystals",
+    "name_max": 30,
+    "name_uk": "Гірські кристали"
+  },
+  {
+    "id": 298,
+    "name": "Brimstone Nuggets",
+    "name_max": 30,
+    "name_uk": "Шматочки сірки"
+  },
+  {
+    "id": 299,
+    "name": "Aromatic Salts",
+    "name_max": 30,
+    "name_uk": "Ароматичні солі"
+  },
+  {
+    "id": 300,
+    "name": "Manta Roots",
+    "name_max": 30,
+    "name_uk": "Коріння манти"
+  },
+  {
+    "id": 301,
+    "name": "Lion's Claws",
+    "name_max": 30,
+    "name_uk": "Левові кігті"
+  },
+  {
+    "id": 302,
+    "name": "Ju-Ju Stones",
+    "name_max": 30,
+    "name_uk": "Камені джу-джу"
+  },
+  {
+    "id": 303,
+    "name": "Dragon's Teeth",
+    "name_max": 30,
+    "name_uk": "Драконячі зуби"
+  },
+  {
+    "id": 304,
+    "name": "Medicine Bag",
+    "name_max": 30,
+    "name_uk": "Сумка знахаря"
+  },
+  {
+    "id": 305,
+    "name": "Bag of Death",
+    "name_max": 30,
+    "name_uk": "Мішечок смерті"
+  },
+  {
+    "id": 306,
+    "name": "Boom Bomb",
+    "name_max": 30,
+    "name_uk": "Бум-бомба"
+  },
+  {
+    "id": 307,
+    "name": "Skull Bones",
+    "name_max": 30,
+    "name_uk": "Кістки черепа"
+  },
+  {
+    "id": 308,
+    "name": "Deadman's Hair",
+    "name_max": 30,
+    "name_uk": "Волосся мерця"
+  },
+  {
+    "id": 309,
+    "name": "Stone Pro Airs",
+    "name_max": 30,
+    "name_uk": "Камінь захисту від повітря"
+  },
+  {
+    "id": 310,
+    "name": "Stone of New Life",
+    "name_max": 30,
+    "name_uk": "Камінь нового життя"
+  },
+  {
+    "id": 311,
+    "name": "Bracers of Defense",
+    "name_max": 30,
+    "name_uk": "Наручі захисту"
+  },
+  {
+    "id": 312,
+    "name": "Filcher's Band",
+    "name_max": 30,
+    "name_uk": "Перстень злодюжки"
+  },
+  {
+    "id": 313,
+    "name": "Death Shroud",
+    "name_max": 30,
+    "name_uk": "Саван смерті"
+  },
+  {
+    "id": 314,
+    "name": "Anointed Cloak",
+    "name_max": 30,
+    "name_uk": "Помазаний плащ"
+  },
+  {
+    "id": 315,
+    "name": "Cloak of Perception",
+    "name_max": 30,
+    "name_uk": "Плащ сприйняття"
+  },
+  {
+    "id": 316,
+    "name": "Forest Cape",
+    "name_max": 30,
+    "name_uk": "Лісова накидка"
+  },
+  {
+    "id": 317,
+    "name": "Pickmeup Potion",
+    "name_max": 30,
+    "name_uk": "Збадьорливе зілля"
+  },
+  {
+    "id": 318,
+    "name": "Shadow Cloak",
+    "name_max": 30,
+    "name_uk": "Тіньовий плащ"
+  },
+  {
+    "id": 319,
+    "name": "Midnight Cloak",
+    "name_max": 30,
+    "name_uk": "Опівнічний плащ"
+  },
+  {
+    "id": 320,
+    "name": "Pipes of Doom",
+    "name_max": 30,
+    "name_uk": "Сопілка загибелі"
+  },
+  {
+    "id": 321,
+    "name": "Chromatic Lyre",
+    "name_max": 30,
+    "name_uk": "Хроматична ліра"
+  },
+  {
+    "id": 322,
+    "name": "Silent Lyre",
+    "name_max": 30,
+    "name_uk": "Тиха ліра"
+  },
+  {
+    "id": 323,
+    "name": "Lyre of Cakes",
+    "name_max": 30,
+    "name_uk": "Ліра тістечок"
+  },
+  {
+    "id": 324,
+    "name": "Poet's Lute",
+    "name_max": 30,
+    "name_uk": "Лютня поета"
+  },
+  {
+    "id": 325,
+    "name": "Lute of Sloth",
+    "name_max": 30,
+    "name_uk": "Лютня лінощів"
+  },
+  {
+    "id": 326,
+    "name": "Angel's Tongue",
+    "name_max": 30,
+    "name_uk": "Язик ангела"
+  },
+  {
+    "id": 327,
+    "name": "Siren's Wail",
+    "name_max": 30,
+    "name_uk": "Плач сирени"
+  },
+  {
+    "id": 328,
+    "name": "Horn of Prometheus",
+    "name_max": 30,
+    "name_uk": "Ріг Прометея"
+  },
+  {
+    "id": 329,
+    "name": "Potion of Haste",
+    "name_max": 30,
+    "name_uk": "Зілля прискорення"
+  },
+  {
+    "id": 330,
+    "name": "Cornu of Demonspawn",
+    "name_max": 30,
+    "name_uk": "Ріг демонічного поріддя"
+  },
+  {
+    "id": 331,
+    "name": "Knock Picks",
+    "name_max": 30,
+    "name_uk": "Відмички стуку"
+  },
+  {
+    "id": 332,
+    "name": "Mana Stone",
+    "name_max": 30,
+    "name_uk": "Камінь мани"
+  },
+  {
+    "id": 333,
+    "name": "Helazoid Banner",
+    "name_max": 30,
+    "name_uk": "Гелазоїдний стяг"
+  },
+  {
+    "id": 334,
+    "name": "Potion of Poison Reduction",
+    "name_max": 30,
+    "name_uk": "Зілля послаблення отрути"
+  },
+  {
+    "id": 335,
+    "name": "Potion of Light Heal",
+    "name_max": 30,
+    "name_uk": "Мале зілля зцілення"
+  },
+  {
+    "id": 336,
+    "name": "Potion of Mod. Heal",
+    "name_max": 30,
+    "name_uk": "Середнє зілля зцілення"
+  },
+  {
+    "id": 337,
+    "name": "Potion of Hv. Heal",
+    "name_max": 30,
+    "name_uk": "Сильне зілля зцілення"
+  },
+  {
+    "id": 338,
+    "name": "Potion of Superman",
+    "name_max": 30,
+    "name_uk": "Зілля надлюдини"
+  },
+  {
+    "id": 339,
+    "name": "Potion of Restoration",
+    "name_max": 30,
+    "name_uk": "Зілля відновлення"
+  },
+  {
+    "id": 340,
+    "name": "Fuzzfas Fizzer",
+    "name_max": 30,
+    "name_uk": "Шипучка Фазфаса"
+  },
+  {
+    "id": 341,
+    "name": "Potion of Cure Poison",
+    "name_max": 30,
+    "name_uk": "Зілля лікування отрути"
+  },
+  {
+    "id": 342,
+    "name": "Cure Paralysis Powder",
+    "name_max": 30,
+    "name_uk": "Порошок лікування паралічу"
+  },
+  {
+    "id": 343,
+    "name": "Napalm Bomb",
+    "name_max": 30,
+    "name_uk": "Напалмова бомба"
+  },
+  {
+    "id": 344,
+    "name": "Chief's Swamp Malt",
+    "name_max": 30,
+    "name_uk": "Болотний солод вождя"
+  },
+  {
+    "id": 345,
+    "name": "Potion of Hv. Stamina",
+    "name_max": 30,
+    "name_uk": "Сильне зілля витривалості"
+  },
+  {
+    "id": 346,
+    "name": "Potion of Mod. Stamina",
+    "name_max": 30,
+    "name_uk": "Середнє зілля витривалості"
+  },
+  {
+    "id": 347,
+    "name": "Potion of Cure Light Condition",
+    "name_max": 30,
+    "name_uk": "Зілля лікування легких недуг"
+  },
+  {
+    "id": 348,
+    "name": "Potion of Cure Disease",
+    "name_max": 30,
+    "name_uk": "Зілля лікування хвороби"
+  },
+  {
+    "id": 349,
+    "name": "Holy Water",
+    "name_max": 30,
+    "name_uk": "Свята вода"
+  },
+  {
+    "id": 350,
+    "name": "Cherry Bomb",
+    "name_max": 30,
+    "name_uk": "Вишнева бомба"
+  },
+  {
+    "id": 351,
+    "name": "Fire Bomb",
+    "name_max": 30,
+    "name_uk": "Вогняна бомба"
+  },
+  {
+    "id": 352,
+    "name": "Acid Bomb",
+    "name_max": 30,
+    "name_uk": "Кислотна бомба"
+  },
+  {
+    "id": 353,
+    "name": "Stink Bomb",
+    "name_max": 30,
+    "name_uk": "Смердюча бомба"
+  },
+  {
+    "id": 354,
+    "name": "Ice Bomb",
+    "name_max": 30,
+    "name_uk": "Крижана бомба"
+  },
+  {
+    "id": 355,
+    "name": "Skeleton Powder",
+    "name_max": 30,
+    "name_uk": "Порошок скелета"
+  },
+  {
+    "id": 356,
+    "name": "Death Bomb",
+    "name_max": 30,
+    "name_uk": "Бомба смерті"
+  },
+  {
+    "id": 357,
+    "name": "Devil Dust",
+    "name_max": 30,
+    "name_uk": "Диявольський пил"
+  },
+  {
+    "id": 358,
+    "name": "Faerie Dust",
+    "name_max": 30,
+    "name_uk": "Пилок феї"
+  },
+  {
+    "id": 359,
+    "name": "Sneeze Powder",
+    "name_max": 30,
+    "name_uk": "Чхальний порошок"
+  },
+  {
+    "id": 360,
+    "name": "Flash Powder",
+    "name_max": 30,
+    "name_uk": "Порошок спалаху"
+  },
+  {
+    "id": 361,
+    "name": "Dust of Defection",
+    "name_max": 30,
+    "name_uk": "Пил перебіжництва"
+  },
+  {
+    "id": 362,
+    "name": "Dust of Banishment",
+    "name_max": 30,
+    "name_uk": "Пил вигнання"
+  },
+  {
+    "id": 363,
+    "name": "Pandemonium Powder",
+    "name_max": 30,
+    "name_uk": "Порошок пандемоніуму"
+  },
+  {
+    "id": 364,
+    "name": "Concussion Powder",
+    "name_max": 30,
+    "name_uk": "Порошок контузії"
+  },
+  {
+    "id": 365,
+    "name": "Short Gooda Vine",
+    "name_max": 30,
+    "name_uk": "Коротка лоза Гуда"
+  },
+  {
+    "id": 366,
+    "name": "Short Gooda Vine",
+    "name_max": 30,
+    "name_uk": "Коротка лоза Гуда"
+  },
+  {
+    "id": 367,
+    "name": "Gooda Vine Rope",
+    "name_max": 30,
+    "name_uk": "Мотузка з лози Гуда"
+  },
+  {
+    "id": 368,
+    "name": "Book of Resting",
+    "name_max": 30,
+    "name_uk": "Книга відпочинку"
+  },
+  {
+    "id": 369,
+    "name": "Book of Barriers",
+    "name_max": 30,
+    "name_uk": "Книга бар'єрів"
+  },
+  {
+    "id": 370,
+    "name": "Book of Knocks",
+    "name_max": 30,
+    "name_uk": "Книга стуку"
+  },
+  {
+    "id": 371,
+    "name": "Book of Detection",
+    "name_max": 30,
+    "name_uk": "Книга виявлення"
+  },
+  {
+    "id": 372,
+    "name": "Book of Haste",
+    "name_max": 30,
+    "name_uk": "Книга прискорення"
+  },
+  {
+    "id": 373,
+    "name": "Mandolin of the Magus",
+    "name_max": 30,
+    "name_uk": "Мандоліна мага"
+  },
+  {
+    "id": 374,
+    "name": "Book of Blessings",
+    "name_max": 30,
+    "name_uk": "Книга благословень"
+  },
+  {
+    "id": 375,
+    "name": "Book of Charming",
+    "name_max": 30,
+    "name_uk": "Книга очарування"
+  },
+  {
+    "id": 376,
+    "name": "Dulcimer of Mending",
+    "name_max": 30,
+    "name_uk": "Цимбали зцілення"
+  },
+  {
+    "id": 377,
+    "name": "Renaissance Lute",
+    "name_max": 30,
+    "name_uk": "Ренесансна лютня"
+  },
+  {
+    "id": 378,
+    "name": "Book of Removal",
+    "name_max": 30,
+    "name_uk": "Книга зняття проклять"
+  },
+  {
+    "id": 379,
+    "name": "Book of Banishing",
+    "name_max": 30,
+    "name_uk": "Книга вигнання"
+  },
+  {
+    "id": 380,
+    "name": "Jericho Horn",
+    "name_max": 30,
+    "name_uk": "Єрихонський ріг"
+  },
+  {
+    "id": 381,
+    "name": "Infernal Horn",
+    "name_max": 30,
+    "name_uk": "Пекельний ріг"
+  },
+  {
+    "id": 382,
+    "name": "Book of Relics",
+    "name_max": 30,
+    "name_uk": "Книга реліквій"
+  },
+  {
+    "id": 383,
+    "name": "Frigid Fiddle",
+    "name_max": 30,
+    "name_uk": "Крижана скрипка"
+  },
+  {
+    "id": 384,
+    "name": "Scroll of Magic Screen",
+    "name_max": 30,
+    "name_uk": "Сувій Магічного екрана"
+  },
+  {
+    "id": 385,
+    "name": "Scroll of Magic Missiles",
+    "name_max": 30,
+    "name_uk": "Сувій Магічних стріл"
+  },
+  {
+    "id": 386,
+    "name": "Scroll of Terror",
+    "name_max": 30,
+    "name_uk": "Сувій Жаху"
+  },
+  {
+    "id": 387,
+    "name": "Arresting Aria",
+    "name_max": 30,
+    "name_uk": "Сковувальна арія"
+  },
+  {
+    "id": 388,
+    "name": "Scroll of Slow",
+    "name_max": 30,
+    "name_uk": "Сувій Уповільнення"
+  },
+  {
+    "id": 389,
+    "name": "Scroll of Knock Knock",
+    "name_max": 30,
+    "name_uk": "Сувій Стук-стуку"
+  },
+  {
+    "id": 390,
+    "name": "Scroll of Freeze Flesh",
+    "name_max": 30,
+    "name_uk": "Сувій Замороження плоті"
+  },
+  {
+    "id": 391,
+    "name": "Scroll of Whipping Rocks",
+    "name_max": 30,
+    "name_uk": "Сувій Кам'яного шквалу"
+  },
+  {
+    "id": 392,
+    "name": "Scroll of Missile Shield",
+    "name_max": 30,
+    "name_uk": "Сувій Щита від снарядів"
+  },
+  {
+    "id": 393,
+    "name": "Scroll of Armorplate",
+    "name_max": 30,
+    "name_uk": "Сувій Панцира"
+  },
+  {
+    "id": 394,
+    "name": "Scroll of Enchanted Blade",
+    "name_max": 30,
+    "name_uk": "Сувій Зачарованого клинка"
+  },
+  {
+    "id": 395,
+    "name": "Scroll of Haste",
+    "name_max": 30,
+    "name_uk": "Сувій Прискорення"
+  },
+  {
+    "id": 396,
+    "name": "Scroll of Fireball",
+    "name_max": 30,
+    "name_uk": "Сувій Вогняної кулі"
+  },
+  {
+    "id": 397,
+    "name": "Strings of Seduction",
+    "name_max": 30,
+    "name_uk": "Струни спокуси"
+  },
+  {
+    "id": 398,
+    "name": "Banshee's Howl",
+    "name_max": 30,
+    "name_uk": "Виття банші"
+  },
+  {
+    "id": 399,
+    "name": "Chaos Drone",
+    "name_max": 30,
+    "name_uk": "Гул хаосу"
+  },
+  {
+    "id": 400,
+    "name": "Succubus Song",
+    "name_max": 30,
+    "name_uk": "Пісня сукуба"
+  },
+  {
+    "id": 401,
+    "name": "Hades Harp",
+    "name_max": 30,
+    "name_uk": "Арфа Аїда"
+  },
+  {
+    "id": 402,
+    "name": "Scroll of Resurrect",
+    "name_max": 30,
+    "name_uk": "Сувій Воскресіння"
+  },
+  {
+    "id": 403,
+    "name": "Scroll of Armormelt",
+    "name_max": 30,
+    "name_uk": "Сувій Плавлення броні"
+  },
+  {
+    "id": 404,
+    "name": "Scroll of Crush",
+    "name_max": 30,
+    "name_uk": "Сувій Розчавлення"
+  },
+  {
+    "id": 405,
+    "name": "Scroll of Insanity",
+    "name_max": 30,
+    "name_uk": "Сувій Божевілля"
+  },
+  {
+    "id": 406,
+    "name": "Scroll of Remove Curse",
+    "name_max": 30,
+    "name_uk": "Сувій Зняття прокляття"
+  },
+  {
+    "id": 407,
+    "name": "Scroll of Rest All",
+    "name_max": 30,
+    "name_uk": "Сувій Відпочинку для всіх"
+  },
+  {
+    "id": 408,
+    "name": "Scroll of Heal All",
+    "name_max": 30,
+    "name_uk": "Сувій Зцілення всіх"
+  },
+  {
+    "id": 409,
+    "name": "Scroll of Ego Whip",
+    "name_max": 30,
+    "name_uk": "Сувій Батога его"
+  },
+  {
+    "id": 410,
+    "name": "Bread Rolls",
+    "name_max": 30,
+    "name_uk": "Булочки"
+  },
+  {
+    "id": 411,
+    "name": "Golden Apples",
+    "name_max": 30,
+    "name_uk": "Золоті яблука"
+  },
+  {
+    "id": 412,
+    "name": "Bunch of Bananas",
+    "name_max": 30,
+    "name_uk": "Гроно бананів"
+  },
+  {
+    "id": 413,
+    "name": "Salted Munkmeat",
+    "name_max": 30,
+    "name_uk": "Солоне м'ясо мунка"
+  },
+  {
+    "id": 414,
+    "name": "Moser's Mojo Tea",
+    "name_max": 30,
+    "name_uk": "Чай моджо Мозера"
+  },
+  {
+    "id": 416,
+    "name": "Milk of Magmanasia",
+    "name_max": 30,
+    "name_uk": "Молоко Магманазії"
+  },
+  {
+    "id": 417,
+    "name": "Dungore's Malt Ale",
+    "name_max": 30,
+    "name_uk": "Солодовий ель Дангора"
+  },
+  {
+    "id": 418,
+    "name": "Bottle of Old Jake's",
+    "name_max": 30,
+    "name_uk": "Пляшка Старого Джейка"
+  },
+  {
+    "id": 419,
+    "name": "Helm of Insight",
+    "name_max": 30,
+    "name_uk": "Шолом Прозріння"
+  },
+  {
+    "id": 420,
+    "name": "Hunter's Cape",
+    "name_max": 30,
+    "name_uk": "Плащ мисливця"
+  },
+  {
+    "id": 421,
+    "name": "Key of Serenity",
+    "name_max": 30,
+    "name_uk": "Ключ Спокою"
+  },
+  {
+    "id": 422,
+    "name": "Fellowship Pass",
+    "name_max": 30,
+    "name_uk": "Перепустка Товариства"
+  },
+  {
+    "id": 423,
+    "name": "Ratt Key",
+    "name_max": 30,
+    "name_uk": "Ключ раткіна"
+  },
+  {
+    "id": 424,
+    "name": "Zip Gun",
+    "name_max": 30,
+    "name_uk": "Самопал"
+  },
+  {
+    "id": 425,
+    "name": "Scroll of Identify",
+    "name_max": 30,
+    "name_uk": "Сувій Розпізнання"
+  },
+  {
+    "id": 426,
+    "name": "Book of Traps",
+    "name_max": 30,
+    "name_uk": "Книга пасток"
+  },
+  {
+    "id": 427,
+    "name": "Poseur's Cap",
+    "name_max": 30,
+    "name_uk": "Шапка позера"
+  },
+  {
+    "id": 428,
+    "name": "Scroll of Cure Poison",
+    "name_max": 30,
+    "name_uk": "Сувій Лікування отрути"
+  },
+  {
+    "id": 429,
+    "name": "Resurrection Powder",
+    "name_max": 30,
+    "name_uk": "Порошок воскресіння"
+  },
+  {
+    "id": 430,
+    "name": "Sprite's Dagger",
+    "name_max": 30,
+    "name_uk": "Кинджал спрайта"
+  },
+  {
+    "id": 431,
+    "name": "Ring of Felix",
+    "name_max": 30,
+    "name_uk": "Перстень Фелікса"
+  },
+  {
+    "id": 432,
+    "name": "Earthshaker Bomb",
+    "name_max": 30,
+    "name_uk": "Землетрусна бомба"
+  },
+  {
+    "id": 433,
+    "name": "Tarnished Brass Key",
+    "name_max": 30,
+    "name_uk": "Потьмянілий латунний ключ"
+  },
+  {
+    "id": 434,
+    "name": "Blue Marble",
+    "name_max": 30,
+    "name_uk": "Синя скляна кулька"
+  },
+  {
+    "id": 435,
+    "name": "Zuzu Petals",
+    "name_max": 30,
+    "name_uk": "Пелюстки Зузу"
+  },
+  {
+    "id": 436,
+    "name": "Rotten Meat",
+    "name_max": 30,
+    "name_uk": "Тухле м'ясо"
+  },
+  {
+    "id": 437,
+    "name": "Book of Light",
+    "name_max": 30,
+    "name_uk": "Книга світла"
+  },
+  {
+    "id": 438,
+    "name": "Book of Lesser Cures",
+    "name_max": 30,
+    "name_uk": "Книга легкого лікування"
+  },
+  {
+    "id": 439,
+    "name": "Book of Corrosion",
+    "name_max": 30,
+    "name_uk": "Книга корозії"
+  },
+  {
+    "id": 440,
+    "name": "Book of Healing",
+    "name_max": 30,
+    "name_uk": "Книга зцілення"
+  },
+  {
+    "id": 441,
+    "name": "Book of Itching",
+    "name_max": 30,
+    "name_uk": "Книга свербежу"
+  },
+  {
+    "id": 442,
+    "name": "Book of Sleep",
+    "name_max": 30,
+    "name_uk": "Книга сну"
+  },
+  {
+    "id": 443,
+    "name": "Book of Stamina",
+    "name_max": 30,
+    "name_uk": "Книга витривалості"
+  },
+  {
+    "id": 444,
+    "name": "Book of Energy",
+    "name_max": 30,
+    "name_uk": "Книга енергії"
+  },
+  {
+    "id": 445,
+    "name": "Book of Frost",
+    "name_max": 30,
+    "name_uk": "Книга морозу"
+  },
+  {
+    "id": 446,
+    "name": "Storage Key",
+    "name_max": 30,
+    "name_uk": "Ключ від складу"
+  },
+  {
+    "id": 447,
+    "name": "Book of Terror",
+    "name_max": 30,
+    "name_uk": "Книга жаху"
+  },
+  {
+    "id": 448,
+    "name": "Book of Wounding",
+    "name_max": 30,
+    "name_uk": "Книга поранень"
+  },
+  {
+    "id": 449,
+    "name": "Book of Holding",
+    "name_max": 30,
+    "name_uk": "Книга сковування"
+  },
+  {
+    "id": 450,
+    "name": "Drugged Meat",
+    "name_max": 30,
+    "name_uk": "М'ясо зі снодійним"
+  },
+  {
+    "id": 451,
+    "name": "Mystery Potion",
+    "name_max": 30,
+    "name_uk": "Загадкове зілля"
+  },
+  {
+    "id": 452,
+    "name": "Covert Flag",
+    "name_max": 30,
+    "name_uk": "Таємний прапор"
+  },
+  {
+    "id": 453,
+    "name": "King's Apartment Key",
+    "name_max": 30,
+    "name_uk": "Ключ від покоїв короля"
+  },
+  {
+    "id": 454,
+    "name": "Portcullis Key",
+    "name_max": 30,
+    "name_uk": "Ключ від підйомних ґрат"
+  },
+  {
+    "id": 455,
+    "name": "Queen's Key",
+    "name_max": 30,
+    "name_uk": "Ключ королеви"
+  },
+  {
+    "id": 456,
+    "name": "Constable's Key",
+    "name_max": 30,
+    "name_uk": "Ключ констебля"
+  },
+  {
+    "id": 457,
+    "name": "Ornate Metal Rod",
+    "name_max": 30,
+    "name_uk": "Оздоблений металевий прут"
+  },
+  {
+    "id": 458,
+    "name": "Assassin's Cap",
+    "name_max": 30,
+    "name_uk": "Каптур убивці"
+  },
+  {
+    "id": 459,
+    "name": "Queen's Deposit Slip",
+    "name_max": 30,
+    "name_uk": "Депозитна квитанція королеви"
+  },
+  {
+    "id": 460,
+    "name": "Ragged Deposit Slip",
+    "name_max": 30,
+    "name_uk": "Подерта депозитна квитанція"
+  },
+  {
+    "id": 461,
+    "name": "Folded Deposit Slip",
+    "name_max": 30,
+    "name_uk": "Складена депозитна квитанція"
+  },
+  {
+    "id": 462,
+    "name": "Smudged Deposit Slip",
+    "name_max": 30,
+    "name_uk": "Заляпана депозитна квитанція"
+  },
+  {
+    "id": 463,
+    "name": "Red Silk Gown",
+    "name_max": 30,
+    "name_uk": "Червона шовкова сукня"
+  },
+  {
+    "id": 464,
+    "name": "Flamethrower",
+    "name_max": 30,
+    "name_uk": "Вогнемет"
+  },
+  {
+    "id": 465,
+    "name": "FlameQuencher Wand",
+    "name_max": 30,
+    "name_uk": "Вогнегасний жезл"
+  },
+  {
+    "id": 466,
+    "name": "Burning Spear",
+    "name_max": 30,
+    "name_uk": "Палаючий спис"
+  },
+  {
+    "id": 467,
+    "name": "Fuel Tank",
+    "name_max": 30,
+    "name_uk": "Паливний бак"
+  },
+  {
+    "id": 468,
+    "name": "Sacred Tome",
+    "name_max": 30,
+    "name_uk": "Священний фоліант"
+  },
+  {
+    "id": 469,
+    "name": "Bonebasher Staff",
+    "name_max": 30,
+    "name_uk": "Посох-кістколом"
+  },
+  {
+    "id": 470,
+    "name": "Chieftan's Sceptre",
+    "name_max": 30,
+    "name_uk": "Скіпетр вождя"
+  },
+  {
+    "id": 471,
+    "name": "Dead Frog",
+    "name_max": 30,
+    "name_uk": "Мертва жаба"
+  },
+  {
+    "id": 472,
+    "name": "Incense",
+    "name_max": 30,
+    "name_uk": "Пахощі"
+  },
+  {
+    "id": 473,
+    "name": "Hunter's Bow",
+    "name_max": 30,
+    "name_uk": "Мисливський лук"
+  },
+  {
+    "id": 474,
+    "name": "Bonecrusher Brew",
+    "name_max": 30,
+    "name_uk": "Вариво кістколома"
+  },
+  {
+    "id": 475,
+    "name": "Book of Blinding",
+    "name_max": 30,
+    "name_uk": "Книга осліплення"
+  },
+  {
+    "id": 476,
+    "name": "Book of Mind Stab",
+    "name_max": 30,
+    "name_uk": "Книга проколу розуму"
+  },
+  {
+    "id": 477,
+    "name": "Book of Breath",
+    "name_max": 30,
+    "name_uk": "Книга подиху"
+  },
+  {
+    "id": 478,
+    "name": "Book of Enchantment",
+    "name_max": 30,
+    "name_uk": "Книга зачарування"
+  },
+  {
+    "id": 479,
+    "name": "Book of Angels",
+    "name_max": 30,
+    "name_uk": "Книга ангелів"
+  },
+  {
+    "id": 480,
+    "name": "Book of Holy Water",
+    "name_max": 30,
+    "name_uk": "Книга святої води"
+  },
+  {
+    "id": 481,
+    "name": "Book of Insanity",
+    "name_max": 30,
+    "name_uk": "Книга божевілля"
+  },
+  {
+    "id": 482,
+    "name": "Book of Missiles",
+    "name_max": 30,
+    "name_uk": "Книга стріл"
+  },
+  {
+    "id": 483,
+    "name": "Book of Razors",
+    "name_max": 30,
+    "name_uk": "Книга бритв"
+  },
+  {
+    "id": 484,
+    "name": "Book of Sound",
+    "name_max": 30,
+    "name_uk": "Книга звуку"
+  },
+  {
+    "id": 485,
+    "name": "Scuba Gear",
+    "name_max": 30,
+    "name_uk": "Акваланг"
+  },
+  {
+    "id": 486,
+    "name": "Glumph's Identity Tag",
+    "name_max": 30,
+    "name_uk": "Особистий жетон Гламфа"
+  },
+  {
+    "id": 487,
+    "name": "Initiate's Badge",
+    "name_max": 30,
+    "name_uk": "Знак посвяченого"
+  },
+  {
+    "id": 488,
+    "name": "Renewal Potion",
+    "name_max": 30,
+    "name_uk": "Зілля оновлення"
+  },
+  {
+    "id": 489,
+    "name": "Instakiller",
+    "name_max": 30,
+    "name_uk": "Миттєвий убивця"
+  },
+  {
+    "id": 490,
+    "name": "Blue Feather",
+    "name_max": 30,
+    "name_uk": "Синє перо"
+  },
+  {
+    "id": 491,
+    "name": "Tinker's Carryall Bracers",
+    "name_max": 30,
+    "name_uk": "Місткі наручі майстра"
+  },
+  {
+    "id": 492,
+    "name": "Ring of the Road",
+    "name_max": 30,
+    "name_uk": "Перстень дороги"
+  },
+  {
+    "id": 493,
+    "name": "Aqua Ring",
+    "name_max": 30,
+    "name_uk": "Водяний перстень"
+  },
+  {
+    "id": 494,
+    "name": "Brimstone Ring",
+    "name_max": 30,
+    "name_uk": "Сірчаний перстень"
+  },
+  {
+    "id": 495,
+    "name": "Granite Ring",
+    "name_max": 30,
+    "name_uk": "Гранітний перстень"
+  },
+  {
+    "id": 496,
+    "name": "Ring of Breezes",
+    "name_max": 30,
+    "name_uk": "Перстень вітерцю"
+  },
+  {
+    "id": 497,
+    "name": "Giant Silver Nugget",
+    "name_max": 30,
+    "name_uk": "Величезний срібний самородок"
+  },
+  {
+    "id": 498,
+    "name": "Piece of Obsidian",
+    "name_max": 30,
+    "name_uk": "Шматок обсидіану"
+  },
+  {
+    "id": 499,
+    "name": "Locket of Reflection",
+    "name_max": 30,
+    "name_uk": "Медальйон відбиття"
+  },
+  {
+    "id": 500,
+    "name": "Mirror Armor",
+    "name_max": 30,
+    "name_uk": "Дзеркальна броня"
+  },
+  {
+    "id": 501,
+    "name": "Ivory Blade",
+    "name_max": 30,
+    "name_uk": "Клинок слонової кістки"
+  },
+  {
+    "id": 502,
+    "name": "Hogar Tusk",
+    "name_max": 30,
+    "name_uk": "Бивень хогара"
+  },
+  {
+    "id": 503,
+    "name": "Piece of Coral",
+    "name_max": 30,
+    "name_uk": "Шматок коралу"
+  },
+  {
+    "id": 504,
+    "name": "Vampire Chain",
+    "name_max": 30,
+    "name_uk": "Вампірський ланцюг"
+  },
+  {
+    "id": 505,
+    "name": "Vampire Bat Wing",
+    "name_max": 30,
+    "name_uk": "Крило кажана-вампіра"
+  },
+  {
+    "id": 506,
+    "name": "Chain",
+    "name_max": 30,
+    "name_uk": "Ланцюг"
+  },
+  {
+    "id": 507,
+    "name": "Heart of the Sorceress",
+    "name_max": 30,
+    "name_uk": "Серце чарівниці"
+  },
+  {
+    "id": 508,
+    "name": "Dark Nectar",
+    "name_max": 30,
+    "name_uk": "Темний нектар"
+  },
+  {
+    "id": 509,
+    "name": "Canezou Robe",
+    "name_max": 30,
+    "name_uk": "Мантія Канзу"
+  },
+  {
+    "id": 510,
+    "name": "Canezou Helm",
+    "name_max": 30,
+    "name_uk": "Шолом Канзу"
+  },
+  {
+    "id": 511,
+    "name": "Canezou Dagger",
+    "name_max": 30,
+    "name_uk": "Кинджал Канзу"
+  },
+  {
+    "id": 512,
+    "name": "Demonsting",
+    "name_max": 30,
+    "name_uk": "Демонічне жало"
+  },
+  {
+    "id": 513,
+    "name": "Demonsbane",
+    "name_max": 30,
+    "name_uk": "Погибель демонів"
+  },
+  {
+    "id": 514,
+    "name": "Tattered Note",
+    "name_max": 30,
+    "name_uk": "Пошарпана записка"
+  },
+  {
+    "id": 515,
+    "name": "Book of Slowness",
+    "name_max": 30,
+    "name_uk": "Книга уповільнення"
+  },
+  {
+    "id": 516,
+    "name": "Book of Booms",
+    "name_max": 30,
+    "name_uk": "Книга вибухів"
+  },
+  {
+    "id": 517,
+    "name": "Book of Webs",
+    "name_max": 30,
+    "name_uk": "Книга павутини"
+  },
+  {
+    "id": 518,
+    "name": "Book of Armorplate",
+    "name_max": 30,
+    "name_uk": "Книга панцира"
+  },
+  {
+    "id": 519,
+    "name": "Book of Chameleons",
+    "name_max": 30,
+    "name_uk": "Книга хамелеонів"
+  },
+  {
+    "id": 520,
+    "name": "Book of Paralysis Cures",
+    "name_max": 30,
+    "name_uk": "Книга лікування паралічу"
+  },
+  {
+    "id": 521,
+    "name": "Book of Poison Cures",
+    "name_max": 30,
+    "name_uk": "Книга лікування отрути"
+  },
+  {
+    "id": 522,
+    "name": "Book of Fireballs",
+    "name_max": 30,
+    "name_uk": "Книга вогняних куль"
+  },
+  {
+    "id": 523,
+    "name": "Book of Freezing",
+    "name_max": 30,
+    "name_uk": "Книга замороження"
+  },
+  {
+    "id": 524,
+    "name": "Book of Lures",
+    "name_max": 30,
+    "name_uk": "Книга принад"
+  },
+  {
+    "id": 525,
+    "name": "Book of Screens",
+    "name_max": 30,
+    "name_uk": "Книга екранів"
+  },
+  {
+    "id": 526,
+    "name": "Book of Mindread",
+    "name_max": 30,
+    "name_uk": "Книга читання думок"
+  },
+  {
+    "id": 527,
+    "name": "Book of Fumes",
+    "name_max": 30,
+    "name_uk": "Книга випарів"
+  },
+  {
+    "id": 528,
+    "name": "Book of Burning Thoughts",
+    "name_max": 30,
+    "name_uk": "Книга палких думок"
+  },
+  {
+    "id": 529,
+    "name": "Book of the Dark Hound",
+    "name_max": 30,
+    "name_uk": "Книга темного гончака"
+  },
+  {
+    "id": 530,
+    "name": "Book of Silence",
+    "name_max": 30,
+    "name_uk": "Книга тиші"
+  },
+  {
+    "id": 531,
+    "name": "Book of Rocks",
+    "name_max": 30,
+    "name_uk": "Книга каміння"
+  },
+  {
+    "id": 532,
+    "name": "Book of Acid",
+    "name_max": 30,
+    "name_uk": "Книга кислоти"
+  },
+  {
+    "id": 533,
+    "name": "Book of Armormelt",
+    "name_max": 30,
+    "name_uk": "Книга плавлення броні"
+  },
+  {
+    "id": 534,
+    "name": "Book of Crushing",
+    "name_max": 30,
+    "name_uk": "Книга розчавлення"
+  },
+  {
+    "id": 535,
+    "name": "Book of Disease Cures",
+    "name_max": 30,
+    "name_uk": "Книга лікування хвороби"
+  },
+  {
+    "id": 536,
+    "name": "Book of Ego Whip",
+    "name_max": 30,
+    "name_uk": "Книга батога его"
+  },
+  {
+    "id": 537,
+    "name": "Book of Elements",
+    "name_max": 30,
+    "name_uk": "Книга стихій"
+  },
+  {
+    "id": 538,
+    "name": "Book of Retaliation",
+    "name_max": 30,
+    "name_uk": "Книга відплати"
+  },
+  {
+    "id": 539,
+    "name": "Book of Fire",
+    "name_max": 30,
+    "name_uk": "Книга вогню"
+  },
+  {
+    "id": 540,
+    "name": "Book of Ice",
+    "name_max": 30,
+    "name_uk": "Книга льоду"
+  },
+  {
+    "id": 541,
+    "name": "Book of Souls",
+    "name_max": 30,
+    "name_uk": "Книга душ"
+  },
+  {
+    "id": 542,
+    "name": "Book of Summoning",
+    "name_max": 30,
+    "name_uk": "Книга виклику"
+  },
+  {
+    "id": 543,
+    "name": "Book of Superman",
+    "name_max": 30,
+    "name_uk": "Книга надлюдини"
+  },
+  {
+    "id": 544,
+    "name": "Book of Fiery Rings",
+    "name_max": 30,
+    "name_uk": "Книга вогняних кілець"
+  },
+  {
+    "id": 545,
+    "name": "Book of Whirlwinds",
+    "name_max": 30,
+    "name_uk": "Книга вихорів"
+  },
+  {
+    "id": 546,
+    "name": "Book of Insight",
+    "name_max": 30,
+    "name_uk": "Книга прозріння"
+  },
+  {
+    "id": 547,
+    "name": "Book of Statues",
+    "name_max": 30,
+    "name_uk": "Книга статуй"
+  },
+  {
+    "id": 548,
+    "name": "Book of Dessication",
+    "name_max": 30,
+    "name_uk": "Книга зневоднення"
+  },
+  {
+    "id": 549,
+    "name": "Book of Freeze All",
+    "name_max": 30,
+    "name_uk": "Книга замороження всіх"
+  },
+  {
+    "id": 550,
+    "name": "Book of Heal All",
+    "name_max": 30,
+    "name_uk": "Книга зцілення всіх"
+  },
+  {
+    "id": 551,
+    "name": "Book of Hexes",
+    "name_max": 30,
+    "name_uk": "Книга наврочень"
+  },
+  {
+    "id": 552,
+    "name": "Book of Death",
+    "name_max": 30,
+    "name_uk": "Книга смерті"
+  },
+  {
+    "id": 553,
+    "name": "Book of Psionic Blast",
+    "name_max": 30,
+    "name_uk": "Книга псіонічного вибуху"
+  },
+  {
+    "id": 554,
+    "name": "Book of Purification",
+    "name_max": 30,
+    "name_uk": "Книга очищення"
+  },
+  {
+    "id": 555,
+    "name": "Book of Return",
+    "name_max": 30,
+    "name_uk": "Книга повернення"
+  },
+  {
+    "id": 556,
+    "name": "Book of Sanity",
+    "name_max": 30,
+    "name_uk": "Книга ясного розуму"
+  },
+  {
+    "id": 557,
+    "name": "Book of Portals",
+    "name_max": 30,
+    "name_uk": "Книга порталів"
+  },
+  {
+    "id": 558,
+    "name": "Book of Toxic Cloud",
+    "name_max": 30,
+    "name_uk": "Книга токсичної хмари"
+  },
+  {
+    "id": 559,
+    "name": "Rapax Breastplate",
+    "name_max": 30,
+    "name_uk": "Нагрудник рапаксів"
+  },
+  {
+    "id": 560,
+    "name": "Kunar's Key",
+    "name_max": 30,
+    "name_uk": "Ключ Кунара"
+  },
+  {
+    "id": 561,
+    "name": "Ring of Life",
+    "name_max": 30,
+    "name_uk": "Перстень життя"
+  },
+  {
+    "id": 562,
+    "name": "Staff of Ash",
+    "name_max": 30,
+    "name_uk": "Посох попелу"
+  },
+  {
+    "id": 563,
+    "name": "Rift Key",
+    "name_max": 30,
+    "name_uk": "Ключ розлому"
+  },
+  {
+    "id": 564,
+    "name": "Beckoning Stone",
+    "name_max": 30,
+    "name_uk": "Камінь поклику"
+  },
+  {
+    "id": 565,
+    "name": "Piercing Pipes",
+    "name_max": 30,
+    "name_uk": "Пронизливі сопілки"
+  },
+  {
+    "id": 566,
+    "name": "Wooden Plank",
+    "name_max": 30,
+    "name_uk": "Дерев'яна дошка"
+  },
+  {
+    "id": 567,
+    "name": "Sledgehammer",
+    "name_max": 30,
+    "name_uk": "Кувалда"
+  },
+  {
+    "id": 568,
+    "name": "Hook and Line",
+    "name_max": 30,
+    "name_uk": "Гачок і волосінь"
+  },
+  {
+    "id": 569,
+    "name": "Helm of Serenity",
+    "name_max": 30,
+    "name_uk": "Шолом Спокою"
+  },
+  {
+    "id": 570,
+    "name": "Key to Marten's Tomb",
+    "name_max": 30,
+    "name_uk": "Ключ від гробниці Мартена"
+  },
+  {
+    "id": 571,
+    "name": "Sea Cave Gate Key",
+    "name_max": 30,
+    "name_uk": "Ключ воріт Морських печер"
+  },
+  {
+    "id": 572,
+    "name": "Bag of Items",
+    "name_max": 30,
+    "name_uk": "Мішок предметів"
+  },
+  {
+    "id": 573,
+    "name": "Bela Powder #trynton",
+    "name_max": 30,
+    "name_uk": "Порошок Бели #trynton"
+  },
+  {
+    "id": 574,
+    "name": "Cape of Stealth",
+    "name_max": 30,
+    "name_uk": "Плащ скритності"
+  },
+  {
+    "id": 575,
+    "name": "Skull",
+    "name_max": 30,
+    "name_uk": "Череп"
+  },
+  {
+    "id": 576,
+    "name": "Shiny Metal Ball",
+    "name_max": 30,
+    "name_uk": "Блискуча металева куля"
+  },
+  {
+    "id": 577,
+    "name": "Damaged Black Box",
+    "name_max": 30,
+    "name_uk": "Пошкоджена чорна скринька"
+  },
+  {
+    "id": 578,
+    "name": "Astral Dominae",
+    "name_max": 30,
+    "name_uk": "Астрал Доміне"
+  },
+  {
+    "id": 579,
+    "name": "Destinae Dominus",
+    "name_max": 30,
+    "name_uk": "Дестіне Домінус"
+  },
+  {
+    "id": 580,
+    "name": "Chaos Moliri",
+    "name_max": 30,
+    "name_uk": "Хаос Молірі"
+  },
+  {
+    "id": 581,
+    "name": "Anna's Keycard",
+    "name_max": 30,
+    "name_uk": "Ключ-картка Анни"
+  },
+  {
+    "id": 582,
+    "name": "Antone's Keycard",
+    "name_max": 30,
+    "name_uk": "Ключ-картка Антона"
+  },
+  {
+    "id": 583,
+    "name": "He'Li's Keycard",
+    "name_max": 30,
+    "name_uk": "Ключ-картка Ге'Лі"
+  },
+  {
+    "id": 584,
+    "name": "Snare of Delay",
+    "name_max": 30,
+    "name_uk": "Сильце затримки"
+  },
+  {
+    "id": 585,
+    "name": "Soulful Sax",
+    "name_max": 30,
+    "name_uk": "Душевний саксофон"
+  },
+  {
+    "id": 586,
+    "name": "Viola D'Amore",
+    "name_max": 30,
+    "name_uk": "Віола д'аморе"
+  },
+  {
+    "id": 587,
+    "name": "Bullroarer",
+    "name_max": 30,
+    "name_uk": "Ревун"
+  },
+  {
+    "id": 588,
+    "name": "Wheel Key",
+    "name_max": 30,
+    "name_uk": "Ключ-колесо"
+  },
+  {
+    "id": 589,
+    "name": "Safe Key",
+    "name_max": 30,
+    "name_uk": "Ключ від сейфа"
+  },
+  {
+    "id": 590,
+    "name": "Horn of Fear",
+    "name_max": 30,
+    "name_uk": "Ріг страху"
+  },
+  {
+    "id": 591,
+    "name": "Thunder Stick",
+    "name_max": 30,
+    "name_uk": "Громова палиця"
+  },
+  {
+    "id": 592,
+    "name": "Wand of Static",
+    "name_max": 30,
+    "name_uk": "Жезл статики"
+  },
+  {
+    "id": 593,
+    "name": "Amulet of Static",
+    "name_max": 30,
+    "name_uk": "Амулет статики"
+  },
+  {
+    "id": 594,
+    "name": "Crude Iron Key",
+    "name_max": 30,
+    "name_uk": "Грубий залізний ключ"
+  },
+  {
+    "id": 595,
+    "name": "Black Box",
+    "name_max": 30,
+    "name_uk": "Чорна скринька"
+  },
+  {
+    "id": 596,
+    "name": "Spiked Boots",
+    "name_max": 30,
+    "name_uk": "Шиповані чоботи"
+  },
+  {
+    "id": 597,
+    "name": "Potion of Bless",
+    "name_max": 30,
+    "name_uk": "Зілля благословення"
+  },
+  {
+    "id": 598,
+    "name": "Potion of Guardian Angel",
+    "name_max": 30,
+    "name_uk": "Зілля ангела-охоронця"
+  },
+  {
+    "id": 599,
+    "name": "Omnigun Mk 1",
+    "name_max": 30,
+    "name_uk": "Омнігармата Mk 1"
+  },
+  {
+    "id": 600,
+    "name": "Omnigun Mk 2",
+    "name_max": 30,
+    "name_uk": "Омнігармата Mk 2"
+  },
+  {
+    "id": 601,
+    "name": "Omnigun Mk 3",
+    "name_max": 30,
+    "name_uk": "Омнігармата Mk 3"
+  },
+  {
+    "id": 602,
+    "name": "Omnigun Mk 4",
+    "name_max": 30,
+    "name_uk": "Омнігармата Mk 4"
+  },
+  {
+    "id": 603,
+    "name": "Omnigun Mk 5",
+    "name_max": 30,
+    "name_uk": "Омнігармата Mk 5"
+  },
+  {
+    "id": 604,
+    "name": "Omnigun Mk 6",
+    "name_max": 30,
+    "name_uk": "Омнігармата Mk 6"
+  },
+  {
+    "id": 605,
+    "name": "Omnigun Mk 7",
+    "name_max": 30,
+    "name_uk": "Омнігармата Mk 7"
+  },
+  {
+    "id": 606,
+    "name": "Omnigun Mk 8",
+    "name_max": 30,
+    "name_uk": "Омнігармата Mk 8"
+  },
+  {
+    "id": 607,
+    "name": "Omnigun Mk 9",
+    "name_max": 30,
+    "name_uk": "Омнігармата Mk 9"
+  },
+  {
+    "id": 608,
+    "name": "Omnigun Mk 10",
+    "name_max": 30,
+    "name_uk": "Омнігармата Mk 10"
+  },
+  {
+    "id": 609,
+    "name": "Omnigun Mk 11",
+    "name_max": 30,
+    "name_uk": "Омнігармата Mk 11"
+  },
+  {
+    "id": 610,
+    "name": "Omnigun Mk 12",
+    "name_max": 30,
+    "name_uk": "Омнігармата Mk 12"
+  },
+  {
+    "id": 611,
+    "name": "Sanctum Key",
+    "name_max": 30,
+    "name_uk": "Ключ від святилища"
+  },
+  {
+    "id": 612,
+    "name": "Astral Dominae (fake)",
+    "name_max": 30,
+    "name_uk": "Астрал Доміне (підробка)"
+  },
+  {
+    "id": 613,
+    "name": "Screg's Key",
+    "name_max": 30,
+    "name_uk": "Ключ Скрега"
+  },
+  {
+    "id": 614,
+    "name": "Solar Powerpaks",
+    "name_max": 30,
+    "name_uk": "Сонячні енергоблоки"
+  },
+  {
+    "id": 615,
+    "name": "IUF Level 1 Security Pass",
+    "name_max": 30,
+    "name_uk": "Перепустка І.У.Ф. рівня 1"
+  },
+  {
+    "id": 616,
+    "name": "IUF Level 2 Security Pass",
+    "name_max": 30,
+    "name_uk": "Перепустка І.У.Ф. рівня 2"
+  },
+  {
+    "id": 617,
+    "name": "IUF Level 3 Security Pass",
+    "name_max": 30,
+    "name_uk": "Перепустка І.У.Ф. рівня 3"
+  },
+  {
+    "id": 618,
+    "name": "IUF Level 4 Security Pass",
+    "name_max": 30,
+    "name_uk": "Перепустка І.У.Ф. рівня 4"
+  },
+  {
+    "id": 619,
+    "name": "IUF Level 5 Security Pass",
+    "name_max": 30,
+    "name_uk": "Перепустка І.У.Ф. рівня 5"
+  },
+  {
+    "id": 620,
+    "name": "IUF Level 6 Security Pass",
+    "name_max": 30,
+    "name_uk": "Перепустка І.У.Ф. рівня 6"
+  },
+  {
+    "id": 621,
+    "name": "IUF Top Security Pass",
+    "name_max": 30,
+    "name_uk": "Вища перепустка І.У.Ф."
+  },
+  {
+    "id": 622,
+    "name": "IUF Top Security Pass (fake)",
+    "name_max": 30,
+    "name_uk": "Вища перепустка ІУФ (підробка)"
+  },
+  {
+    "id": 623,
+    "name": "T'Rang Arm",
+    "name_max": 30,
+    "name_uk": "Рука Т'Ранга"
+  },
+  {
+    "id": 624,
+    "name": "Armory Key",
+    "name_max": 30,
+    "name_uk": "Ключ від зброярні"
+  },
+  {
+    "id": 625,
+    "name": "Rockets",
+    "name_max": 30,
+    "name_uk": "Ракети"
+  },
+  {
+    "id": 626,
+    "name": "Rocket Launcher",
+    "name_max": 30,
+    "name_uk": "Ракетомет"
+  },
+  {
+    "id": 627,
+    "name": "Z'Ant Alliance",
+    "name_max": 30,
+    "name_uk": "Союз із З'Антом"
+  },
+  {
+    "id": 628,
+    "name": "Yamir Alliance",
+    "name_max": 30,
+    "name_uk": "Союз із Яміром"
+  },
+  {
+    "id": 629,
+    "name": "Z'Ant Reciprocal Alliance",
+    "name_max": 30,
+    "name_uk": "Взаємний союз із З'Антом"
+  },
+  {
+    "id": 630,
+    "name": "Mook Alliance Offer",
+    "name_max": 30,
+    "name_uk": "Пропозиція союзу з Муками"
+  },
+  {
+    "id": 631,
+    "name": "Mook Alliance Acceptance",
+    "name_max": 30,
+    "name_uk": "Згода на союз із Муками"
+  },
+  {
+    "id": 632,
+    "name": "Pulse Pick",
+    "name_max": 30,
+    "name_uk": "Імпульсна відмичка"
+  },
+  {
+    "id": 633,
+    "name": "T'Rang Tracking Device",
+    "name_max": 30,
+    "name_uk": "Пристрій стеження Т'Ранг"
+  },
+  {
+    "id": 634,
+    "name": "IUF Identity Tags",
+    "name_max": 30,
+    "name_uk": "Особисті жетони І.У.Ф."
+  },
+  {
+    "id": 635,
+    "name": "Marten ID Tag",
+    "name_max": 30,
+    "name_uk": "Особистий жетон Мартена"
+  },
+  {
+    "id": 636,
+    "name": "Diamond",
+    "name_max": 30,
+    "name_uk": "Діамант"
+  },
+  {
+    "id": 637,
+    "name": "Rattus Note",
+    "name_max": 30,
+    "name_uk": "Записка Раттуса"
+  },
+  {
+    "id": 638,
+    "name": "Venom Crab Shell",
+    "name_max": 30,
+    "name_uk": "Панцир отруйного краба"
+  },
+  {
+    "id": 639,
+    "name": "Spider Silk",
+    "name_max": 30,
+    "name_uk": "Павуковий шовк"
+  },
+  {
+    "id": 640,
+    "name": "Steelhide Skin",
+    "name_max": 30,
+    "name_uk": "Шкура сталешкіра"
+  },
+  {
+    "id": 641,
+    "name": "Venom Sac",
+    "name_max": 30,
+    "name_uk": "Отруйний мішечок"
+  },
+  {
+    "id": 642,
+    "name": "Iron Weed Thorns",
+    "name_max": 30,
+    "name_uk": "Колючки залізного бур'яну"
+  },
+  {
+    "id": 643,
+    "name": "Wasp Wings",
+    "name_max": 30,
+    "name_uk": "Крила оси"
+  },
+  {
+    "id": 644,
+    "name": "Plumed Serpent Feather",
+    "name_max": 30,
+    "name_uk": "Перо пернатого змія"
+  },
+  {
+    "id": 645,
+    "name": "Piercer Modai Claw",
+    "name_max": 30,
+    "name_uk": "Кіготь модая-пробивача"
+  },
+  {
+    "id": 646,
+    "name": "Cleaver",
+    "name_max": 30,
+    "name_uk": "Сікач"
+  },
+  {
+    "id": 647,
+    "name": "Spirit Staff",
+    "name_max": 30,
+    "name_uk": "Посох духів"
+  },
+  {
+    "id": 648,
+    "name": "Ebon Gem",
+    "name_max": 30,
+    "name_uk": "Ебеновий самоцвіт"
+  },
+  {
+    "id": 649,
+    "name": "Mummy Dust",
+    "name_max": 30,
+    "name_uk": "Пил мумії"
+  },
+  {
+    "id": 650,
+    "name": "Zynaryx Plate",
+    "name_max": 30,
+    "name_uk": "Зинариксова кіраса"
+  },
+  {
+    "id": 651,
+    "name": "Steelhide Breastplate",
+    "name_max": 30,
+    "name_uk": "Сталешкірий нагрудник"
+  },
+  {
+    "id": 652,
+    "name": "Featherweight Armor",
+    "name_max": 30,
+    "name_uk": "Невагома броня"
+  },
+  {
+    "id": 653,
+    "name": "Beastslayer",
+    "name_max": 30,
+    "name_uk": "Звіробій"
+  },
+  {
+    "id": 654,
+    "name": "Ebon Staff",
+    "name_max": 30,
+    "name_uk": "Ебеновий посох"
+  },
+  {
+    "id": 655,
+    "name": "Giant Picus Egg",
+    "name_max": 30,
+    "name_uk": "Яйце гігантського пікуса"
+  },
+  {
+    "id": 656,
+    "name": "Umpani Flag",
+    "name_max": 30,
+    "name_uk": "Прапор Умпані"
+  },
+  {
+    "id": 657,
+    "name": "Stone Idol",
+    "name_max": 30,
+    "name_uk": "Кам'яний ідол"
+  },
+  {
+    "id": 658,
+    "name": "Head of Raven Rapax",
+    "name_max": 30,
+    "name_uk": "Голова рапакса Ворона"
+  },
+  {
+    "id": 659,
+    "name": "Rousing Drums",
+    "name_max": 30,
+    "name_uk": "Барабани бадьорості"
+  },
+  {
+    "id": 660,
+    "name": "Bloodlust",
+    "name_max": 30,
+    "name_uk": "Жага крові"
+  },
+  {
+    "id": 661,
+    "name": "Necklace of Endurance",
+    "name_max": 30,
+    "name_uk": "Намисто витривалості"
+  },
+  {
+    "id": 662,
+    "name": "Djinn Eye",
+    "name_max": 30,
+    "name_uk": "Око джина"
+  },
+  {
+    "id": 663,
+    "name": "Stun Mace",
+    "name_max": 30,
+    "name_uk": "Оглушлива булава"
+  },
+  {
+    "id": 664,
+    "name": "Mesh Leggings",
+    "name_max": 30,
+    "name_uk": "Сітчасті поножі"
+  },
+  {
+    "id": 665,
+    "name": "Disruptor Mace",
+    "name_max": 30,
+    "name_uk": "Булава-дезінтегратор"
+  },
+  {
+    "id": 666,
+    "name": "Diamond Epee",
+    "name_max": 30,
+    "name_uk": "Діамантова шпага"
+  },
+  {
+    "id": 667,
+    "name": "Oilskin Cloak",
+    "name_max": 30,
+    "name_uk": "Промаслений плащ"
+  },
+  {
+    "id": 668,
+    "name": "Ring of Protection",
+    "name_max": 30,
+    "name_uk": "Перстень захисту"
+  },
+  {
+    "id": 669,
+    "name": "Ale",
+    "name_max": 30,
+    "name_uk": "Ель"
+  },
+  {
+    "id": 670,
+    "name": "Giant Frog's Leg",
+    "name_max": 30,
+    "name_uk": "Лапка гігантської жаби"
+  },
+  {
+    "id": 671,
+    "name": "NAS-81",
+    "name_max": 30,
+    "name_uk": "NAS-81"
+  },
+  {
+    "id": 672,
+    "name": "T'Rang-Mook Letter",
+    "name_max": 30,
+    "name_uk": "Лист Т'Ранг-Муків"
+  },
+  {
+    "id": 673,
+    "name": "Hatchet",
+    "name_max": 30,
+    "name_uk": "Топірець"
+  },
+  {
+    "id": 674,
+    "name": "Plague Axe",
+    "name_max": 30,
+    "name_uk": "Чумна сокира"
+  },
+  {
+    "id": 675,
+    "name": "The Ripper",
+    "name_max": 30,
+    "name_uk": "Різник"
+  },
+  {
+    "id": 676,
+    "name": "Doublestrike Dagger",
+    "name_max": 30,
+    "name_uk": "Кинджал подвійного удару"
+  },
+  {
+    "id": 677,
+    "name": "Hand Axe",
+    "name_max": 30,
+    "name_uk": "Ручна сокира"
+  },
+  {
+    "id": 678,
+    "name": "Woodsman's Axe",
+    "name_max": 30,
+    "name_uk": "Сокира дроворуба"
+  },
+  {
+    "id": 679,
+    "name": "Dragonhide Cloak",
+    "name_max": 30,
+    "name_uk": "Плащ зі шкіри дракона"
+  },
+  {
+    "id": 680,
+    "name": "Doubleshot Crossbow",
+    "name_max": 30,
+    "name_uk": "Двозарядний арбалет"
+  },
+  {
+    "id": 681,
+    "name": "Shillelah",
+    "name_max": 30,
+    "name_uk": "Шилейла"
+  },
+  {
+    "id": 682,
+    "name": "Duct Tape",
+    "name_max": 30,
+    "name_uk": "Армований скотч"
+  },
+  {
+    "id": 683,
+    "name": "Lightning Rod",
+    "name_max": 30,
+    "name_uk": "Громовідвід"
+  },
+  {
+    "id": 684,
+    "name": "Jack in the Box",
+    "name_max": 30,
+    "name_uk": "Чортик з табакерки"
+  },
+  {
+    "id": 685,
+    "name": "Searchlight",
+    "name_max": 30,
+    "name_uk": "Прожектор"
+  },
+  {
+    "id": 686,
+    "name": "Holograph Projector",
+    "name_max": 30,
+    "name_uk": "Голографічний проєктор"
+  },
+  {
+    "id": 687,
+    "name": "Noisemaker",
+    "name_max": 30,
+    "name_uk": "Шумогенератор"
+  },
+  {
+    "id": 688,
+    "name": "Watchdog Alarm",
+    "name_max": 30,
+    "name_uk": "Сторожова сигналізація"
+  },
+  {
+    "id": 689,
+    "name": "Lava Lamp",
+    "name_max": 30,
+    "name_uk": "Лавова лампа"
+  },
+  {
+    "id": 690,
+    "name": "Forcefield Generator",
+    "name_max": 30,
+    "name_uk": "Генератор силового поля"
+  },
+  {
+    "id": 691,
+    "name": "X-Ray Scanner",
+    "name_max": 30,
+    "name_uk": "Рентген-сканер"
+  },
+  {
+    "id": 692,
+    "name": "Invigorator Belt",
+    "name_max": 30,
+    "name_uk": "Пояс бадьорості"
+  },
+  {
+    "id": 693,
+    "name": "Magic Mirror",
+    "name_max": 30,
+    "name_uk": "Чарівне дзеркало"
+  },
+  {
+    "id": 694,
+    "name": "VapoRizer",
+    "name_max": 30,
+    "name_uk": "Випаровувач"
+  },
+  {
+    "id": 695,
+    "name": "Demon in the Box",
+    "name_max": 30,
+    "name_uk": "Демон у табакерці"
+  },
+  {
+    "id": 696,
+    "name": "Regenerating Stone",
+    "name_max": 30,
+    "name_uk": "Камінь регенерації"
+  },
+  {
+    "id": 697,
+    "name": "Microwave Ray",
+    "name_max": 30,
+    "name_uk": "Мікрохвильовий промінь"
+  },
+  {
+    "id": 698,
+    "name": "Strobe Light",
+    "name_max": 30,
+    "name_uk": "Стробоскоп"
+  },
+  {
+    "id": 699,
+    "name": "Electroshocker",
+    "name_max": 30,
+    "name_uk": "Електрошокер"
+  },
+  {
+    "id": 700,
+    "name": "Water Cannon",
+    "name_max": 30,
+    "name_uk": "Водомет"
+  },
+  {
+    "id": 701,
+    "name": "NegatAir",
+    "name_max": 30,
+    "name_uk": "Знеповітрювач"
+  },
+  {
+    "id": 702,
+    "name": "Jackhammer",
+    "name_max": 30,
+    "name_uk": "Відбійний молоток"
+  },
+  {
+    "id": 703,
+    "name": "Hinged Box",
+    "name_max": 30,
+    "name_uk": "Скринька на завісах"
+  },
+  {
+    "id": 704,
+    "name": "Doll",
+    "name_max": 30,
+    "name_uk": "Лялька"
+  },
+  {
+    "id": 705,
+    "name": "Magnifying Glass",
+    "name_max": 30,
+    "name_uk": "Збільшувальне скло"
+  },
+  {
+    "id": 706,
+    "name": "Large Prism",
+    "name_max": 30,
+    "name_uk": "Велика призма"
+  },
+  {
+    "id": 707,
+    "name": "Laser Pointer",
+    "name_max": 30,
+    "name_uk": "Лазерна указка"
+  },
+  {
+    "id": 708,
+    "name": "Gunpowder",
+    "name_max": 30,
+    "name_uk": "Порох"
+  },
+  {
+    "id": 709,
+    "name": "Port-O-Potty",
+    "name_max": 30,
+    "name_uk": "Переносний горщик"
+  },
+  {
+    "id": 710,
+    "name": "Electric Eye",
+    "name_max": 30,
+    "name_uk": "Електричне око"
+  },
+  {
+    "id": 711,
+    "name": "Loudspeaker",
+    "name_max": 30,
+    "name_uk": "Гучномовець"
+  },
+  {
+    "id": 712,
+    "name": "Glowing Goo",
+    "name_max": 30,
+    "name_uk": "Світний слиз"
+  },
+  {
+    "id": 713,
+    "name": "Orange Goo",
+    "name_max": 30,
+    "name_uk": "Помаранчевий слиз"
+  },
+  {
+    "id": 714,
+    "name": "Voltage Amplifier",
+    "name_max": 30,
+    "name_uk": "Підсилювач напруги"
+  },
+  {
+    "id": 715,
+    "name": "Giant Magnet",
+    "name_max": 30,
+    "name_uk": "Гігантський магніт"
+  },
+  {
+    "id": 716,
+    "name": "Porthole",
+    "name_max": 30,
+    "name_uk": "Ілюмінатор"
+  },
+  {
+    "id": 717,
+    "name": "Pot with Hinge",
+    "name_max": 30,
+    "name_uk": "Горщик на завісах"
+  },
+  {
+    "id": 718,
+    "name": "X-ray Chip",
+    "name_max": 30,
+    "name_uk": "Рентген-чип"
+  },
+  {
+    "id": 719,
+    "name": "Scanner",
+    "name_max": 30,
+    "name_uk": "Сканер"
+  },
+  {
+    "id": 720,
+    "name": "Empty Bottle",
+    "name_max": 30,
+    "name_uk": "Порожня пляшка"
+  },
+  {
+    "id": 721,
+    "name": "Electrodes",
+    "name_max": 30,
+    "name_uk": "Електроди"
+  },
+  {
+    "id": 722,
+    "name": "Magic Polish",
+    "name_max": 30,
+    "name_uk": "Чарівна поліроль"
+  },
+  {
+    "id": 723,
+    "name": "Shiny Chrome Plate",
+    "name_max": 30,
+    "name_uk": "Блискуча хромована пластина"
+  },
+  {
+    "id": 724,
+    "name": "Demon Doll",
+    "name_max": 30,
+    "name_uk": "Лялька демона"
+  },
+  {
+    "id": 725,
+    "name": "Lazurite Stone",
+    "name_max": 30,
+    "name_uk": "Лазуритовий камінь"
+  },
+  {
+    "id": 726,
+    "name": "Ale",
+    "name_max": 30,
+    "name_uk": "Ель"
+  },
+  {
+    "id": 727,
+    "name": "Microwave Chip",
+    "name_max": 30,
+    "name_uk": "Мікрохвильовий чип"
+  },
+  {
+    "id": 728,
+    "name": "Broken Blaster",
+    "name_max": 30,
+    "name_uk": "Зламаний бластер"
+  },
+  {
+    "id": 729,
+    "name": "Electric Lamp",
+    "name_max": 30,
+    "name_uk": "Електрична лампа"
+  },
+  {
+    "id": 730,
+    "name": "Oscillator",
+    "name_max": 30,
+    "name_uk": "Осцилятор"
+  },
+  {
+    "id": 731,
+    "name": "High Voltage Transformer",
+    "name_max": 30,
+    "name_uk": "Високовольтний трансформатор"
+  },
+  {
+    "id": 732,
+    "name": "Hose",
+    "name_max": 30,
+    "name_uk": "Шланг"
+  },
+  {
+    "id": 733,
+    "name": "Bellows",
+    "name_max": 30,
+    "name_uk": "Міхи"
+  },
+  {
+    "id": 734,
+    "name": "Vacuum Pump",
+    "name_max": 30,
+    "name_uk": "Вакуумний насос"
+  },
+  {
+    "id": 735,
+    "name": "Long Metal Tube",
+    "name_max": 30,
+    "name_uk": "Довга металева трубка"
+  },
+  {
+    "id": 736,
+    "name": "Chisel",
+    "name_max": 30,
+    "name_uk": "Зубило"
+  },
+  {
+    "id": 737,
+    "name": "Pendulum",
+    "name_max": 30,
+    "name_uk": "Маятник"
+  },
+  {
+    "id": 738,
+    "name": "PTorch",
+    "name_max": 30,
+    "name_uk": "П-факел"
+  },
+  {
+    "id": 739,
+    "name": "Tripleshot Crossbow",
+    "name_max": 30,
+    "name_uk": "Тризарядний арбалет"
+  },
+  {
+    "id": 740,
+    "name": "Metal Belt",
+    "name_max": 30,
+    "name_uk": "Металевий пояс"
+  },
+  {
+    "id": 741,
+    "name": "Ale",
+    "name_max": 30,
+    "name_uk": "Ель"
+  },
+  {
+    "id": 742,
+    "name": "Ale",
+    "name_max": 30,
+    "name_uk": "Ель"
+  },
+  {
+    "id": 743,
+    "name": "Doubleman Draught",
+    "name_max": 30,
+    "name_uk": "Настій двійника"
+  },
+  {
+    "id": 744,
+    "name": "Tincture of Shadows",
+    "name_max": 30,
+    "name_uk": "Настоянка тіней"
+  },
+  {
+    "id": 745,
+    "name": "Red and Yellow Wires",
+    "name_max": 30,
+    "name_uk": "Червоні та жовті дроти"
+  },
+  {
+    "id": 746,
+    "name": "Eau D'Rapax Perfume",
+    "name_max": 30,
+    "name_uk": "Парфуми О д'Рапакс"
+  },
+  {
+    "id": 747,
+    "name": "Blue Flower",
+    "name_max": 30,
+    "name_uk": "Синя квітка"
+  },
+  {
+    "id": 748,
+    "name": "Stinger",
+    "name_max": 30,
+    "name_uk": "Жало"
+  },
+  {
+    "id": 749,
+    "name": "Stinger",
+    "name_max": 30,
+    "name_uk": "Жало"
+  },
+  {
+    "id": 750,
+    "name": "Paper reading \"7--\"",
+    "name_max": 30,
+    "name_uk": "Папірець із написом \"7--\""
+  },
+  {
+    "id": 751,
+    "name": "Paper reading \"-4-\"",
+    "name_max": 30,
+    "name_uk": "Папірець із написом \"-4-\""
+  },
+  {
+    "id": 752,
+    "name": "Paper reading \"--0\"",
+    "name_max": 30,
+    "name_uk": "Папірець із написом \"--0\""
+  },
+  {
+    "id": 753,
+    "name": "Mindblast Rod",
+    "name_max": 30,
+    "name_uk": "Жезл вибуху розуму"
+  },
+  {
+    "id": 754,
+    "name": "Brilliant Helm",
+    "name_max": 30,
+    "name_uk": "Сяючий шолом"
+  },
+  {
+    "id": 755,
+    "name": "Blarneystone Amulet",
+    "name_max": 30,
+    "name_uk": "Амулет каменя Бларні"
+  },
+  {
+    "id": 756,
+    "name": "Zoo Shed Key",
+    "name_max": 30,
+    "name_uk": "Ключ від сараю звіринця"
+  },
+  {
+    "id": 757,
+    "name": "Pickled Trynnie",
+    "name_max": 30,
+    "name_uk": "Маринований трінні"
+  },
+  {
+    "id": 758,
+    "name": "Rapax Mageblade",
+    "name_max": 30,
+    "name_uk": "Клинок мага рапаксів"
+  },
+  {
+    "id": 759,
+    "name": "Doll's Armor (L)",
+    "name_max": 30,
+    "name_uk": "Броня ляльки (L)"
+  },
+  {
+    "id": 760,
+    "name": "Doll's Gloves",
+    "name_max": 30,
+    "name_uk": "Рукавиці ляльки"
+  },
+  {
+    "id": 761,
+    "name": "King's Cave Key",
+    "name_max": 30,
+    "name_uk": "Ключ від печери короля"
+  },
+  {
+    "id": 762,
+    "name": "Doom Darts",
+    "name_max": 30,
+    "name_uk": "Дротики фатуму"
+  },
+  {
+    "id": 763,
+    "name": "Boomerang Shuriken",
+    "name_max": 30,
+    "name_uk": "Сюрикен-бумеранг"
+  },
+  {
+    "id": 764,
+    "name": "Throwing Stiletto",
+    "name_max": 30,
+    "name_uk": "Метальний стилет"
+  },
+  {
+    "id": 765,
+    "name": "Bundle of Fear Bolts",
+    "name_max": 30,
+    "name_uk": "В'язка болтів жаху"
+  },
+  {
+    "id": 766,
+    "name": "Bundle of Precision Arrows",
+    "name_max": 30,
+    "name_uk": "В'язка влучних стріл"
+  },
+  {
+    "id": 767,
+    "name": "Doubleshot Sling",
+    "name_max": 30,
+    "name_uk": "Двострільна праща"
+  },
+  {
+    "id": 768,
+    "name": "Flail",
+    "name_max": 30,
+    "name_uk": "Бойовий ціп"
+  },
+  {
+    "id": 769,
+    "name": "Short Sword",
+    "name_max": 30,
+    "name_uk": "Короткий меч"
+  },
+  {
+    "id": 770,
+    "name": "Flame Staff",
+    "name_max": 30,
+    "name_uk": "Посох полум'я"
+  },
+  {
+    "id": 771,
+    "name": "Strong Bow",
+    "name_max": 30,
+    "name_uk": "Тугий лук"
+  },
+  {
+    "id": 772,
+    "name": "The Mauler",
+    "name_max": 30,
+    "name_uk": "Нищівник"
+  },
+  {
+    "id": 773,
+    "name": "Ariel's Slippers",
+    "name_max": 30,
+    "name_uk": "Черевички Аріель"
+  },
+  {
+    "id": 774,
+    "name": "Mercucio's Blade",
+    "name_max": 30,
+    "name_uk": "Клинок Меркуціо"
+  },
+  {
+    "id": 775,
+    "name": "Puck's Cap",
+    "name_max": 30,
+    "name_uk": "Ковпак Пака"
+  },
+  {
+    "id": 776,
+    "name": "Prospero's Cloak",
+    "name_max": 30,
+    "name_uk": "Плащ Просперо"
+  },
+  {
+    "id": 777,
+    "name": "Ring of Beasts",
+    "name_max": 30,
+    "name_uk": "Перстень звірів"
+  },
+  {
+    "id": 778,
+    "name": "Giant's Sword",
+    "name_max": 30,
+    "name_uk": "Меч велетня"
+  },
+  {
+    "id": 779,
+    "name": "Trynnie Breastplate",
+    "name_max": 30,
+    "name_uk": "Нагрудник трінні"
+  },
+  {
+    "id": 780,
+    "name": "Serpent's Tooth",
+    "name_max": 30,
+    "name_uk": "Зуб змія"
+  },
+  {
+    "id": 781,
+    "name": "Fey Ring",
+    "name_max": 30,
+    "name_uk": "Перстень фей"
+  },
+  {
+    "id": 782,
+    "name": "Geomancer's Ring",
+    "name_max": 30,
+    "name_uk": "Перстень геоманта"
+  },
+  {
+    "id": 783,
+    "name": "Aeromancer's Ring",
+    "name_max": 30,
+    "name_uk": "Перстень аероманта"
+  },
+  {
+    "id": 784,
+    "name": "Pyromancer's Ring",
+    "name_max": 30,
+    "name_uk": "Перстень піроманта"
+  },
+  {
+    "id": 785,
+    "name": "Hydromancer's Ring",
+    "name_max": 30,
+    "name_uk": "Перстень гідроманта"
+  },
+  {
+    "id": 786,
+    "name": "Enchanted Katana",
+    "name_max": 30,
+    "name_uk": "Зачарована катана"
+  },
+  {
+    "id": 787,
+    "name": "Gold Nuggets",
+    "name_max": 30,
+    "name_uk": "Золоті самородки"
+  },
+  {
+    "id": 788,
+    "name": "Ring of Regeneration",
+    "name_max": 30,
+    "name_uk": "Перстень регенерації"
+  },
+  {
+    "id": 789,
+    "name": "Rainbow Shield",
+    "name_max": 30,
+    "name_uk": "Веселковий щит"
+  },
+  {
+    "id": 790,
+    "name": "Lithe Buckler",
+    "name_max": 30,
+    "name_uk": "Гнучкий баклер"
+  },
+  {
+    "id": 791,
+    "name": "Shield of Sacrifice",
+    "name_max": 30,
+    "name_uk": "Щит пожертви"
+  },
+  {
+    "id": 792,
+    "name": "Philosopher's Shield",
+    "name_max": 30,
+    "name_uk": "Щит філософа"
+  },
+  {
+    "id": 793,
+    "name": "Thieves Buckler",
+    "name_max": 30,
+    "name_uk": "Злодійський баклер"
+  },
+  {
+    "id": 794,
+    "name": "Greenwood Bow",
+    "name_max": 30,
+    "name_uk": "Лук Зеленолісся"
+  },
+  {
+    "id": 795,
+    "name": "Enchanted Longsword",
+    "name_max": 30,
+    "name_uk": "Зачарований довгий меч"
+  },
+  {
+    "id": 796,
+    "name": "Enchanted Mace",
+    "name_max": 30,
+    "name_uk": "Зачарована булава"
+  },
+  {
+    "id": 797,
+    "name": "Gleaming Sword",
+    "name_max": 30,
+    "name_uk": "Сяючий меч"
+  },
+  {
+    "id": 798,
+    "name": "Cutlass of the Damned",
+    "name_max": 30,
+    "name_uk": "Шабля проклятих"
+  },
+  {
+    "id": 799,
+    "name": "Granite Shield",
+    "name_max": 30,
+    "name_uk": "Гранітний щит"
+  },
+  {
+    "id": 800,
+    "name": "Brimstone Shield",
+    "name_max": 30,
+    "name_uk": "Сірчаний щит"
+  },
+  {
+    "id": 801,
+    "name": "Aqua Shield",
+    "name_max": 30,
+    "name_uk": "Водяний щит"
+  },
+  {
+    "id": 802,
+    "name": "Shield of Winds",
+    "name_max": 30,
+    "name_uk": "Щит вітрів"
+  },
+  {
+    "id": 803,
+    "name": "Spiked Spear",
+    "name_max": 30,
+    "name_uk": "Шипастий спис"
+  },
+  {
+    "id": 804,
+    "name": "Crab Cakes",
+    "name_max": 30,
+    "name_uk": "Крабові котлети"
+  },
+  {
+    "id": 805,
+    "name": "Cloak of Many Colors",
+    "name_max": 30,
+    "name_uk": "Плащ багатьох барв"
+  },
+  {
+    "id": 806,
+    "name": "Golden Breastplate",
+    "name_max": 30,
+    "name_uk": "Золотий нагрудник"
+  },
+  {
+    "id": 807,
+    "name": "Winged Boots",
+    "name_max": 30,
+    "name_uk": "Крилаті чоботи"
+  },
+  {
+    "id": 808,
+    "name": "Snakeskin Boots",
+    "name_max": 30,
+    "name_uk": "Чоботи зі зміїної шкіри"
+  },
+  {
+    "id": 809,
+    "name": "Infinity Helm",
+    "name_max": 30,
+    "name_uk": "Шолом нескінченності"
+  },
+  {
+    "id": 810,
+    "name": "Platinum Greaves",
+    "name_max": 30,
+    "name_uk": "Платинові наголінники"
+  },
+  {
+    "id": 811,
+    "name": "Robes of Rejuvenation",
+    "name_max": 30,
+    "name_uk": "Шати омолодження"
+  },
+  {
+    "id": 812,
+    "name": "Ring of Power",
+    "name_max": 30,
+    "name_uk": "Перстень могутності"
+  },
+  {
+    "id": 813,
+    "name": "Stockade Key",
+    "name_max": 30,
+    "name_uk": "Ключ від гауптвахти"
+  },
+  {
+    "id": 814,
+    "name": "Eagle Eye Bow",
+    "name_max": 30,
+    "name_uk": "Лук орлиного ока"
+  },
+  {
+    "id": 815,
+    "name": "Dread Spear",
+    "name_max": 30,
+    "name_uk": "Моторошний спис"
+  },
+  {
+    "id": 816,
+    "name": "Caliban's Cuirass",
+    "name_max": 30,
+    "name_uk": "Кіраса Калібана"
+  },
+  {
+    "id": 817,
+    "name": "Oberon's Greaves",
+    "name_max": 30,
+    "name_uk": "Наголінники Оберона"
+  },
+  {
+    "id": 818,
+    "name": "Amulet of Nebdar",
+    "name_max": 30,
+    "name_uk": "Амулет Небдара"
+  }
+]

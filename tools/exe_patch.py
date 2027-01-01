@@ -12,6 +12,7 @@ What it patches:
      previously empty slots 154..234.
 2. Optional: translates the small set of hardcoded player-visible strings in .data
    (respecting exact in-place buffer length limits, null-padded!).
+3. Ukrainian typing in conversations, see exe_input.py.
 
 Always creates Wiz8.exe.orig backup on first run and patches deterministically
 from Wiz8.exe.orig so repeated runs are 100% idempotent and reversible.
@@ -24,6 +25,7 @@ import struct
 from typing import Dict, List, Tuple
 
 from encoding import UK_GLYPH_ENTRIES, UK_SLOT_START, encode_game_u16
+from exe_input import patch_input
 
 # Expected SHA-256 of stock Steam Wiz8.exe (we verify before patching!)
 EXPECTED_SLOTS_COUNT = 251  # 251 mov [eax], imm16 instructions + 1 mov [eax+2], 0x00A1 = 252 slots
@@ -151,10 +153,13 @@ def patch_wiz8_exe(game_dir: str, exe_string_translations: Dict[str, str] = None
             buf[off:off+max_wchars*2] = new_raw
             patched_strs += 1
 
+    # 4. Ukrainian typing in conversations
+    input_bytes = patch_input(buf)
+
     if not dry_run:
         with open(exe_path, 'wb') as f:
             f.write(buf)
-        print(f"[exe_patch] Patched {exe_path}: {len(UK_GLYPH_ENTRIES)} Cyrillic/UK glyph slots + {patched_strs} strings")
+        print(f"[exe_patch] Patched {exe_path}: {len(UK_GLYPH_ENTRIES)} Cyrillic/UK glyph slots + {patched_strs} strings + {input_bytes} bytes of keyboard code")
     else:
         print(f"[exe_patch] Dry run OK: {len(UK_GLYPH_ENTRIES)} slots + {patched_strs} strings")
     return hashlib.sha256(buf).hexdigest()

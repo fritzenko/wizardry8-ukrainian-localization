@@ -22,8 +22,10 @@ from encoding import encode_game_u16, encode_game_cp1251_bytes, normalize_uk_tex
 from slf import Wiz8Vfs, write_slf, SlfArchive
 from formats import (
     FIXED_DBS_SPECS,
+    NSF_BUTTON_OPCODE,
     NSF_DISPLAY_KW_OPCODES,
     NSF_MATCH_KW_OPCODES,
+    extract_npc_dbs_names,
     pack_msg_or_desc,
     pack_nsf,
     pack_stringdata,
@@ -34,6 +36,16 @@ from formats import (
     patch_npc_dbs,
 )
 from exe_patch import patch_wiz8_exe
+from topic_aliases import (
+    EXE_PLACES,
+    SD_COMPARE_ONLY,
+    SD_START_TOPICS,
+    SD_WHERE_IS,
+    add_topic_aliases,
+    add_typed_forms,
+    load_groups,
+    collect_topics,
+)
 
 FMT_SPEC_RE = re.compile(r'%(?:[-+0 #]*)?(?:\d+)?(?:\.\d+)?(?:l|h|hh|ll)?[diuoxXfFeEgGaAcspnS%]')
 
@@ -112,7 +124,7 @@ def build_patch(game_dir: str, apply_exe: bool = True, out_patch_name: str = 'PA
         new_sd = []
         applied = 0
         for idx, orig_s in enumerate(orig_sd):
-            if idx in tr_map:
+            if idx in tr_map and idx not in SD_COMPARE_ONLY:
                 item = tr_map[idx]
                 uk = item['uk']
                 en = item.get('en', orig_s.rstrip('\x00'))
@@ -232,6 +244,9 @@ def build_patch(game_dir: str, apply_exe: bool = True, out_patch_name: str = 'PA
         pages_applied = 0
         sentinels_preserved = 0
         kw_applied = 0
+        aliases_added = 0
+        script_topics = []  # (English, Ukrainian) names shown by opcodes 25-28
+        built_scripts = {}  # rel_key -> (hdr14, root_str, original records, new records, changed)
         for rel_key in nsf_keys:
             file_items = (nsf_tr or {}).get(rel_key, [])
             page_map = {(it['r'], it['p']): it for it in file_items if it.get('uk')}
@@ -266,8 +281,19 @@ def build_patch(game_dir: str, apply_exe: bool = True, out_patch_name: str = 'PA
                                 en_kw = astr.decode('latin1').strip().lower()
                                 if en_kw in kw_map:
                                     new_args[a_i] = (arg8, encode_game_cp1251_bytes(kw_map[en_kw]))
+                                    script_topics.append((astr.decode('latin1'), new_args[a_i][1].decode('latin1')))
                                     kw_applied += 1
                                     changed = True
+                    elif kw_map and op == NSF_BUTTON_OPCODE:
+                        # Replace each button label in place. The number of args is the number of buttons
+                        # and Wiz8.exe crashes on more than 3, so nothing may be appended here.
+                        for a_i, (arg8, astr) in enumerate(args):
+                            uk_label = kw_map.get(astr.decode('latin1').strip().lower()) if astr else None
+                            if uk_label:
+                                new_args[a_i] = (arg8, encode_game_cp1251_bytes(uk_label))
+                                changed = True
+                            else:
+                                warnings.append(f"[BUTTON NOT TRANSLATED] {rel_key}[{r_idx}]: {astr!r}")
                     elif kw_map and op in NSF_MATCH_KW_OPCODES:
                         # Keep original English triggers AND append Ukrainian triggers (exact case + UPPERCASE + lowercase)
                         # so clicking ANY translated keyword or typing either EN or UK ALWAYS matches!
@@ -290,10 +316,36 @@ def build_patch(game_dir: str, apply_exe: bool = True, out_patch_name: str = 'PA
                             changed = True
                     new_subs.append((sub18, new_args))
                 new_recs.append((rec12, new_pages, new_subs))
-            if changed:
+            built_scripts[rel_key] = (hdr14, root_str, recs, new_recs, changed)
+
+        # Every topic the player can click must reach the same answer as its English original
+        sd_en = parse_stringdata(vfs.read('STRINGS\\STRINGDATA.DAT'))
+        sd_uk = parse_stringdata(patch_files.get('STRINGS\\STRINGDATA.DAT') or vfs.read('STRINGS\\STRINGDATA.DAT'))
+        npc_en = extract_npc_dbs_names(vfs.read('DATABASES\\NPC.DBS'))
+        npc_uk = extract_npc_dbs_names(patch_files.get('DATABASES\\NPC.DBS') or vfs.read('DATABASES\\NPC.DBS'))
+        exe_tr = {it['en']: it['uk'] for it in load_json_if_exists(os.path.join(tr_dir, 'exe_strings.json')) or [] if it.get('uk')}
+        topics = collect_topics(
+            script_topics,
+            [(a['name'], b['name']) for a, b in zip(npc_en, npc_uk)],
+            [(en, encode_game_u16(exe_tr.get(en, en))) for en in EXE_PLACES],
+            [(sd_en[i], sd_uk[i]) for i in SD_START_TOPICS],
+        )
+        # Phrases the player can only type: small talk, other names of topics, riddles, passwords
+        typed_groups = load_groups(load_json_if_exists(os.path.join(tr_dir, 'npc_triggers.json')) or {})
+        typed_added = 0
+        where_en, where_uk = (sd[SD_WHERE_IS].rstrip('\x00') for sd in (sd_en, sd_uk))
+        for rel_key, (hdr14, root_str, recs, new_recs, changed) in built_scripts.items():
+            new_recs, added = add_topic_aliases(recs, new_recs, topics, where_en, where_uk, rel_key, warnings)
+            aliases_added += added
+            new_recs, typed = add_typed_forms(recs, new_recs, *typed_groups, rel_key)
+            typed_added += typed
+            if changed or added or typed:
                 patch_files[rel_key] = pack_nsf(hdr14, root_str, new_recs, encode_uk_pages=True)
         stats['nsf_dialogue_pages'] = pages_applied
         stats['nsf_display_keywords'] = kw_applied
+        stats['nsf_topics'] = len(topics)
+        stats['nsf_topic_aliases'] = aliases_added
+        stats['nsf_typed_phrases'] = typed_added
 
     # 9. OPTIONS/CREDITS.TXT (if translated)
     credits_tr_path = os.path.join(tr_dir, 'credits.txt')

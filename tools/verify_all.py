@@ -11,6 +11,10 @@ Tests:
   5. Every rendered codepoint exists in Wiz8.exe's patched TranslationTable AND within every font's glyph range!
   6. Format specifier parity check (%s, %d, etc.) across all 16,781 translated entries
   7. End-to-end visual render from the ACTUAL packed PATCH.002 + ACTUAL patched Wiz8.exe TranslationTable!
+  9. Conversations: every clickable topic and "Where is" question reaches the same answer as in English,
+     answer popups keep their button count, and typed commands stay recognizable
+  10. Typing: the keyboard code is in Wiz8.exe, every Ukrainian phrase from npc_triggers.json does what its
+     English original does, and every riddle and password has a Ukrainian answer
 """
 
 import ctypes
@@ -37,6 +41,10 @@ from formats import (
 )
 from sti_font import decode_sti_font
 from exe_patch import locate_translation_table_slots
+from exe_input import CAVE, CAVE_END, HOOKS, IMAGE_BASE, patch_input
+from topic_aliases import (
+    EXE_PLACES, SD_COMPARE_ONLY, SD_START_TOPICS, SD_WHERE_IS, check_script, check_typed, collect_topics, load_groups,
+)
 
 GAME_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 
@@ -234,13 +242,58 @@ def verify_all(patch_filename: str = 'PATCH.002'):
     canvas.save(qa_img)
     print(f"[PASS] 8. Saved end-to-end render QA proof directly from PATCH.002 + Wiz8.exe table: {qa_img}")
 
+    # 9. Conversations, compared with the original English scripts
+    vfs = Wiz8Vfs(GAME_DIR)
+    before = len(errors)
+    sd_en = parse_stringdata(vfs.read('STRINGS\\STRINGDATA.DAT'))
+    for i in SD_COMPARE_ONLY:
+        if sd[i] != sd_en[i]:
+            errors.append(f"[TYPED COMMAND] STRINGDATA[{i}] must stay {sd_en[i]!r}, the exe compares it by a fixed length")
+    # Place names as they really are in the patched exe (table of 0x68-byte records at 0x61B788)
+    places = [exe_patched[0x21B788 + i * 0x68:0x21B788 + (i + 1) * 0x68 - 4].decode('utf-16le').split('\0')[0]
+              for i in range(len(EXE_PLACES))]
+    scripts, script_topics = {}, []
+    for nk in (k for k in vfs.keys() if k.startswith('NPC SCRIPTS\\') and k.endswith('.NSF')):
+        scripts[nk] = (parse_nsf(vfs.read(nk))[2], parse_nsf((slf if slf.has(nk) else vfs).read(nk))[2])
+        for (_, _, en_subs), (_, _, subs) in zip(*scripts[nk]):
+            for (en_sub, en_args), (_, args) in zip(en_subs, subs):
+                if 25 <= en_sub[0] <= 28:
+                    script_topics += [(a.decode('latin1'), b.decode('latin1')) for (_, a), (_, b) in zip(en_args, args) if a]
+    topics = collect_topics(
+        script_topics,
+        [(a['name'], b['name']) for a, b in zip(extract_npc_dbs_names(vfs.read('DATABASES\\NPC.DBS')),
+                                                extract_npc_dbs_names(slf.read('DATABASES\\NPC.DBS')))],
+        zip(EXE_PLACES, places),
+        [(sd_en[i], sd[i]) for i in SD_START_TOPICS])
+    for nk, (en_recs, recs) in scripts.items():
+        errors += check_script(en_recs, recs, topics, sd_en[SD_WHERE_IS].rstrip('\0'), sd[SD_WHERE_IS].rstrip('\0'), nk)
+    print(f"[{'PASS' if len(errors) == before else 'FAIL'}] 9. Conversations: {len(topics)} topics in {len(scripts)} scripts, "
+          f"answer buttons and typed commands ({len(errors) - before} problems)")
+
+    # 10. Typed phrases and the keyboard code
+    before = len(errors)
+    with open(os.path.join(GAME_DIR, 'Wiz8.exe.orig'), 'rb') as f:
+        want_exe = bytearray(f.read())
+    patch_input(want_exe)
+    for lo, hi in [(CAVE, CAVE_END)] + [(addr, addr + 5) for addr, _, _, _ in HOOKS]:
+        if exe_patched[lo - IMAGE_BASE:hi - IMAGE_BASE] != want_exe[lo - IMAGE_BASE:hi - IMAGE_BASE]:
+            errors.append(f"[KEYBOARD CODE] Wiz8.exe differs at 0x{lo:X}")
+    tr_dir = next(d for d in (os.path.join(GAME_DIR, 'uk_loc', *p) for p in (('data', 'translated'), ('translations',)))
+                  if os.path.isdir(d))
+    with open(os.path.join(tr_dir, 'npc_triggers.json'), encoding='utf-8') as f:
+        groups = load_groups(json.load(f))
+    for nk, (en_recs, recs) in scripts.items():
+        errors += check_typed(en_recs, recs, topics, *groups, nk)
+    print(f"[{'PASS' if len(errors) == before else 'FAIL'}] 10. Typing: keyboard code and "
+          f"{sum(len(forms) for _, forms in groups[1])} Ukrainian phrases ({len(errors) - before} problems)")
+
     if errors:
         print(f"\n!!! FOUND {len(errors)} ERRORS !!!")
         for e in errors[:30]:
             print(" ", e)
         sys.exit(1)
     else:
-        print("\n=== ALL 8 VERIFICATION SUITES PASSED WITH ZERO ERRORS! ===")
+        print("\n=== ALL 10 VERIFICATION SUITES PASSED WITH ZERO ERRORS! ===")
 
 
 if __name__ == '__main__':

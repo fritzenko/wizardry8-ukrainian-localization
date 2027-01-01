@@ -251,7 +251,7 @@ def patch_npc_dbs(raw: bytes, updates: Dict[int, Dict[str, str]], encode_uk: boo
 # ==============================================================================
 # Action/Condition opcodes (sub18[0]):
 #   4  = Keyword match trigger (8-bit CP1251/ASCII)
-#   5  = Yes/No trigger
+#   5  = Popup with one answer BUTTON PER ARG (the exe has room for 3: never append args!)
 #   6  = Prompt choice / answer trigger
 #   19 = Special quest keyword trigger
 #   25 = Add clickable People/NPC keyword (displayed in UI!)
@@ -259,7 +259,8 @@ def patch_npc_dbs(raw: bytes, updates: Dict[int, Dict[str, str]], encode_uk: boo
 #   27 = Add clickable Place keyword (displayed in UI!)
 #   28 = Add clickable Misc keyword (displayed in UI!)
 NSF_DISPLAY_KW_OPCODES = {25, 26, 27, 28}
-NSF_MATCH_KW_OPCODES = {4, 5, 6, 19}
+NSF_BUTTON_OPCODE = 5
+NSF_MATCH_KW_OPCODES = {4, 6, 19}
 
 
 def parse_nsf(raw: bytes):

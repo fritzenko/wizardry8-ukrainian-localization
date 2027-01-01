@@ -18,6 +18,7 @@ from slf import Wiz8Vfs
 from formats import (
     FIXED_DBS_SPECS,
     NSF_DISPLAY_KW_OPCODES,
+    NSF_BUTTON_OPCODE,
     NSF_MATCH_KW_OPCODES,
     extract_npc_dbs_names,
     parse_fixed_dbs,
@@ -191,7 +192,7 @@ def extract_all(game_dir: str):
                         for _, astr in args:
                             if astr:
                                 display_kws[astr.decode('latin1')] += 1
-                    elif op in NSF_MATCH_KW_OPCODES:
+                    elif op in NSF_MATCH_KW_OPCODES or op == NSF_BUTTON_OPCODE:
                         for _, astr in args:
                             if astr:
                                 match_kws[astr.decode('latin1')] += 1

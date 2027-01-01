@@ -30,7 +30,7 @@ import sys
 
 from PIL import Image, ImageDraw, ImageFont
 
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 TOTAL_ENTRIES = 16781
 
 ROOT_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))

@@ -20,9 +20,9 @@ Write-Host "`n=== 2/5 Building compact Ukrainian payload & icon ==="
 python (Join-Path $Root "tools\build_installer_payload.py")
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
-Write-Host "`n=== 3/5 Compiling Wizardry8_UK_Installer_v1.0.exe ==="
+Write-Host "`n=== 3/5 Compiling Wizardry8_UK_Installer_v1.1.exe ==="
 New-Item -ItemType Directory -Force -Path $ReleaseDir | Out-Null
-$OutExe = Join-Path $ReleaseDir "Wizardry8_UK_Installer_v1.0.exe"
+$OutExe = Join-Path $ReleaseDir "Wizardry8_UK_Installer_v1.1.exe"
 & $Csc /nologo /target:winexe /platform:anycpu /optimize+ `
     "/win32icon:$InstDir\wiz8_uk.ico" `
     "/resource:$InstDir\uk_patch_payload.dat,uk_patch_payload.dat" `
@@ -34,7 +34,7 @@ if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
 Write-Host "`n=== 4/5 Packaging ZIP archive & SHA-256 checksums ==="
 Copy-Item -Force (Join-Path $DocsDir "README_UK.txt") (Join-Path $ReleaseDir "README_UK.txt")
-$OutZip = Join-Path $ReleaseDir "Wizardry8_UK_Installer_v1.0.zip"
+$OutZip = Join-Path $ReleaseDir "Wizardry8_UK_Installer_v1.1.zip"
 if (Test-Path $OutZip) { Remove-Item $OutZip -Force }
 Compress-Archive -Path $OutExe, (Join-Path $ReleaseDir "README_UK.txt") -DestinationPath $OutZip -CompressionLevel Optimal
 
@@ -44,9 +44,9 @@ $szExe = (Get-Item $OutExe).Length
 $szZip = (Get-Item $OutZip).Length
 
 $shaText = @"
-SHA-256 контрольні суми (Wizardry 8 — Українізатор v1.0.0)
-Wizardry8_UK_Installer_v1.0.exe ($szExe байт): $hExe
-Wizardry8_UK_Installer_v1.0.zip ($szZip байт): $hZip
+SHA-256 контрольні суми (Wizardry 8 — Українізатор v1.1.0)
+Wizardry8_UK_Installer_v1.1.exe ($szExe байт): $hExe
+Wizardry8_UK_Installer_v1.1.zip ($szZip байт): $hZip
 "@
 Set-Content -Path (Join-Path $ReleaseDir "SHA256.txt") -Value $shaText -Encoding UTF8
 Set-Content -Path (Join-Path $DocsDir "SHA256.txt") -Value $shaText -Encoding UTF8

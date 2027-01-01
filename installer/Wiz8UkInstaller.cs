@@ -17,8 +17,8 @@ using Microsoft.Win32;
 [assembly: AssemblyTitle("Wizardry 8 — Українізатор")]
 [assembly: AssemblyDescription("Повна українська локалізація Wizardry 8 (100% текстів, 30 нативних шрифтів, UI-графіка)")]
 [assembly: AssemblyProduct("Wizardry 8 — Українізатор")]
-[assembly: AssemblyVersion("1.0.0.0")]
-[assembly: AssemblyFileVersion("1.0.0.0")]
+[assembly: AssemblyVersion("1.1.0.0")]
+[assembly: AssemblyFileVersion("1.1.0.0")]
 
 namespace Wiz8UkInstaller
 {
@@ -43,7 +43,15 @@ namespace Wiz8UkInstaller
         public byte[] Patch002Sha256;
         public byte[] Patch002Data;
 
+        private static UkPatchPayload _cached;
+
         public static UkPatchPayload LoadEmbedded()
+        {
+            if (_cached == null) _cached = ReadEmbedded();
+            return _cached;
+        }
+
+        private static UkPatchPayload ReadEmbedded()
         {
             Assembly asm = Assembly.GetExecutingAssembly();
             Stream raw = asm.GetManifestResourceStream("uk_patch_payload.dat");
@@ -129,8 +137,9 @@ namespace Wiz8UkInstaller
     {
         InvalidDirectory,
         NotInstalled,
-        InstalledWithBackup,
-        InstalledWithoutBackup
+        Incomplete,             // only one of the two parts is in place (e.g. after a file check in Steam)
+        InstalledWithBackup,    // the original Wiz8.exe is available
+        InstalledWithoutBackup  // ... and it is not
     }
 
     internal static class PatchEngine
@@ -160,12 +169,51 @@ namespace Wiz8UkInstaller
             return false;
         }
 
-        public static string FindExistingBackupExe(string gameDir)
+        private static byte[] ReadIfExists(string path)
         {
-            string b1 = Path.Combine(gameDir, Path.Combine(BackupFolderName, "Wiz8.exe"));
-            if (File.Exists(b1)) return b1;
-            string b2 = Path.Combine(gameDir, DevOrigExeName);
-            if (File.Exists(b2)) return b2;
+            return File.Exists(path) ? File.ReadAllBytes(path) : null;
+        }
+
+        private static bool IsExactOriginal(byte[] exe, UkPatchPayload payload)
+        {
+            return exe != null && UkPatchPayload.BytesEqual(UkPatchPayload.ComputeSha256(exe), payload.OrigExeSha256);
+        }
+
+        // An unpatched build that differs elsewhere but has the expected bytes at every place we change.
+        private static bool IsCompatibleOriginal(byte[] exe, UkPatchPayload payload)
+        {
+            if (exe == null || IsExePatchedWithUkrainian(exe)) return false;
+            for (int i = 0; i < payload.ExeHunks.Count; i++)
+                if (!MatchAt(exe, payload.ExeHunks[i].Offset, payload.ExeHunks[i].ExpectedOrig)) return false;
+            return true;
+        }
+
+        // Returns the untouched Wiz8.exe for this folder, or null. Every candidate is checked, so a wrong
+        // file in the backup folder is never used.
+        public static byte[] FindOriginalExe(string gameDir, UkPatchPayload payload)
+        {
+            byte[] current = ReadIfExists(Path.Combine(gameDir, "Wiz8.exe"));
+            if (current == null) return null;
+            if (!IsExePatchedWithUkrainian(current))
+                return (IsExactOriginal(current, payload) || IsCompatibleOriginal(current, payload)) ? current : null;
+
+            byte[] own = ReadIfExists(Path.Combine(gameDir, Path.Combine(BackupFolderName, "Wiz8.exe")));
+            if (IsExactOriginal(own, payload)) return own;
+            byte[] dev = ReadIfExists(Path.Combine(gameDir, DevOrigExeName));
+            if (IsExactOriginal(dev, payload)) return dev;
+
+            // No backup: put the original bytes back. This also undoes v1.0.0.
+            byte[] undone = (byte[])current.Clone();
+            for (int i = 0; i < payload.ExeHunks.Count; i++)
+            {
+                ExeDiffHunk h = payload.ExeHunks[i];
+                if (h.Offset + h.ExpectedOrig.Length > undone.Length) break;
+                Buffer.BlockCopy(h.ExpectedOrig, 0, undone, h.Offset, h.ExpectedOrig.Length);
+            }
+            if (IsExactOriginal(undone, payload)) return undone;
+
+            if (IsCompatibleOriginal(own, payload)) return own;
+            if (IsCompatibleOriginal(dev, payload)) return dev;
             return null;
         }
 
@@ -218,9 +266,27 @@ namespace Wiz8UkInstaller
 
             if (!exePatched && !hasPatch002)
                 return InstallState.NotInstalled;
+            if (exePatched != hasPatch002)
+                return InstallState.Incomplete;
 
-            string bak = FindExistingBackupExe(gameDir);
-            return (bak != null) ? InstallState.InstalledWithBackup : InstallState.InstalledWithoutBackup;
+            return (FindOriginalExe(gameDir, UkPatchPayload.LoadEmbedded()) != null)
+                ? InstallState.InstalledWithBackup : InstallState.InstalledWithoutBackup;
+        }
+
+        // True if the installed files are exactly the ones in this installer.
+        public static bool IsCurrentVersion(string gameDir)
+        {
+            try
+            {
+                UkPatchPayload payload = UkPatchPayload.LoadEmbedded();
+                byte[] patch = ReadIfExists(Path.Combine(gameDir, @"Patches\PATCH.002"));
+                byte[] exe = ReadIfExists(Path.Combine(gameDir, "Wiz8.exe"));
+                if (patch == null || exe == null) return false;
+                for (int i = 0; i < payload.ExeHunks.Count; i++)
+                    if (!MatchAt(exe, payload.ExeHunks[i].Offset, payload.ExeHunks[i].Patched)) return false;
+                return UkPatchPayload.BytesEqual(UkPatchPayload.ComputeSha256(patch), payload.Patch002Sha256);
+            }
+            catch { return false; }
         }
 
         public static string AutoDetectGameDirectory()
@@ -380,7 +446,10 @@ namespace Wiz8UkInstaller
             if (!string.IsNullOrEmpty(dir) && !Directory.Exists(dir))
                 Directory.CreateDirectory(dir);
             if (File.Exists(destFile))
+            {
+                File.SetAttributes(destFile, FileAttributes.Normal); // a read-only file cannot be deleted
                 File.Delete(destFile);
+            }
             File.Move(tempFile, destFile);
         }
 
@@ -396,83 +465,91 @@ namespace Wiz8UkInstaller
             report(18, string.Format("Пакет v{0} завантажено ({1:N0} перекладених записів, 30 шрифтів, UI-графіка).",
                 payload.Version, payload.TotalEntries));
 
-            // Step 1: Prepare untouched Wiz8.exe backup
-            report(25, "1/3 Перевірка та створення резервної копії Wiz8.exe...");
+            // Step 1: find the untouched Wiz8.exe and patch it in memory. Nothing is written until this works.
+            report(25, "1/3 Перевірка Wiz8.exe та резервної копії...");
             string exePath = Path.Combine(gameDir, "Wiz8.exe");
-            string ownBackupDir = Path.Combine(gameDir, BackupFolderName);
-            string ownBackupExe = Path.Combine(ownBackupDir, "Wiz8.exe");
-            string devOrigExe = Path.Combine(gameDir, DevOrigExeName);
+            string patch002Path = Path.Combine(gameDir, @"Patches\PATCH.002");
+            string backupDir = Path.Combine(gameDir, BackupFolderName);
+            string backupExe = Path.Combine(backupDir, "Wiz8.exe");
+            string backupPatch = Path.Combine(backupDir, "PATCH.002");
 
-            string sourceOrigExe = null;
-            if (File.Exists(ownBackupExe))
+            bool wasPatched = IsExePatchedWithUkrainian(File.ReadAllBytes(exePath));
+            byte[] original = FindOriginalExe(gameDir, payload);
+            if (original == null)
             {
-                sourceOrigExe = ownBackupExe;
-                report(32, "   [OK] Використовуємо існуючу резервну копію: " + BackupFolderName + "\\Wiz8.exe");
-            }
-            else if (File.Exists(devOrigExe))
-            {
-                Directory.CreateDirectory(ownBackupDir);
-                File.Copy(devOrigExe, ownBackupExe, true);
-                sourceOrigExe = ownBackupExe;
-                report(32, "   [OK] Скопійовано резервну копію з Wiz8.exe.orig у " + BackupFolderName + "\\Wiz8.exe");
-            }
-            else
-            {
-                byte[] curExe = File.ReadAllBytes(exePath);
-                if (IsExePatchedWithUkrainian(curExe))
-                {
-                    throw new InvalidOperationException(
-                        "Схоже, Wiz8.exe вже патчений українською, але резервну копію оригіналу не знайдено.\r\n" +
-                        "Виконайте перевірку цілісності файлів у Steam / GOG, а потім запустіть інсталятор знову.");
-                }
-                Directory.CreateDirectory(ownBackupDir);
-                File.Copy(exePath, ownBackupExe, true);
-                sourceOrigExe = ownBackupExe;
-                report(32, "   [OK] Створено безпечну резервну копію: " + BackupFolderName + "\\Wiz8.exe");
+                throw new InvalidDataException(wasPatched
+                    ? "Wiz8.exe уже змінено, а його оригінал не знайдено.\r\n" +
+                      "Виконайте перевірку цілісності файлів у Steam / GOG, а потім запустіть інсталятор знову."
+                    : "Цей Wiz8.exe не підходить: потрібна Wizardry 8 v1.2.4 (Steam або GOG) без сторонніх змін.\r\n" +
+                      "Виконайте перевірку цілісності файлів у Steam / GOG, а потім запустіть інсталятор знову.\r\n" +
+                      "Файли гри не змінено.");
             }
 
-            // Step 2: Patch Wiz8.exe safely from untouched backup
-            report(42, "2/3 Патч Wiz8.exe (таблиця українських символів CP1251 + системні рядки)...");
-            byte[] exeBuf = File.ReadAllBytes(sourceOrigExe);
-            int appliedHunks = 0;
+            byte[] exeBuf = (byte[])original.Clone();
             for (int i = 0; i < payload.ExeHunks.Count; i++)
             {
                 ExeDiffHunk h = payload.ExeHunks[i];
-                if (h.Offset + h.ExpectedOrig.Length > exeBuf.Length)
-                    throw new InvalidDataException("Несумісна версія Wiz8.exe (потрібна Wizardry 8 v1.2.4 Steam або GOG).");
-
-                if (!MatchAt(exeBuf, h.Offset, h.ExpectedOrig))
-                {
-                    throw new InvalidDataException(string.Format(
-                        "Невідповідність байтів у Wiz8.exe за зміщенням 0x{0:X} (ймовірно, інша версія або сторонній мод на EXE).",
-                        h.Offset));
-                }
                 Buffer.BlockCopy(h.Patched, 0, exeBuf, h.Offset, h.Patched.Length);
-                appliedHunks++;
             }
+            if (IsExactOriginal(original, payload)
+                && !UkPatchPayload.BytesEqual(UkPatchPayload.ComputeSha256(exeBuf), payload.PatchedExeSha256))
+                throw new InvalidDataException("Контрольна сума зміненого Wiz8.exe не збігається. Файли гри не змінено.");
+            if (!IsExePatchedWithUkrainian(exeBuf)) // a build we could not recognise (and undo) afterwards
+                throw new InvalidDataException("Цей Wiz8.exe не підходить: потрібна Wizardry 8 v1.2.4 (Steam або GOG). Файли гри не змінено.");
 
+            // Somebody else's PATCH.002 (another mod): keep it, Restore puts it back.
+            bool foreignPatch = !wasPatched && File.Exists(patch002Path) && !Directory.Exists(backupDir)
+                && !UkPatchPayload.BytesEqual(UkPatchPayload.ComputeSha256(File.ReadAllBytes(patch002Path)), payload.Patch002Sha256);
+
+            string tmpBak = backupExe + ".uktmp";
             string tmpExe = exePath + ".uktmp";
-            File.WriteAllBytes(tmpExe, exeBuf);
-            ReplaceFileAtomic(tmpExe, exePath);
-            report(64, string.Format("   [OK] Wiz8.exe оновлено ({0} блоків, додано 81 український символ).", appliedHunks));
-
-            // Step 3: Install Patches\PATCH.002 atomically & verify SHA-256
-            report(72, "3/3 Встановлення архіву Patches\\PATCH.002 (30 шрифтів, UI, усі тексти й діалоги)...");
-            string patchesDir = Path.Combine(gameDir, "Patches");
-            if (!Directory.Exists(patchesDir))
-                Directory.CreateDirectory(patchesDir);
-
-            string patch002Path = Path.Combine(patchesDir, "PATCH.002");
             string tmpP2 = patch002Path + ".uktmp";
-            File.WriteAllBytes(tmpP2, payload.Patch002Data);
-            ReplaceFileAtomic(tmpP2, patch002Path);
+            try
+            {
+                if (!UkPatchPayload.BytesEqual(ReadIfExists(backupExe), original))
+                {
+                    Directory.CreateDirectory(backupDir);
+                    File.WriteAllBytes(tmpBak, original);
+                    ReplaceFileAtomic(tmpBak, backupExe);
+                }
+                report(32, "   [OK] Резервна копія: " + BackupFolderName + "\\Wiz8.exe");
+                if (foreignPatch)
+                {
+                    File.Copy(patch002Path, backupPatch, false);
+                    report(36, "   [OK] Наявний сторонній PATCH.002 збережено: " + BackupFolderName + "\\PATCH.002");
+                }
 
-            byte[] writtenSha = UkPatchPayload.ComputeSha256(File.ReadAllBytes(patch002Path));
-            if (!UkPatchPayload.BytesEqual(writtenSha, payload.Patch002Sha256))
-                throw new IOException("Помилка перевірки цілісності записаного Patches\\PATCH.002.");
+                // Step 2: write both new files next to the old ones, then swap them
+                report(42, "2/3 Запис Patches\\PATCH.002 (30 шрифтів, UI, усі тексти й діалоги)...");
+                Directory.CreateDirectory(Path.GetDirectoryName(patch002Path));
+                File.WriteAllBytes(tmpP2, payload.Patch002Data);
+                if (!UkPatchPayload.BytesEqual(UkPatchPayload.ComputeSha256(File.ReadAllBytes(tmpP2)), payload.Patch002Sha256))
+                    throw new IOException("Помилка перевірки цілісності записаного Patches\\PATCH.002.");
+                File.WriteAllBytes(tmpExe, exeBuf);
 
-            report(95, string.Format("   [OK] Patches\\PATCH.002 встановлено ({0:N0} байт, SHA-256 підтверджено).", payload.Patch002Data.Length));
+                ReplaceFileAtomic(tmpP2, patch002Path);
+                report(70, string.Format("   [OK] Patches\\PATCH.002 встановлено ({0:N0} байт, SHA-256 підтверджено).", payload.Patch002Data.Length));
+
+                report(78, "3/3 Патч Wiz8.exe (таблиця українських символів, системні рядки, українська клавіатура)...");
+                ReplaceFileAtomic(tmpExe, exePath);
+                report(95, string.Format("   [OK] Wiz8.exe оновлено ({0} блоків).", payload.ExeHunks.Count));
+            }
+            catch (UnauthorizedAccessException ex)
+            {
+                throw new UnauthorizedAccessException(ex.Message + "\r\n\r\nСпробуйте запустити інсталятор від імені адміністратора.");
+            }
+            finally
+            {
+                TryDelete(tmpBak);
+                TryDelete(tmpExe);
+                TryDelete(tmpP2);
+            }
             report(100, "Готово! Українізатор Wizardry 8 (v" + payload.Version + ") успішно встановлено!");
+        }
+
+        private static void TryDelete(string path)
+        {
+            try { if (File.Exists(path)) File.Delete(path); } catch { }
         }
 
         public static void Restore(string gameDir, Action<int, string> report)
@@ -482,35 +559,61 @@ namespace Wiz8UkInstaller
             if (IsGameRunning())
                 throw new InvalidOperationException("Гра Wizardry 8 (Wiz8.exe) зараз запущена. Закрийте її перед відновленням.");
 
-            string backupExe = FindExistingBackupExe(gameDir);
-            if (backupExe == null)
-                throw new DirectoryNotFoundException(
-                    "Резервну копію Wiz8.exe не знайдено. Скористайтеся перевіркою цілісності файлів у Steam / GOG.");
-
-            report(20, "1/2 Відновлення оригінального Wiz8.exe...");
             string exePath = Path.Combine(gameDir, "Wiz8.exe");
-            string tmpExe = exePath + ".uktmp";
-            File.Copy(backupExe, tmpExe, true);
-            ReplaceFileAtomic(tmpExe, exePath);
-            report(55, "   [ВІДНОВЛЕНО] Wiz8.exe");
-
-            report(70, "2/2 Видалення Patches\\PATCH.002...");
             string patch002Path = Path.Combine(gameDir, @"Patches\PATCH.002");
-            if (File.Exists(patch002Path))
+            string backupDir = Path.Combine(gameDir, BackupFolderName);
+            string backupPatch = Path.Combine(backupDir, "PATCH.002");
+            string tmpExe = exePath + ".uktmp";
+            try
             {
-                File.Delete(patch002Path);
-                report(85, "   [ВИДАЛЕНО] Patches\\PATCH.002");
+                report(20, "1/2 Відновлення оригінального Wiz8.exe...");
+                if (IsExePatchedWithUkrainian(File.ReadAllBytes(exePath)))
+                {
+                    byte[] original = FindOriginalExe(gameDir, UkPatchPayload.LoadEmbedded());
+                    if (original == null)
+                        throw new InvalidDataException(
+                            "Оригінал Wiz8.exe не знайдено. Скористайтеся перевіркою цілісності файлів у Steam / GOG.");
+                    File.WriteAllBytes(tmpExe, original);
+                    ReplaceFileAtomic(tmpExe, exePath);
+                    report(55, "   [ВІДНОВЛЕНО] Wiz8.exe");
+                }
+                else
+                {
+                    report(55, "   [INFO] Wiz8.exe уже без українізатора, його не змінено.");
+                }
+
+                report(70, "2/2 Видалення Patches\\PATCH.002...");
+                if (File.Exists(backupPatch))
+                {
+                    string tmpP2 = patch002Path + ".uktmp";
+                    File.Copy(backupPatch, tmpP2, true);
+                    ReplaceFileAtomic(tmpP2, patch002Path);
+                    report(85, "   [ВІДНОВЛЕНО] Patches\\PATCH.002, який був до українізатора");
+                }
+                else if (File.Exists(patch002Path))
+                {
+                    File.SetAttributes(patch002Path, FileAttributes.Normal);
+                    File.Delete(patch002Path);
+                    report(85, "   [ВИДАЛЕНО] Patches\\PATCH.002");
+                }
+                else
+                {
+                    report(85, "   [INFO] Patches\\PATCH.002 уже відсутній.");
+                }
             }
-            else
+            catch (UnauthorizedAccessException ex)
             {
-                report(85, "   [INFO] Patches\\PATCH.002 уже відсутній.");
+                throw new UnauthorizedAccessException(ex.Message + "\r\n\r\nСпробуйте запустити інсталятор від імені адміністратора.");
+            }
+            finally
+            {
+                TryDelete(tmpExe);
             }
 
             // Clean up installer's own _ukrainizer_backup folder (keep dev Wiz8.exe.orig untouched if present)
-            string ownBakDir = Path.Combine(gameDir, BackupFolderName);
-            if (Directory.Exists(ownBakDir))
+            if (Directory.Exists(backupDir))
             {
-                try { Directory.Delete(ownBakDir, true); } catch { }
+                try { Directory.Delete(backupDir, true); } catch { }
             }
 
             report(100, "Готово! Оригінальну англійську версію Wizardry 8 повністю відновлено.");
@@ -547,10 +650,8 @@ namespace Wiz8UkInstaller
 
         public MainForm()
         {
-            Text = "Wizardry 8 — Українізатор v1.0";
+            Text = "Wizardry 8 — Українізатор v1.1";
             ClientSize = new Size(640, 520);
-            MinimumSize = new Size(640, 520);
-            MaximumSize = new Size(640, 520);
             FormBorderStyle = FormBorderStyle.FixedSingle;
             MaximizeBox = false;
             StartPosition = FormStartPosition.CenterScreen;
@@ -612,7 +713,7 @@ namespace Wiz8UkInstaller
             header.Controls.Add(lblTitle);
 
             Label lblSub = new Label();
-            lblSub.Text = "v1.0 • 100% переклад (16 781 запис, ~132 тис. слів) • 30 шрифтів • UI-графіка • 165 НІП";
+            lblSub.Text = "v1.1 • 100% переклад (16 781 запис, ~132 тис. слів) • 30 шрифтів • UI-графіка • 165 НІП";
             lblSub.Font = new Font("Segoe UI", 8.8f, FontStyle.Regular);
             lblSub.ForeColor = TextMuted;
             lblSub.BackColor = Color.Transparent;
@@ -768,17 +869,27 @@ namespace Wiz8UkInstaller
                     _lblStatus.ForeColor = StatusAmber;
                     _btnInstall.Enabled = true;
                     _btnInstall.Text = "Встановити українізатор";
-                    _btnRestore.Enabled = (PatchEngine.FindExistingBackupExe(dir) != null);
+                    _btnRestore.Enabled = false;
+                    break;
+                case InstallState.Incomplete:
+                    _lblStatus.Text = "● Українізатор встановлено не повністю (натисніть «Встановити українізатор»)";
+                    _lblStatus.ForeColor = StatusAmber;
+                    _btnInstall.Enabled = true;
+                    _btnInstall.Text = "Встановити українізатор";
+                    _btnRestore.Enabled = true;
                     break;
                 case InstallState.InstalledWithBackup:
-                    _lblStatus.Text = "● Українізатор уже встановлено (резервну копію Wiz8.exe збережено)";
-                    _lblStatus.ForeColor = StatusGreen;
+                    bool current = PatchEngine.IsCurrentVersion(dir);
+                    _lblStatus.Text = current
+                        ? "● Українізатор уже встановлено (оригінал Wiz8.exe можна відновити)"
+                        : "● Встановлено іншу версію українізатора (натисніть «Оновити»)";
+                    _lblStatus.ForeColor = current ? StatusGreen : StatusAmber;
                     _btnInstall.Enabled = true;
                     _btnInstall.Text = "Оновити / Перевстановити";
                     _btnRestore.Enabled = true;
                     break;
                 case InstallState.InstalledWithoutBackup:
-                    _lblStatus.Text = "● Виявлено патчений Wiz8.exe без бекапу (перевірте файли гри у Steam/GOG)";
+                    _lblStatus.Text = "● Wiz8.exe змінено, оригінал не знайдено (перевірте файли гри у Steam/GOG)";
                     _lblStatus.ForeColor = StatusRed;
                     _btnInstall.Enabled = false;
                     _btnInstall.Text = "Встановити українізатор";
@@ -1011,6 +1122,7 @@ namespace Wiz8UkInstaller
                     InstallState st = PatchEngine.GetInstallState(gameDir);
                     Console.WriteLine("GameDir: " + gameDir);
                     Console.WriteLine("State  : " + st.ToString());
+                    Console.WriteLine("Current: " + PatchEngine.IsCurrentVersion(gameDir));
                     return (st == InstallState.InvalidDirectory) ? 2 : 0;
                 }
                 else if (mode == "install")
@@ -1034,13 +1146,13 @@ namespace Wiz8UkInstaller
 
         private static void PrintUsage()
         {
-            Console.WriteLine("Wizardry 8 — Українізатор v1.0");
+            Console.WriteLine("Wizardry 8 — Українізатор v1.1");
             Console.WriteLine("Використання:");
-            Console.WriteLine("  Wizardry8_UK_Installer_v1.0.exe                                    — графічний режим (GUI)");
-            Console.WriteLine("  Wizardry8_UK_Installer_v1.0.exe --install \"<шлях_до_Wizardry8>\"    — встановити з CLI");
-            Console.WriteLine("  Wizardry8_UK_Installer_v1.0.exe --restore \"<шлях_до_Wizardry8>\"    — відновити оригінал");
-            Console.WriteLine("  Wizardry8_UK_Installer_v1.0.exe --status  \"<шлях_до_Wizardry8>\"    — перевірити стан");
-            Console.WriteLine("  Wizardry8_UK_Installer_v1.0.exe /S /D=\"<шлях_до_Wizardry8>\"        — тихе встановлення (для лаунчерів)");
+            Console.WriteLine("  Wizardry8_UK_Installer_v1.1.exe                                    — графічний режим (GUI)");
+            Console.WriteLine("  Wizardry8_UK_Installer_v1.1.exe --install \"<шлях_до_Wizardry8>\"    — встановити з CLI");
+            Console.WriteLine("  Wizardry8_UK_Installer_v1.1.exe --restore \"<шлях_до_Wizardry8>\"    — відновити оригінал");
+            Console.WriteLine("  Wizardry8_UK_Installer_v1.1.exe --status  \"<шлях_до_Wizardry8>\"    — перевірити стан");
+            Console.WriteLine("  Wizardry8_UK_Installer_v1.1.exe /S /D=\"<шлях_до_Wizardry8>\"        — тихе встановлення (для лаунчерів)");
         }
     }
 }

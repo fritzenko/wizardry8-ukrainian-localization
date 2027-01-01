@@ -15,13 +15,13 @@
 
 ---
 
-## Завантаження (v1.0.0)
+## Завантаження (v1.1.0)
 
 | Файл | Розмір | Призначення |
 |---|---|---|
-| [**Wizardry8_UK_Installer_v1.0.exe**](https://github.com/fritzenko/wizardry8-ukrainian-localization/releases/download/v1.0.0/Wizardry8_UK_Installer_v1.0.exe) | 1.51 МБ | Самодостатній інсталятор для Windows (автопошук гри, 1 клік, резервна копія) |
-| [**Wizardry8_UK_Installer_v1.0.zip**](https://github.com/fritzenko/wizardry8-ukrainian-localization/releases/download/v1.0.0/Wizardry8_UK_Installer_v1.0.zip) | 1.49 МБ | Архів з інсталятором та інструкцією `README_UK.txt` |
-| [**SHA256.txt**](https://github.com/fritzenko/wizardry8-ukrainian-localization/releases/download/v1.0.0/SHA256.txt) | 275 Б | Контрольні суми SHA-256 для перевірки файлів |
+| [**Wizardry8_UK_Installer_v1.1.exe**](https://github.com/fritzenko/wizardry8-ukrainian-localization/releases/latest) | 1.71 МБ | Самодостатній інсталятор для Windows (автопошук гри, 1 клік, резервна копія) |
+| [**Wizardry8_UK_Installer_v1.1.zip**](https://github.com/fritzenko/wizardry8-ukrainian-localization/releases/latest) | 1.69 МБ | Архів з інсталятором та інструкцією `README_UK.txt` |
+| [**SHA256.txt**](https://github.com/fritzenko/wizardry8-ukrainian-localization/releases/latest) | 325 Б | Контрольні суми SHA-256 для перевірки файлів |
 
 > **Усі релізи:** [github.com/fritzenko/wizardry8-ukrainian-localization/releases](https://github.com/fritzenko/wizardry8-ukrainian-localization/releases/latest)
 
@@ -77,29 +77,31 @@
 ### Windows (Steam / GOG v1.2.4)
 
 1. Закрийте **Wizardry 8**, якщо гра запущена.
-2. Завантажте й запустіть [**Wizardry8_UK_Installer_v1.0.exe**](https://github.com/fritzenko/wizardry8-ukrainian-localization/releases/latest) *(якщо Windows SmartScreen покаже попередження для непідписаного файлу — натисніть «Докладніше» → «Виконати все одно»; повний вихідний код відкритий у [`installer/Wiz8UkInstaller.cs`](installer/Wiz8UkInstaller.cs))*.
+2. Завантажте й запустіть [**Wizardry8_UK_Installer_v1.1.exe**](https://github.com/fritzenko/wizardry8-ukrainian-localization/releases/latest) *(якщо Windows SmartScreen покаже попередження для непідписаного файлу — натисніть «Докладніше» → «Виконати все одно»; повний вихідний код відкритий у [`installer/Wiz8UkInstaller.cs`](installer/Wiz8UkInstaller.cs))*.
 3. Інсталятор автоматично знайде теку гри (за потреби вкажіть її вручну кнопкою **«Огляд...»**).
 4. Натисніть **«Встановити українізатор»** (1–2 секунди; оригінал `Wiz8.exe` автоматично зберігається у `_ukrainizer_backup`).
 5. Запустіть гру — українська мова активується одразу!
 
+Маєте версію 1.0? Видаляти її не треба: запустіть новий інсталятор і натисніть **«Оновити / Перевстановити»**.
+
 ### Видалення / відновлення оригіналу
 
-Запустіть `Wizardry8_UK_Installer_v1.0.exe` та натисніть **«Відновити оригінал»**. Файл `Wiz8.exe` буде побайтово відновлено з `_ukrainizer_backup`, `Patches\PATCH.002` — видалено.
+Запустіть `Wizardry8_UK_Installer_v1.1.exe` та натисніть **«Відновити оригінал»**. Файл `Wiz8.exe` буде побайтово відновлено з `_ukrainizer_backup`, `Patches\PATCH.002` — видалено.
 
 ### Тихий режим (LBK Launcher / скрипти / Steam Deck)
 
 ```powershell
 # Встановлення
-Wizardry8_UK_Installer_v1.0.exe --install "C:\Шлях\до\Wizardry8" --silent
+Wizardry8_UK_Installer_v1.1.exe --install "C:\Шлях\до\Wizardry8" --silent
 
 # Сумісний формат (NSIS/Inno)
-Wizardry8_UK_Installer_v1.0.exe /S /D="C:\Шлях\до\Wizardry8"
+Wizardry8_UK_Installer_v1.1.exe /S /D="C:\Шлях\до\Wizardry8"
 
 # Відновлення оригіналу
-Wizardry8_UK_Installer_v1.0.exe --restore "C:\Шлях\до\Wizardry8" --silent
+Wizardry8_UK_Installer_v1.1.exe --restore "C:\Шлях\до\Wizardry8" --silent
 
 # Перевірка стану встановлення
-Wizardry8_UK_Installer_v1.0.exe --status "C:\Шлях\до\Wizardry8"
+Wizardry8_UK_Installer_v1.1.exe --status "C:\Шлях\до\Wizardry8"
 ```
 
 ---
@@ -107,8 +109,8 @@ Wizardry8_UK_Installer_v1.0.exe --status "C:\Шлях\до\Wizardry8"
 ## Контрольні суми (SHA-256)
 
 ```text
-Wizardry8_UK_Installer_v1.0.exe (1 584 640 байт): CAFB5971A4CECC97E42B5FC2D0616DC844D734B0A7EF07F03BD776F24E241D67
-Wizardry8_UK_Installer_v1.0.zip (1 565 825 байт): DB810BCC8B270E8FA51A8F6588E9EA40659D2103E6FC2AC87FD5A770F787D622
+Wizardry8_UK_Installer_v1.1.exe (1 793 024 байт): 054C1FE4E4403937A541BE1597D6617848CD73EA91FB40FBE86CFA5B472CE76B
+Wizardry8_UK_Installer_v1.1.zip (1 770 358 байт): 9E9F74FC9E0727126C7F417D2AB2CED40B8653485E1BE4F072C889061DBB597A
 ```
 
 ---
@@ -116,11 +118,11 @@ Wizardry8_UK_Installer_v1.0.zip (1 565 825 байт): DB810BCC8B270E8FA51A8F6588
 ## Часті запитання (FAQ)
 
 * **Чи сумісна локалізація зі старими збереженнями?**
-  Так. Усі наявні сейви завантажуються й працюють без жодних проблем.
+  Так. Усі наявні сейви завантажуються й працюють без жодних проблем. Теми розмов, відкриті до встановлення українізатора, записані в самому збереженні, тому в колонці праворуч вони лишаються англійською. Вони працюють як раніше, а нові теми додаються вже українською.
 * **Чи змінюються оригінальні архіви `Data\DATA.SLF` або `Patches\PATCH.001`?**
   Ні. Усі перекладені ресурси й шрифти ізольовано в окремому патч-архіві `Patches\PATCH.002`, який перекриває оригінали стандартним механізмом рушія Sir-Tech.
 * **Чи працює введення ключових слів у діалогах із НІП?**
-  Так. Можна клікати українські теми у списку праворуч або вводити слова з клавіатури як українською, так і англійською.
+  Так. Можна клікати українські теми у списку праворуч або вводити слова з клавіатури як українською, так і англійською. Щоб писати українською, увімкніть українську розкладку (у грі її перемикає Win+Пробіл).
 * **Знайшли помилку, одрук або накладання тексту?**
   Створіть [Issue](https://github.com/fritzenko/wizardry8-ukrainian-localization/issues) (бажано зі скріншотом або точною фразою) або надішліть Pull Request із правкою у `translations/*.json`.
 
@@ -140,11 +142,13 @@ Wizardry8_UK_Installer_v1.0.zip (1 565 825 байт): DB810BCC8B270E8FA51A8F6588
 │   ├── slf.py                     # Читач VFS та сортований під bsearch пакувальник .SLF
 │   ├── formats.py                 # Парсери/пакувальники STRINGDATA, 9 .DBS, 51 .MSG, 165 .NSF
 │   ├── exe_patch.py               # Ідемпотентний патчер Wiz8.exe (TranslationTable + 43 рядки)
+│   ├── exe_input.py               # Українська клавіатура в діалогах (код у Wiz8.exe)
+│   ├── topic_aliases.py           # Українські теми, команди та відповіді у скриптах НІП
 │   ├── sti_font.py                # Кодек STCI ETRLE .STI та генератор 30 українських шрифтів
 │   ├── ui_gfx.py                  # Локалізатор 6 графічних UI-файлів .STI
 │   ├── extract_all.py             # Екстрактор текстів із DATA.SLF + PATCH.001
 │   ├── build_patch.py             # Збірка Patches\PATCH.002 та патч Wiz8.exe
-│   ├── verify_all.py              # 8-рівневий автоверифікатор (ETRLE, MSVCRT sprintf, гліфи)
+│   ├── verify_all.py              # 10-рівневий автоверифікатор (ETRLE, MSVCRT sprintf, гліфи, діалоги)
 │   ├── build_installer_payload.py # Пакування компактного delta-payload та іконки
 │   └── build_installer.ps1        # Повна збірка EXE + ZIP + SHA256.txt
 ├── translations/                  # Українські JSON-каталоги перекладу (16 781 запис) та титри
